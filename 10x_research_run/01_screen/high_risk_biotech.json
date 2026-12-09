@@ -1,0 +1,56 @@
+{
+ "note": "Binary single-asset biotech bucket - NOT part of main shortlist; not deep-dived.",
+ "generated_utc": "2026-12-09T17:34:59+00:00",
+ "names": [
+  {
+   "symbol": "BHVN",
+   "longName": "Biohaven Ltd.",
+   "industry": "Biotechnology",
+   "mcap": 2237180672.0,
+   "rev_ttm": 0.0,
+   "cash": 95754000.0,
+   "fcf_ttm": -472530000.0,
+   "runway_q": 1.363934565001164
+  },
+  {
+   "symbol": "OABI",
+   "longName": "OmniAb, Inc.",
+   "industry": "Biotechnology",
+   "mcap": 733677440.0,
+   "rev_ttm": 40211000.0,
+   "cash": 22883000.0,
+   "fcf_ttm": 2380000.0,
+   "runway_q": null
+  },
+  {
+   "symbol": "OBIO",
+   "longName": "Orchestra BioMed Holdings, Inc.",
+   "industry": "Biotechnology",
+   "mcap": 639871360.0,
+   "rev_ttm": 31206000.0,
+   "cash": 27761000.0,
+   "fcf_ttm": -64177000.0,
+   "runway_q": 6.351621297349518
+  },
+  {
+   "symbol": "DTIL",
+   "longName": "Precision BioSciences, Inc.",
+   "industry": "Biotechnology",
+   "mcap": 308801760.0,
+   "rev_ttm": 45042000.0,
+   "cash": 81698000.0,
+   "fcf_ttm": -51798000.0,
+   "runway_q": 6.320398470983435
+  },
+  {
+   "symbol": "YARW",
+   "longName": "Yarrow Bioscience Inc",
+   "industry": "Biotechnology",
+   "mcap": 246958432.0,
+   "rev_ttm": 97000.0,
+   "cash": 268860000.0,
+   "fcf_ttm": -95890000.0,
+   "runway_q": 11.215350922932528
+  }
+ ]
+}

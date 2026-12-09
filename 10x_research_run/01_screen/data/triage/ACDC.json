@@ -1,0 +1,62 @@
+{
+ "ticker": "ACDC",
+ "fetched_utc": "2026-12-09T17:36:10+00:00",
+ "press_releases": [
+  {
+   "filed": "2026-11-05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1881487/000110465926122947/tm2629083d1_ex99-1.htm",
+   "chars": 37637,
+   "hits": {
+    "guidance": [
+     "Due to market tightness driven by limited equipment availability and minimal indications of budget exhaustion, we expect less seasonality next quarter than what we have historically experienced.",
+     "Wilks. 1 Outlook In Stimulation Services , ProFrac expects fourth quarter 2026 results to improve sequentially, reflecting continued price increases and steady activity levels, partially offset by customary year-end seasonality. 2027 contracting discussions remain ongoing, with a focus on pricing, duration and the ability to pass through inflationary cost increases.",
+     "In Proppant Production , ProFrac expects fourth quarter 2026 results to improve relative to the third quarter, reflecting recovering throughput at the Company\u2019s West Texas operations.",
+     "Excluding Flotek, the Company expects that capital expenditures will be in a range of $145 million to $165 million for 2026.",
+     "The timing, amount and availability of proceeds from these initiatives are subject to the negotiation and execution of definitive agreements, applicable approvals and other customary closing conditions, and there can be no assurance that these initiatives will be completed on the anticipated terms or timeframe or generate the anticipated proceeds.",
+     "Forward-looking statements may be accompanied by words such as \u201cmay,\u201d \u201cshould,\u201d \u201cexpect,\u201d \u201cintend,\u201d \u201cwill,\u201d \u201cestimate,\u201d \u201canticipate,\u201d \u201cbelieve,\u201d \u201cpredict,\u201d \u201cmomentum,\u201d or similar words."
+    ],
+    "backlog": [],
+    "capacity": [
+     "Total cash and cash equivalents as of September 30, 2026 was approximately $44 million, of which approximately $25 million was related to Flotek and not accessible by the Company. 2 As of September 30, 2026 the Company had approximately $97 million of liquidity, including approximately $19 million of cash and cash equivalents, excluding Flotek, and $79 million of availability under its asset-based",
+     "In July, ProFrac replaced its $275 million asset-based revolving credit facility with a new $300 million asset-based revolving credit facility, increasing commitments and extending the maturity of its revolving borrowings.",
+     "As of September 30, 2026, the maximum availability under the ABL credit facility was limited to the Company\u2019s eligible borrowing base of approximately $245 million, with $148 million of borrowings outstanding and $18 million of letters of credit, resulting in approximately $79 million of remaining availability.",
+     "We believe Net Debt is an important supplemental measure of indebtedness for management and investors because it provides a more complete understanding of our leverage position and borrowing capacity after factoring in cash and cash equivalents.",
+     "We define Free Cash Flow as net cash provided by or (used in) operating activities less investment in property, plant and equipment plus proceeds from sale of assets. 5 Net income (loss) is the GAAP measure most directly comparable to Adjusted EBITDA."
+    ],
+    "contract": [
+     "In September 2026, the Company entered into an amendment to its Alpine term loan agreement that extends the maturity date to February 2030 and reduces scheduled amortization payments to zero through the first quarter of 2028."
+    ],
+    "margin": [],
+    "risk": [
+     "Alpine also continues to monitor its leverage covenant that becomes effective for the quarter ending March 31, 2028 and currently believes that it will be able to meet, modify or further defer that covenant, although there can be no assurance that it will be able to do so."
+    ]
+   }
+  },
+  {
+   "filed": "2026-08-06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1881487/000110465926091463/tm2622356d1_ex99-1.htm",
+   "chars": 35052,
+   "hits": {
+    "guidance": [
+     "Wilks. 1 Outlook In Stimulation Services , ProFrac expects third quarter 2026 results to improve on second quarter performance, driven by pricing increases and steady utilization.",
+     "In Proppant Production , ProFrac expects approximately flat results on stable volumes in the third quarter.",
+     "Excluding Flotek, the Company expects capital expenditures to be in a range of $145 million to $175 million for 2026.",
+     "Forward-looking statements may be accompanied by words such as \u201cmay,\u201d \u201cshould,\u201d \u201cexpect,\u201d \u201cintend,\u201d \u201cwill,\u201d \u201cestimate,\u201d \u201canticipate,\u201d \u201cbelieve,\u201d \u201cpredict,\u201d \u201cmomentum,\u201d or similar words.",
+     "The Company anticipates that subsequent events and developments will cause its assessments to change."
+    ],
+    "backlog": [],
+    "capacity": [
+     "Total cash and cash equivalents as of June 30, 2026 was approximately $19 million, of which approximately $5 million was related to Flotek and not accessible by the Company. 2 As of June 30, 2026 the Company had approximately $72 million of liquidity, including approximately $14 million of cash and cash equivalents, excluding Flotek, and $58 million of availability under its asset-based credit fac",
+     "Subsequent to quarter-end, on July 1, 2026, the Company refinanced and replaced its existing $275 million asset-based revolving credit facility with a new $300 million asset-based revolving credit facility that extends its debt maturity profile and provides enhanced borrowing base terms to support additional liquidity and financial flexibility.",
+     "As of July 1, 2026, the maximum availability under the new ABL credit facility was limited to our eligible borrowing base of approximately $243 million, with $173 million of borrowings outstanding, resulting in approximately $71 million of remaining availability.",
+     "I look forward to continuing as an active leader of the Company in this new capacity.",
+     "We believe Net Debt is an important supplemental measure of indebtedness for management and investors because it provides a more complete understanding of our leverage position and borrowing capacity after factoring in cash and cash equivalents.",
+     "We define Free Cash Flow as net cash provided by or (used in) operating activities less investment in property, plant and equipment plus proceeds from sale of assets."
+    ],
+    "contract": [],
+    "margin": [],
+    "risk": []
+   }
+  }
+ ]
+}

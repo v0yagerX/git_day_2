@@ -1,0 +1,62 @@
+{
+ "ticker": "ARKO",
+ "fetched_utc": "2026-12-09T17:35:26+00:00",
+ "press_releases": [
+  {
+   "filed": "2026-11-05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823794/000119312526448519/arko-ex99_1.htm",
+   "chars": 54053,
+   "hits": {
+    "guidance": [
+     "Reports Third Quarter 2026 Results and Raises Lower End of the Full Year 2026 Adjusted EBITDA Guidance ARKO Corp. (Nasdaq: ARKO) (\u201cARKO\u201d or the \u201cCompany\u201d), one of the largest operators of convenience stores in the United States, ranked by store count and one of the largest fuel wholesalers in North America, today announced financial results for the third quarter ended September 30, 2026, and raise",
+     "The Company expects to continue to convert a meaningful number of additional stores and expects to be largely complete by the end of 2027.",
+     "In 2026, the Company expects to complete more than 25 store remodels, of which 11 have been completed to date, all which feature the fas craves food and beverage elements.",
+     "For the Three Months Ended September 30, For the Nine Months Ended September 30, Fleet Fueling Segment 2026 2025 2026 2025 Number of sites at beginning of period 290 287 295 280 Newly opened or reopened sites 4 2 5 11 Closed or divested sites \u2014 (1 ) (6 ) (3 ) Number of sites at end of period 294 288 294 288 Full Year 2026 Guidance Based on its performance through the first nine months of 2026, cur",
+     "The Company now expects full year 2026 Adjusted EBITDA to be in the range of $250 million and $265 million, compared with its previous guidance of $245 million and $265 million.",
+     "The Company is also increasing its outlook for average annual retail fuel margin to a range of 47.0 cents per gallon to 49.0 cents per gallon, with higher margins expected to offset anticipated lower retail fuel volumes."
+    ],
+    "backlog": [],
+    "capacity": [
+     "Our wholesale segment supplies fuel to independent dealers and consignment agents; our fleet fueling segment includes the operation of proprietary and third-party cardlock locations (unstaffed fueling locations), and commissions from the sales of fuel using proprietary fuel cards that provide customers access to a nationwide network of fueling sites; and our GPMP segment primarily engages in inter",
+     "Detailed information about these factors and additional important factors can be found in the documents that the Company files with the Securities and Exchange Commission, such as Form 10-K, Form 10-Q and Form 8-K."
+    ],
+    "contract": [
+     "The Company has an aggregate of approximately 55 additional sites committed under letter of intent, under contract or already converted since quarter end.",
+     "Strategic Acquisition Transaction Announcement Highlights \u2022 On August 4, 2026, APC entered into an asset purchase agreement to acquire the business of USPP, a vertically integrated fuel supply and distribution platform serving customers throughout the Great Lakes region."
+    ],
+    "margin": [
+     "The Board declared a quarterly dividend of $0.03 per share of common stock to be paid on December 3, 2026 to stockholders of record as of November 20, 2026."
+    ],
+    "risk": [
+     "Adjusted EBITDA further adjusts EBITDA by excluding the gain or loss on disposal of assets, impairment charges, acquisition and divestiture costs, share-based compensation expense, other non-cash items, certain litigation expenses, and other unusual or non-recurring charges."
+    ]
+   }
+  },
+  {
+   "filed": "2026-11-04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823794/000119312526447169/arko-ex99_1.htm",
+   "chars": 51700,
+   "hits": {
+    "guidance": [
+     "Reports Third Quarter 2026 Results, Raises Full Year 2026 Guidance and Declares Quarterly Dividend ARKO Petroleum Corp. (Nasdaq: APC) (\u201cAPC\u201d or the \u201cCompany\u201d), one of the largest fuel wholesalers in North America, today announced financial results for the third quarter ended September 30, 2026, raised its full year 2026 financial guidance and declared a quarterly dividend of $0.50 per share.",
+     "The Company expects that ARKO Parent will continue to convert a meaningful number of additional stores, and expects ARKO Parent to be largely complete by the end of 2027.",
+     "These forward-looking statements are distinguished by use of words such as \u201caccretive,\u201d \u201canticipate,\u201d \u201caim,\u201d \u201cbelieve,\u201d \u201ccontinue,\u201d \u201ccould,\u201d \u201cestimate,\u201d \u201cexpect,\u201d \u201cguidance,\u201d \u201cintends,\u201d \u201cmay,\u201d \u201cmight,\u201d \u201cplan,\u201d \u201cpossible,\u201d \u201cpotential,\u201d \u201cpredict,\u201d \u201cproject,\u201d \u201cshould,\u201d \u201cwill,\u201d \u201cwould\u201d and the negative of these terms, and similar references to future periods."
+    ],
+    "backlog": [],
+    "capacity": [
+     "Detailed information about these factors and additional important factors can be found in the documents that the Company files with the Securities and Exchange Commission, such as Form 10-K, Form 10-Q and Form 8-K."
+    ],
+    "contract": [
+     "ARKO Parent has an aggregate of approximately 55 additional sites committed under letter of intent, under contract or already converted since quarter end.",
+     "Strategic Acquisition Transaction Announcement Highlights \u2022 On August 4, 2026, entered into an asset purchase agreement to acquire the business of USPP, a vertically integrated fuel supply and distribution platform serving customers throughout the Great Lakes region."
+    ],
+    "margin": [
+     "The Board declared a quarterly dividend of $0.50 per share of common stock to be paid on November 30, 2026 to stockholders of record as of November 18, 2026."
+    ],
+    "risk": [
+     "Adjusted EBITDA further adjusts EBITDA by excluding the gain or loss on disposal of assets, impairment charges, acquisition costs, share-based compensation expense, other non-cash items, and other unusual or non-recurring charges."
+    ]
+   }
+  }
+ ]
+}

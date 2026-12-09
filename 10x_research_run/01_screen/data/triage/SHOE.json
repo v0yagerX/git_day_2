@@ -1,0 +1,55 @@
+{
+ "ticker": "SHOE",
+ "fetched_utc": "2026-12-09T17:35:24+00:00",
+ "press_releases": [
+  {
+   "filed": "2026-11-24",
+   "url": "https://www.sec.gov/Archives/edgar/data/895447/000119312526473085/shoe-ex99_1.htm",
+   "chars": 35213,
+   "hits": {
+    "guidance": [
+     "EX-99.1 2 shoe-ex99_1.htm EX-99.1 EX-99.1 EX-99.1 SHOE STATION GROUP REPORTS THIRD QUARTER 2026 RESULTS November 24, 2026 FOR IMMEDIATE RELEASE FORT MILL, SC - Shoe Station Group, Inc. (Nasdaq: SHOE) (the \u201cCompany\u201d), a leading omnichannel retailer of footwear and accessories for the family, today reported results for the third quarter ended October 31, 2026 and updated its Fiscal 2026 guidance.",
+     "Merchandise margin in the third quarter of 2025 included a temporary benefit from raising prices in advance of increasing tariff-related costs.",
+     "The Company\u2019s Adjusted EPS, reduction in Adjusted SG&A and Adjusted Tax Rate guidance exclude the $13.6 million of non-recurring pre-tax charges related to its CEO Transition and the Strategic Review recorded during the first quarter of 2026 and approximately $4.0 million of expenses expected to be incurred in the fourth quarter of 2026 to return certain rebannered stores to their original store c",
+     "Adjusted EPS and Adjusted Tax Rate guidance also exclude the $18.0 million non-cash goodwill impairment charge recorded during the third quarter of 2026.",
+     "A reconciliation of the adjusted guidance measures to the corresponding GAAP guidance measures is provided in a table at the end of this press release.",
+     "Forward-looking statements can be identified by, among other things, the use of forward-looking 4 terms such as \u201cbelieves,\u201d \u201cexpects,\u201d \u201caims,\u201d \u201con track,\u201d \u201cmay,\u201d \u201cwill,\u201d \u201cshould,\u201d \u201cseeks,\u201d \u201cpro forma,\u201d \u201canticipates,\u201d \u201cintends\u201d or the negative of any of these terms, or comparable terminology, or by discussions of strategy or intentions."
+    ],
+    "backlog": [],
+    "capacity": [],
+    "contract": [],
+    "margin": [],
+    "risk": [
+     "Merchandise margin in the third quarter of 2025 included a temporary benefit from raising prices in advance of increasing tariff-related costs.",
+     "Excluding the non-cash goodwill impairment charge recorded in the quarter, non-GAAP adjusted net income (\u201cAdjusted Net Income\u201d) and Adjusted EPS were $1.3 million and $0.05 per diluted share, respectively.",
+     "Goodwill Impairment Due to the decline in the Company\u2019s financial performance and stock price through the third quarter of 2026, a quantitative impairment assessment was performed on its reporting unit.",
+     "The Company concluded that a non-cash goodwill impairment charge was required because the carrying value of its reporting unit exceeded its estimated fair value.",
+     "As a result, the Company recorded a non-cash goodwill impairment charge of approximately $18.0 million in the third quarter of 2026.",
+     "The impairment reflects recent operating performance and updated expectations for the business, which resulted in a reduction in the estimated fair value of the reporting unit relative to its carrying value."
+    ]
+   }
+  },
+  {
+   "filed": "2026-09-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/895447/000119312526387134/shoe-ex99_1.htm",
+   "chars": 30736,
+   "hits": {
+    "guidance": [
+     "EX-99.1 2 shoe-ex99_1.htm EX-99.1 EX-99.1 EX-99.1 SHOE STATION GROUP REPORTS SECOND QUARTER 2026 RESULTS September 10, 2026 FOR IMMEDIATE RELEASE FORT MILL, S.C. - Shoe Station Group, Inc. (Nasdaq: SHOE) (the \u201cCompany\u201d), a leading omnichannel retailer of footwear and accessories for the family, today reported results for the second quarter ended August 1, 2026 and updated its Fiscal 2026 guidance.",
+     "The significant improvement in our fiscal August back-to-school results reflects the better and more localized assortments in athletic footwear,\u201d said Cliff Sifford, Interim President and Chief Executive Officer. \u201cThe majority of our fall merchandise has been allocated with localized assortments, which we expect to further benefit sales performance, and we believe our boot assortment is outstandin",
+     "These actions do not change our expectation that the promotional environment will persist through the balance of the year, and our updated guidance reflects that environment.",
+     "The Company does not expect to rebanner any additional stores for the remainder of Fiscal 2026.",
+     "Merchandise margin in the second quarter of 2025 included a temporary benefit from raising prices in advance of increasing tariff-related costs.",
+     "The Company\u2019s Adjusted EPS, reduction in Adjusted SG&A and Adjusted Tax Rate guidance excludes the $13.6 million of non-recurring pre-tax charges related to its CEO Transition and the Strategic Review recorded during the first quarter of 2026."
+    ],
+    "backlog": [],
+    "capacity": [],
+    "contract": [],
+    "margin": [],
+    "risk": [
+     "Merchandise margin in the second quarter of 2025 included a temporary benefit from raising prices in advance of increasing tariff-related costs."
+    ]
+   }
+  }
+ ]
+}

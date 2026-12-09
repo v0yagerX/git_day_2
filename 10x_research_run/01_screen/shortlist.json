@@ -1,0 +1,2612 @@
+{
+ "meta": {
+  "generated_utc": "2026-12-09T17:46:48+00:00",
+  "run": "10x pipeline Stage 1",
+  "n": 12,
+  "rank_basis": "triage_priority (score x sqrt(min(bull_ceiling,15)/10)) + triage_adj (-5..+5, web-triage evidence)",
+  "method": "See 01_screen/STAGE1_PLAN.md and screen_report.md; funnel in funnel_log.json",
+  "units": "fractions (0.25 = 25%); currency USD unless noted"
+ },
+ "candidates": [
+  {
+   "ticker": "KLIC",
+   "name": "Kulicke and Soffa Industries, Inc.",
+   "archetype": "A",
+   "archetypes_qualified": "AC",
+   "sector": "Technology",
+   "industry": "Semiconductor Equipment & Materials",
+   "cik": 56978,
+   "score": 91.2,
+   "triage_priority": 104.6,
+   "triage_adj": 5,
+   "rank_score": 109.6,
+   "score_breakdown": {
+    "g": 30.0,
+    "m": 16.0,
+    "v": 15.0,
+    "b": 3.2,
+    "d": 15.0,
+    "bs": 9.7,
+    "size": 2.3,
+    "align": 0,
+    "penalty": 0
+   },
+   "bull_ceiling_5y": {
+    "value": 13.14,
+    "detail": {
+     "g_used": 0.4,
+     "target_opm": 0.25,
+     "own_peak_annual_opm": 0.313,
+     "rev_y5": 6362113712.6399975,
+     "exit_ev_ebit": 25,
+     "dilution_5y": 1.0
+    },
+    "note": "Stage-1 screening gate only (generous assumptions); Stage 2 must rebuild the bridge"
+   },
+   "high_risk_bucket": false,
+   "snapshot": {
+    "price": {
+     "value": 57.95,
+     "source": "yfinance screener (Yahoo)",
+     "fetched_utc": "2026-12-09T16:55:18+00:00"
+    },
+    "market_cap": {
+     "value": 3064552192.0,
+     "source": "yfinance screener (Yahoo)",
+     "fetched_utc": "2026-12-09T16:55:18+00:00"
+    },
+    "enterprise_value": {
+     "value": 2547526192.0,
+     "source": "derived: mkt cap + SEC debt - SEC cash & ST inv",
+     "fetched_utc": "2026-12-09T17:05:22+00:00"
+    },
+    "ttm_revenue": {
+     "value": 1182936000.0,
+     "source": "SEC XBRL us-gaap:Revenues",
+     "period_end": "2026-10-03",
+     "fetched_utc": "2026-12-09T17:05:22+00:00"
+    },
+    "rev_growth_ttm": {
+     "value": 0.8085466478922336,
+     "source": "derived",
+     "period_end": "2026-10-03",
+     "fetched_utc": "2026-12-09T17:05:22+00:00"
+    },
+    "rev_yoy_latest_q": {
+     "value": 1.3106872120659163,
+     "source": "derived",
+     "period_end": "2026-10-03",
+     "fetched_utc": "2026-12-09T17:05:22+00:00"
+    },
+    "rev_accel_2q": {
+     "value": 0.8128972796026173,
+     "source": "q0 YoY minus q-2 YoY",
+     "period_end": "2026-10-03",
+     "fetched_utc": "2026-12-09T17:05:22+00:00"
+    },
+    "gross_margin_ttm": {
+     "value": 0.4840219589225452,
+     "source": "SEC XBRL us-gaap:GrossProfit",
+     "period_end": "2026-10-03",
+     "fetched_utc": "2026-12-09T17:05:22+00:00"
+    },
+    "gross_margin_ttm_prior": {
+     "value": 0.4249030318874879,
+     "source": "SEC XBRL us-gaap:GrossProfit",
+     "period_end": "2025-10-04",
+     "fetched_utc": "2026-12-09T17:05:22+00:00"
+    },
+    "op_margin_ttm": {
+     "value": 0.1790485706749985,
+     "source": "SEC XBRL us-gaap:OperatingIncomeLoss",
+     "period_end": "2026-10-03",
+     "fetched_utc": "2026-12-09T17:05:22+00:00"
+    },
+    "op_margin_ttm_prior": {
+     "value": -0.0049290531295053674,
+     "source": "SEC XBRL",
+     "period_end": "2025-10-04",
+     "fetched_utc": "2026-12-09T17:05:22+00:00"
+    },
+    "fcf_ttm": {
+     "value": 50096000.0,
+     "source": "derived OCF - capex",
+     "period_end": "2026-10-03",
+     "fetched_utc": "2026-12-09T17:05:22+00:00"
+    },
+    "fcf_margin_ttm": {
+     "value": 0.0423488675634184,
+     "source": "derived",
+     "period_end": "2026-10-03",
+     "fetched_utc": "2026-12-09T17:05:22+00:00"
+    },
+    "ebitda_ttm": {
+     "value": 226391000.0,
+     "source": "derived OpInc + D&A (SEC XBRL)",
+     "period_end": "2026-10-03",
+     "fetched_utc": "2026-12-09T17:05:22+00:00"
+    },
+    "sbc_pct_rev": {
+     "value": 0.02270621572088431,
+     "source": "derived",
+     "period_end": "2026-10-03",
+     "fetched_utc": "2026-12-09T17:05:22+00:00"
+    },
+    "cash_and_st_inv": {
+     "value": 517026000.0,
+     "source": "SEC XBRL us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "period_end": "2026-10-03",
+     "fetched_utc": "2026-12-09T17:05:22+00:00"
+    },
+    "total_debt": {
+     "value": 0.0,
+     "source": "SEC XBRL max-of-candidates [LTD+STB] tags=[]",
+     "period_end": "2026-10-03",
+     "fetched_utc": "2026-12-09T17:05:22+00:00"
+    },
+    "share_cagr": {
+     "value": -0.0244330810043512,
+     "source": "SEC XBRL diluted WASO",
+     "fetched_utc": "2026-12-09T17:05:22+00:00"
+    },
+    "diluted_shares_latest_q": {
+     "value": 53432000.0,
+     "source": "SEC XBRL us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding",
+     "period_end": "2026-10-03",
+     "fetched_utc": "2026-12-09T17:05:22+00:00"
+    },
+    "cover_page_shares": {
+     "value": 52882698.0,
+     "source": "SEC XBRL dei:EntityCommonStockSharesOutstanding (cover page)",
+     "period_end": "2026-11-13",
+     "fetched_utc": "2026-12-09T17:05:22+00:00"
+    },
+    "rpo": {
+     "value": null,
+     "source": "UNVERIFIED",
+     "period_end": "2026-10-03",
+     "fetched_utc": "2026-12-09T17:05:22+00:00"
+    },
+    "rpo_prior_year": {
+     "value": null,
+     "source": "SEC XBRL",
+     "period_end": null,
+     "fetched_utc": "2026-12-09T17:05:22+00:00"
+    },
+    "ev_sales": {
+     "value": 2.153562147064592,
+     "source": "derived"
+    },
+    "ev_ebitda": {
+     "value": 11.25277149710015,
+     "source": "derived"
+    },
+    "insider_pct_gt10": {
+     "value": false,
+     "source": "yfinance screener pctheldinsider filter"
+    },
+    "insider_open_mkt_buyers_6m": {
+     "value": 0.0,
+     "usd": 0.0,
+     "source": "yfinance insider_transactions (SEC Form 4 feed)"
+    }
+   },
+   "flags": [
+    "DEBT_TAGS_ABSENT_ASSUMED_0"
+   ],
+   "catalyst_hint": "Thermocompression (TCB) advanced-packaging ramp on top of a ball-bonder cyclical recovery; company guided Q1 FY27 revenue ~$410M +/-$20M and targets $150-200M of TCB revenue in FY27 with capacity for ~$400M/yr.",
+   "catalyst_timing": "Q1-Q2 FY27 prints (Feb & May 2027); FY27 TCB run-rate exit Sept 2027",
+   "red_flags_found": [
+    "Mgmt flagged weaker 2H FY27 visibility",
+    "Hybrid-bonding product timing slipped",
+    "Semicap cyclicality: FY peak-to-trough revenue swings >50% historically (verify in Stage 2)"
+   ],
+   "founder_led": null,
+   "reason": "Net-cash semicap supplier whose SEC quarterly revenue rose from $148M (Jun-25) to $410M (Oct-26) with operating margin expanding to 21% in the latest quarter, giving a 13.1x SEC-derived 5Y ceiling. Web triage confirms the Q4 FY26 report guided another ~$410M quarter and a $150-200M FY27 TCB target, though 2H FY27 visibility is weaker.",
+   "triage_sources": [
+    "https://finviz.com/news/424851/kulicke-soffa-reports-fourth-quarter-2026-results",
+    "https://www.earningswhispers.com/article/KLIC/r2958"
+   ],
+   "ibkr_price_check": {
+    "conid": 270963,
+    "last": 57.95,
+    "prior_close": null,
+    "status": "REALTIME",
+    "ts_utc": "2026-12-09T17:21:57+00:00",
+    "source": "IBKR connector get_price_snapshot (SMART)",
+    "yf_price": 57.95,
+    "divergence_pct": 0.0
+   },
+   "sec_data_pack": "01_screen/data/shortlist_enriched/KLIC.json"
+  },
+  {
+   "ticker": "LEGN",
+   "name": "Legend Biotech Corporation",
+   "archetype": "A",
+   "archetypes_qualified": "A",
+   "sector": "Healthcare",
+   "industry": "Biotechnology",
+   "cik": 1801198,
+   "score": 73.9,
+   "triage_priority": 83.8,
+   "triage_adj": 5,
+   "rank_score": 88.8,
+   "score_breakdown": {
+    "g": 30.0,
+    "m": 9.8,
+    "v": 15.0,
+    "b": 0.0,
+    "d": 7.1,
+    "bs": 9.8,
+    "size": 2.1,
+    "align": 5,
+    "penalty": -5
+   },
+   "bull_ceiling_5y": {
+    "value": 12.87,
+    "detail": {
+     "g_used": 0.4,
+     "target_opm": 0.25,
+     "own_peak_annual_opm": -0.133,
+     "rev_y5": 7305198853.119997,
+     "exit_ev_ebit": 25,
+     "dilution_5y": 1.111
+    },
+    "note": "Stage-1 screening gate only (generous assumptions); Stage 2 must rebuild the bridge"
+   },
+   "high_risk_bucket": false,
+   "snapshot": {
+    "price": {
+     "value": 16.6801,
+     "source": "yfinance screener (Yahoo)",
+     "fetched_utc": "2026-12-09T16:55:18+00:00"
+    },
+    "market_cap": {
+     "value": 3235422720.0,
+     "source": "yfinance screener (Yahoo)",
+     "fetched_utc": "2026-12-09T16:55:18+00:00"
+    },
+    "enterprise_value": {
+     "value": 2652622720.0,
+     "source": "derived: mkt cap + SEC debt - SEC cash & ST inv",
+     "fetched_utc": "2026-12-09T17:03:50+00:00"
+    },
+    "ttm_revenue": {
+     "value": 1358288000.0,
+     "source": "SEC XBRL ifrs-full:RevenueFromContractsWithCustomers",
+     "period_end": "2025-12-31",
+     "fetched_utc": "2026-12-09T17:03:50+00:00"
+    },
+    "rev_growth_ttm": {
+     "value": 0.6400733301450661,
+     "source": "derived",
+     "period_end": "2025-12-31",
+     "fetched_utc": "2026-12-09T17:03:50+00:00"
+    },
+    "rev_yoy_latest_q": {
+     "value": 0.3197503671071953,
+     "source": "derived",
+     "period_end": "2025-12-31",
+     "fetched_utc": "2026-12-09T17:03:50+00:00"
+    },
+    "rev_accel_2q": {
+     "value": 1.5637204985927236,
+     "source": "q0 YoY minus q-2 YoY",
+     "period_end": "2025-12-31",
+     "fetched_utc": "2026-12-09T17:03:50+00:00"
+    },
+    "gross_margin_ttm": {
+     "value": 0.5699218427903361,
+     "source": "SEC XBRL rev - ifrs-full:CostOfSales",
+     "period_end": "2025-12-31",
+     "fetched_utc": "2026-12-09T17:03:50+00:00"
+    },
+    "gross_margin_ttm_prior": {
+     "value": 0.6550294914713853,
+     "source": "SEC XBRL rev - ifrs-full:CostOfSales",
+     "period_end": "2024-12-31",
+     "fetched_utc": "2026-12-09T17:03:50+00:00"
+    },
+    "op_margin_ttm": {
+     "value": 0.0251036599012875,
+     "source": "SEC XBRL ifrs-full:ProfitLossFromOperatingActivities",
+     "period_end": "2025-12-31",
+     "fetched_utc": "2026-12-09T17:03:50+00:00"
+    },
+    "op_margin_ttm_prior": {
+     "value": null,
+     "source": "SEC XBRL",
+     "period_end": "2024-12-31",
+     "fetched_utc": "2026-12-09T17:03:50+00:00"
+    },
+    "fcf_ttm": {
+     "value": -187074000.0,
+     "source": "derived OCF - capex",
+     "period_end": "2025-12-31",
+     "fetched_utc": "2026-12-09T17:03:50+00:00"
+    },
+    "fcf_margin_ttm": {
+     "value": -0.1377277867433121,
+     "source": "derived",
+     "period_end": "2025-12-31",
+     "fetched_utc": "2026-12-09T17:03:50+00:00"
+    },
+    "ebitda_ttm": {
+     "value": null,
+     "source": "derived OpInc + D&A (SEC XBRL)",
+     "period_end": "2025-12-31",
+     "fetched_utc": "2026-12-09T17:03:50+00:00"
+    },
+    "sbc_pct_rev": {
+     "value": null,
+     "source": "derived",
+     "period_end": "2025-12-31",
+     "fetched_utc": "2026-12-09T17:03:50+00:00"
+    },
+    "cash_and_st_inv": {
+     "value": 901900000.0,
+     "source": "SEC XBRL ifrs-full:CashAndCashEquivalents",
+     "period_end": "2025-12-31",
+     "fetched_utc": "2026-12-09T17:03:50+00:00"
+    },
+    "total_debt": {
+     "value": 319100000.0,
+     "source": "SEC XBRL max-of-candidates [IFRS] tags=['Borrowings', 'CurrentBorrowingsAndCurrentPortionOfNoncurrentBorrowings']",
+     "period_end": "2025-12-31",
+     "fetched_utc": "2026-12-09T17:03:50+00:00"
+    },
+    "share_cagr": {
+     "value": 0.0212475035697021,
+     "source": "yfinance shares-outstanding history (3.0y)",
+     "fetched_utc": "2026-12-09T17:03:50+00:00"
+    },
+    "diluted_shares_latest_q": {
+     "value": null,
+     "source": "UNVERIFIED",
+     "period_end": null,
+     "fetched_utc": "2026-12-09T17:03:50+00:00"
+    },
+    "cover_page_shares": {
+     "value": 369886369.0,
+     "source": "SEC XBRL dei:EntityCommonStockSharesOutstanding (cover page)",
+     "period_end": "2025-12-31",
+     "fetched_utc": "2026-12-09T17:03:50+00:00"
+    },
+    "rpo": {
+     "value": null,
+     "source": "UNVERIFIED",
+     "period_end": "2025-12-31",
+     "fetched_utc": "2026-12-09T17:03:50+00:00"
+    },
+    "rpo_prior_year": {
+     "value": null,
+     "source": "SEC XBRL",
+     "period_end": null,
+     "fetched_utc": "2026-12-09T17:03:50+00:00"
+    },
+    "ev_sales": {
+     "value": 1.952916259291108,
+     "source": "derived"
+    },
+    "ev_ebitda": {
+     "value": null,
+     "source": "derived"
+    },
+    "insider_pct_gt10": {
+     "value": false,
+     "source": "yfinance screener pctheldinsider filter"
+    },
+    "insider_open_mkt_buyers_6m": {
+     "value": 2.0,
+     "usd": 682600.0,
+     "source": "yfinance insider_transactions (SEC Form 4 feed)"
+    }
+   },
+   "flags": [
+    "ATM/SHELF>=2(-5)",
+    "FLAG_ATM",
+    "FLAG_MCAP_MISMATCH",
+    "STALE_FINANCIALS",
+    "YF_REFRESHED"
+   ],
+   "catalyst_hint": "Carvykti (cilta-cel, J&J collaboration) scale-up: Q3-26 net trade sales ~$710M (+36% YoY); first company-wide profitable quarter (Q2-26 adj. net income $63M); peak-sales ambition >$5B; in-vivo CAR-T (LB2501) IND cleared.",
+   "catalyst_timing": "Quarterly Carvykti prints; earlier-line (CARTITUDE) label/uptake 2027; LB2501 Phase 1 data 2027-28",
+   "red_flags_found": [
+    "Profit split with J&J caps Legend's economics at ~50%",
+    "Competition from bispecifics (Tecvayli/Talvey) and in-vivo CAR-T",
+    "ATM/shelf on file (-5 in score)",
+    "FPI filer (6-K) - quarterly XBRL sparse; TTM from Yahoo",
+    "New CEO (Ingrid Zhang)",
+    "Data note: MCAP_MISMATCH flag is an ADS-ratio artifact - 20-F FY2025 cover: 369,886,369 ordinary shares, 1 ADS = 2 ordinary shares (=184.9M ADS)"
+   ],
+   "founder_led": null,
+   "reason": "Commercial-stage CAR-T company passing the profitability inflection with ~$900M cash and revenue growth of 64% TTM (Yahoo-refreshed; SEC FPI data annual-only), 12.9x 5Y ceiling. Web triage confirms Carvykti net trade sales of ~$710M in Q3 2026 (+36% YoY) and the first company-wide profitable quarter in Q2 2026.",
+   "triage_sources": [
+    "https://biospace.com/press-releases/legend-biotech-reports-third-quarter-2026-results-and-recent-highlights",
+    "https://www.biospace.com/press-releases/legend-biotech-reports-second-quarter-2026-results-and-recent-highlights",
+    "https://www.sec.gov/Archives/edgar/data/1801198/000180119826000008/legn-20251231.htm"
+   ],
+   "ibkr_price_check": {
+    "conid": 425569443,
+    "last": 16.83,
+    "prior_close": null,
+    "status": "REALTIME",
+    "ts_utc": "2026-12-09T17:42:18+00:00",
+    "source": "IBKR connector get_price_snapshot (SMART)",
+    "yf_price": 16.6801,
+    "divergence_pct": 0.9
+   },
+   "sec_data_pack": "01_screen/data/shortlist_enriched/LEGN.json"
+  },
+  {
+   "ticker": "ERO",
+   "name": "Ero Copper Corp.",
+   "archetype": "C",
+   "archetypes_qualified": "C",
+   "sector": "Basic Materials",
+   "industry": "Copper",
+   "cik": 1853860,
+   "score": 73.9,
+   "triage_priority": 79.6,
+   "triage_adj": 2,
+   "rank_score": 81.6,
+   "score_breakdown": {
+    "g": 12.0,
+    "m": 20.0,
+    "v": 14.6,
+    "b": 6.0,
+    "d": 11.6,
+    "bs": 6.9,
+    "size": 2.8,
+    "align": 0,
+    "penalty": 0
+   },
+   "bull_ceiling_5y": {
+    "value": 11.59,
+    "detail": {
+     "g_used": 0.3,
+     "target_opm": 0.401,
+     "own_peak_annual_opm": 0.556,
+     "rev_y5": 4496562441.150001,
+     "exit_ev_ebit": 18,
+     "dilution_5y": 1.199
+    },
+    "note": "Stage-1 screening gate only (generous assumptions); Stage 2 must rebuild the bridge"
+   },
+   "high_risk_bucket": false,
+   "snapshot": {
+    "price": {
+     "value": 22.12,
+     "source": "yfinance screener (Yahoo)",
+     "fetched_utc": "2026-12-09T16:55:18+00:00"
+    },
+    "market_cap": {
+     "value": 2309753088.0,
+     "source": "yfinance screener (Yahoo)",
+     "fetched_utc": "2026-12-09T16:55:18+00:00"
+    },
+    "enterprise_value": {
+     "value": 2671825088.0,
+     "source": "derived: mkt cap + SEC debt - SEC cash & ST inv (debt from Yahoo)",
+     "fetched_utc": "2026-12-09T17:02:19+00:00"
+    },
+    "ttm_revenue": {
+     "value": 1211055000.0,
+     "source": "SEC XBRL ifrs-full:RevenueFromContractsWithCustomers",
+     "period_end": "2025-12-31",
+     "fetched_utc": "2026-12-09T17:02:19+00:00"
+    },
+    "rev_growth_ttm": {
+     "value": 0.6710876346864174,
+     "source": "derived",
+     "period_end": "2025-12-31",
+     "fetched_utc": "2026-12-09T17:02:19+00:00"
+    },
+    "rev_yoy_latest_q": {
+     "value": 0.9652722878503828,
+     "source": "derived",
+     "period_end": "2025-12-31",
+     "fetched_utc": "2026-12-09T17:02:19+00:00"
+    },
+    "rev_accel_2q": {
+     "value": null,
+     "source": "q0 YoY minus q-2 YoY",
+     "period_end": "2025-12-31",
+     "fetched_utc": "2026-12-09T17:02:19+00:00"
+    },
+    "gross_margin_ttm": {
+     "value": 0.4634934003823113,
+     "source": "SEC XBRL ifrs-full:GrossProfit",
+     "period_end": "2025-12-31",
+     "fetched_utc": "2026-12-09T17:02:19+00:00"
+    },
+    "gross_margin_ttm_prior": {
+     "value": 0.383943741640245,
+     "source": "SEC XBRL ifrs-full:GrossProfit",
+     "period_end": "2024-12-31",
+     "fetched_utc": "2026-12-09T17:02:19+00:00"
+    },
+    "op_margin_ttm": {
+     "value": 0.4011461081453774,
+     "source": "SEC XBRL ifrs-full:ProfitLossFromOperatingActivities",
+     "period_end": "2025-12-31",
+     "fetched_utc": "2026-12-09T17:02:19+00:00"
+    },
+    "op_margin_ttm_prior": {
+     "value": 0.2316191715629047,
+     "source": "SEC XBRL",
+     "period_end": "2024-12-31",
+     "fetched_utc": "2026-12-09T17:02:19+00:00"
+    },
+    "fcf_ttm": {
+     "value": 253720000.0,
+     "source": "derived OCF - capex",
+     "period_end": "2025-12-31",
+     "fetched_utc": "2026-12-09T17:02:19+00:00"
+    },
+    "fcf_margin_ttm": {
+     "value": 0.2095032843264756,
+     "source": "derived",
+     "period_end": "2025-12-31",
+     "fetched_utc": "2026-12-09T17:02:19+00:00"
+    },
+    "ebitda_ttm": {
+     "value": 272142000.0,
+     "source": "derived OpInc + D&A (SEC XBRL)",
+     "period_end": "2025-12-31",
+     "fetched_utc": "2026-12-09T17:02:19+00:00"
+    },
+    "sbc_pct_rev": {
+     "value": 0.03127847257216445,
+     "source": "derived",
+     "period_end": "2025-12-31",
+     "fetched_utc": "2026-12-09T17:02:19+00:00"
+    },
+    "cash_and_st_inv": {
+     "value": 105442000.0,
+     "source": "SEC XBRL ifrs-full:CashAndCashEquivalents",
+     "period_end": "2025-12-31",
+     "fetched_utc": "2026-12-09T17:02:19+00:00"
+    },
+    "total_debt": {
+     "value": 467514000.0,
+     "source": "yfinance quarterly BS (SEC tags absent)",
+     "period_end": "2025-12-31",
+     "fetched_utc": "2026-12-09T17:02:19+00:00"
+    },
+    "share_cagr": {
+     "value": 0.0369619811570107,
+     "source": "yfinance shares-outstanding history (3.0y)",
+     "fetched_utc": "2026-12-09T17:02:19+00:00"
+    },
+    "diluted_shares_latest_q": {
+     "value": null,
+     "source": "UNVERIFIED",
+     "period_end": null,
+     "fetched_utc": "2026-12-09T17:02:19+00:00"
+    },
+    "cover_page_shares": {
+     "value": 104192288.0,
+     "source": "SEC XBRL dei:EntityCommonStockSharesOutstanding (cover page)",
+     "period_end": "2025-12-31",
+     "fetched_utc": "2026-12-09T17:02:19+00:00"
+    },
+    "rpo": {
+     "value": null,
+     "source": "UNVERIFIED",
+     "period_end": "2025-12-31",
+     "fetched_utc": "2026-12-09T17:02:19+00:00"
+    },
+    "rpo_prior_year": {
+     "value": null,
+     "source": "SEC XBRL",
+     "period_end": null,
+     "fetched_utc": "2026-12-09T17:02:19+00:00"
+    },
+    "ev_sales": {
+     "value": 2.2061963230406545,
+     "source": "derived"
+    },
+    "ev_ebitda": {
+     "value": 9.817760904233818,
+     "source": "derived"
+    },
+    "insider_pct_gt10": {
+     "value": false,
+     "source": "yfinance screener pctheldinsider filter"
+    },
+    "insider_open_mkt_buyers_6m": {
+     "value": 0.0,
+     "usd": 0.0,
+     "source": "yfinance insider_transactions (SEC Form 4 feed)"
+    }
+   },
+   "flags": [
+    "ANNUAL_ONLY",
+    "DEBT_FROM_YF",
+    "STALE_FINANCIALS",
+    "YF_REFRESHED"
+   ],
+   "catalyst_hint": "Tucuma copper mine ramp (2026 Tucuma guidance 32.5-37.5kt) lifting consolidated copper to 67.5-77.5kt guidance; leverage to copper price in an electrification/AI-power capex wave.",
+   "catalyst_timing": "Tucuma nameplate throughput through 2026-27; quarterly production reports",
+   "red_flags_found": [
+    "C1 cash-cost guidance raised to $2.25-2.45/lb",
+    "Single-country (Brazil) operating risk",
+    "Pure copper-price beta - margins in ceiling assume ~40% op margin",
+    "ANNUAL_ONLY SEC data (40-F/6-K filer); TTM from Yahoo",
+    "Net debt ~$360M"
+   ],
+   "founder_led": null,
+   "reason": "Mid-tier copper producer where latest-quarter revenue nearly doubled YoY (Yahoo-refreshed; SEC annual revenue $470M FY24 -> $786M FY25) as Tucuma ramps, with an 11.6x C-archetype ceiling. Web/SEC triage confirms 2026 consolidated guidance of 67.5-77.5kt copper, but C1 cost guidance was raised and returns are copper-price dependent.",
+   "triage_sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001853860/000162828026053508/erocopper-mdax2026q2.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001853860/000162828026053508/erocopper-pressreleasex202.htm"
+   ],
+   "ibkr_price_check": {
+    "conid": 491932200,
+    "last": 22.04,
+    "prior_close": 22.14,
+    "status": "REALTIME",
+    "ts_utc": "2026-12-09T17:41:14+00:00",
+    "source": "IBKR connector get_price_snapshot (SMART)",
+    "yf_price": 22.12,
+    "divergence_pct": -0.36
+   },
+   "sec_data_pack": "01_screen/data/shortlist_enriched/ERO.json"
+  },
+  {
+   "ticker": "OMDA",
+   "name": "Omada Health, Inc.",
+   "archetype": "A",
+   "archetypes_qualified": "A",
+   "sector": "Healthcare",
+   "industry": "Health Information Services",
+   "cik": 1611115,
+   "score": 72.8,
+   "triage_priority": 74.7,
+   "triage_adj": 2,
+   "rank_score": 76.7,
+   "score_breakdown": {
+    "g": 12.0,
+    "m": 24.4,
+    "v": 15.0,
+    "b": 1.5,
+    "d": 5.0,
+    "bs": 10.0,
+    "size": 4.9,
+    "align": 0,
+    "penalty": 0
+   },
+   "bull_ceiling_5y": {
+    "value": 10.55,
+    "detail": {
+     "g_used": 0.303,
+     "target_opm": 0.25,
+     "own_peak_annual_opm": -0.046,
+     "rev_y5": 1252636171.5308015,
+     "exit_ev_ebit": 25,
+     "dilution_5y": 1.0
+    },
+    "note": "Stage-1 screening gate only (generous assumptions); Stage 2 must rebuild the bridge"
+   },
+   "high_risk_bucket": false,
+   "snapshot": {
+    "price": {
+     "value": 12.33,
+     "source": "yfinance screener (Yahoo)",
+     "fetched_utc": "2026-12-09T16:55:18+00:00"
+    },
+    "market_cap": {
+     "value": 764925120.0,
+     "source": "yfinance screener (Yahoo)",
+     "fetched_utc": "2026-12-09T16:55:18+00:00"
+    },
+    "enterprise_value": {
+     "value": 521774120.0,
+     "source": "derived: mkt cap + SEC debt - SEC cash & ST inv",
+     "fetched_utc": "2026-12-09T17:04:03+00:00"
+    },
+    "ttm_revenue": {
+     "value": 333035000.0,
+     "source": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:03+00:00"
+    },
+    "rev_growth_ttm": {
+     "value": 0.4333826858682459,
+     "source": "derived",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:03+00:00"
+    },
+    "rev_yoy_latest_q": {
+     "value": 0.3421431721299426,
+     "source": "derived",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:03+00:00"
+    },
+    "rev_accel_2q": {
+     "value": -0.07786665266128057,
+     "source": "q0 YoY minus q-2 YoY",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:03+00:00"
+    },
+    "gross_margin_ttm": {
+     "value": 0.706904679688321,
+     "source": "SEC XBRL us-gaap:GrossProfit",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:03+00:00"
+    },
+    "gross_margin_ttm_prior": {
+     "value": 0.6430606605779411,
+     "source": "SEC XBRL us-gaap:GrossProfit",
+     "period_end": "2025-09-30",
+     "fetched_utc": "2026-12-09T17:04:03+00:00"
+    },
+    "op_margin_ttm": {
+     "value": 0.0206254597865089,
+     "source": "SEC XBRL us-gaap:OperatingIncomeLoss",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:03+00:00"
+    },
+    "op_margin_ttm_prior": {
+     "value": -0.09620731507863409,
+     "source": "SEC XBRL",
+     "period_end": "2025-09-30",
+     "fetched_utc": "2026-12-09T17:04:03+00:00"
+    },
+    "fcf_ttm": {
+     "value": 22492000.0,
+     "source": "derived OCF - capex",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:03+00:00"
+    },
+    "fcf_margin_ttm": {
+     "value": 0.0675364451183809,
+     "source": "derived",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:03+00:00"
+    },
+    "ebitda_ttm": {
+     "value": 13086000.0,
+     "source": "derived OpInc + D&A (SEC XBRL)",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:03+00:00"
+    },
+    "sbc_pct_rev": {
+     "value": 0.05836023240800516,
+     "source": "derived",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:03+00:00"
+    },
+    "cash_and_st_inv": {
+     "value": 243151000.0,
+     "source": "SEC XBRL us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:03+00:00"
+    },
+    "total_debt": {
+     "value": 0.0,
+     "source": "SEC XBRL max-of-candidates [LTD+STB] tags=[]",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:03+00:00"
+    },
+    "share_cagr": {
+     "value": null,
+     "source": "UNVERIFIED",
+     "fetched_utc": "2026-12-09T17:04:03+00:00"
+    },
+    "diluted_shares_latest_q": {
+     "value": 67121000.0,
+     "source": "SEC XBRL us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:03+00:00"
+    },
+    "cover_page_shares": {
+     "value": 62037725.0,
+     "source": "SEC XBRL dei:EntityCommonStockSharesOutstanding (cover page)",
+     "period_end": "2026-11-03",
+     "fetched_utc": "2026-12-09T17:04:03+00:00"
+    },
+    "rpo": {
+     "value": null,
+     "source": "UNVERIFIED",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:03+00:00"
+    },
+    "rpo_prior_year": {
+     "value": null,
+     "source": "SEC XBRL",
+     "period_end": null,
+     "fetched_utc": "2026-12-09T17:04:03+00:00"
+    },
+    "ev_sales": {
+     "value": 1.5667245784977557,
+     "source": "derived"
+    },
+    "ev_ebitda": {
+     "value": 39.87269753935504,
+     "source": "derived"
+    },
+    "insider_pct_gt10": {
+     "value": false,
+     "source": "yfinance screener pctheldinsider filter"
+    },
+    "insider_open_mkt_buyers_6m": {
+     "value": 0.0,
+     "usd": 0.0,
+     "source": "yfinance insider_transactions (SEC Form 4 feed)"
+    }
+   },
+   "flags": [
+    "DEBT_TAGS_ABSENT_ASSUMED_0",
+    "SHARE_DATA_SUSPECT"
+   ],
+   "catalyst_hint": "Virtual-care platform (diabetes/hypertension/GLP-1 companion care) reaching GAAP profitability: Q3-26 revenue $91M (+34%), GM 76% vs 66%, net income $7M; FY26 guide raised to $344-346M revenue, adj. EBITDA $32-34M.",
+   "catalyst_timing": "FY27 guide (Feb-Mar 2027); employer/payer 2027 selling season results",
+   "red_flags_found": [
+    "Q4-26 guide implies deceleration",
+    "2027 outlook clouded by GLP-1 coverage decisions at employers",
+    "Recent IPO (2025) - SHARE_DATA_SUSPECT, share CAGR UNVERIFIED",
+    "SBC 5.8% of revenue"
+   ],
+   "founder_led": null,
+   "reason": "High-gross-margin (71% TTM, expanding) digital-health platform growing 43% TTM per SEC XBRL with $243M cash and no debt, now operating-income positive in 2 of the last 3 quarters; 10.6x ceiling. Web triage confirms a third guidance raise (FY26 revenue $344-346M) but flags slower Q4 growth and 2027 GLP-1 coverage uncertainty.",
+   "triage_sources": [
+    "https://www.fiercehealthcare.com/finance/omada-health-hikes-2026-outlook-after-strongest-quarter-ever-q3",
+    "https://finviz.com/news/417616/omada-health-reports-third-quarter-2026-results",
+    "https://finviz.com/news/418058/omada-health-beats-consensus-but-misses-the-whisper-as-third-guidance-raise-collides-with-slowing-growth-and-a-cloudier"
+   ],
+   "ibkr_price_check": {
+    "conid": 789886445,
+    "last": 12.21,
+    "prior_close": 12.35,
+    "status": "REALTIME",
+    "ts_utc": "2026-12-09T17:42:59+00:00",
+    "source": "IBKR connector get_price_snapshot (SMART)",
+    "yf_price": 12.33,
+    "divergence_pct": -0.97
+   },
+   "sec_data_pack": "01_screen/data/shortlist_enriched/OMDA.json"
+  },
+  {
+   "ticker": "CRON",
+   "name": "Cronos Group Inc.",
+   "archetype": "A",
+   "archetypes_qualified": "A",
+   "sector": "Healthcare",
+   "industry": "Drug Manufacturers\u2014Specialty & Generic",
+   "cik": 1656472,
+   "score": 99.2,
+   "triage_priority": 81.5,
+   "triage_adj": -5,
+   "rank_score": 76.5,
+   "score_breakdown": {
+    "g": 29.4,
+    "m": 19.5,
+    "v": 15.0,
+    "b": 1.1,
+    "d": 15.0,
+    "bs": 10.0,
+    "size": 4.1,
+    "align": 5,
+    "penalty": 0
+   },
+   "bull_ceiling_5y": {
+    "value": 6.76,
+    "detail": {
+     "g_used": 0.4,
+     "target_opm": 0.25,
+     "own_peak_annual_opm": -0.119,
+     "rev_y5": 1108982331.5199995,
+     "exit_ev_ebit": 25,
+     "dilution_5y": 1.0
+    },
+    "note": "Stage-1 screening gate only (generous assumptions); Stage 2 must rebuild the bridge"
+   },
+   "high_risk_bucket": true,
+   "snapshot": {
+    "price": {
+     "value": 3.095,
+     "source": "yfinance screener (Yahoo)",
+     "fetched_utc": "2026-12-09T16:55:18+00:00"
+    },
+    "market_cap": {
+     "value": 1134228608.0,
+     "source": "yfinance screener (Yahoo)",
+     "fetched_utc": "2026-12-09T16:55:18+00:00"
+    },
+    "enterprise_value": {
+     "value": 393054608.0,
+     "source": "derived: mkt cap + SEC debt - SEC cash & ST inv",
+     "fetched_utc": "2026-12-09T17:04:01+00:00"
+    },
+    "ttm_revenue": {
+     "value": 206198000.0,
+     "source": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:01+00:00"
+    },
+    "rev_growth_ttm": {
+     "value": 0.5578926690692596,
+     "source": "derived",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:01+00:00"
+    },
+    "rev_yoy_latest_q": {
+     "value": 0.7460579542640138,
+     "source": "derived",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:01+00:00"
+    },
+    "rev_accel_2q": {
+     "value": 0.34471891762648355,
+     "source": "q0 YoY minus q-2 YoY",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:01+00:00"
+    },
+    "gross_margin_ttm": {
+     "value": 0.4659405037876216,
+     "source": "SEC XBRL us-gaap:GrossProfit",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:01+00:00"
+    },
+    "gross_margin_ttm_prior": {
+     "value": 0.4335018170553881,
+     "source": "SEC XBRL us-gaap:GrossProfit",
+     "period_end": "2025-09-30",
+     "fetched_utc": "2026-12-09T17:04:01+00:00"
+    },
+    "op_margin_ttm": {
+     "value": 0.0344377734022638,
+     "source": "SEC XBRL us-gaap:OperatingIncomeLoss",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:01+00:00"
+    },
+    "op_margin_ttm_prior": {
+     "value": -0.1606564065368662,
+     "source": "SEC XBRL",
+     "period_end": "2025-09-30",
+     "fetched_utc": "2026-12-09T17:04:01+00:00"
+    },
+    "fcf_ttm": {
+     "value": 65377000.0,
+     "source": "derived OCF - capex",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:01+00:00"
+    },
+    "fcf_margin_ttm": {
+     "value": 0.3170593313223213,
+     "source": "derived",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:01+00:00"
+    },
+    "ebitda_ttm": {
+     "value": 22570000.0,
+     "source": "derived OpInc + D&A (SEC XBRL)",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:01+00:00"
+    },
+    "sbc_pct_rev": {
+     "value": 0.03117392021261118,
+     "source": "derived",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:01+00:00"
+    },
+    "cash_and_st_inv": {
+     "value": 741174000.0,
+     "source": "SEC XBRL us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:01+00:00"
+    },
+    "total_debt": {
+     "value": 0.0,
+     "source": "SEC XBRL max-of-candidates [LTD+STB] tags=[]",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:01+00:00"
+    },
+    "share_cagr": {
+     "value": -0.0091593828082726,
+     "source": "SEC XBRL diluted WASO",
+     "fetched_utc": "2026-12-09T17:04:01+00:00"
+    },
+    "diluted_shares_latest_q": {
+     "value": 370723706.0,
+     "source": "SEC XBRL us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:01+00:00"
+    },
+    "cover_page_shares": {
+     "value": 366471299.0,
+     "source": "SEC XBRL dei:EntityCommonStockSharesOutstanding (cover page)",
+     "period_end": "2026-11-02",
+     "fetched_utc": "2026-12-09T17:04:01+00:00"
+    },
+    "rpo": {
+     "value": null,
+     "source": "UNVERIFIED",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:01+00:00"
+    },
+    "rpo_prior_year": {
+     "value": null,
+     "source": "SEC XBRL",
+     "period_end": null,
+     "fetched_utc": "2026-12-09T17:04:01+00:00"
+    },
+    "ev_sales": {
+     "value": 1.906199904945732,
+     "source": "derived"
+    },
+    "ev_ebitda": {
+     "value": 17.41491395657953,
+     "source": "derived"
+    },
+    "insider_pct_gt10": {
+     "value": true,
+     "source": "yfinance screener pctheldinsider filter"
+    },
+    "insider_open_mkt_buyers_6m": {
+     "value": 0.0,
+     "usd": 0.0,
+     "source": "yfinance insider_transactions (SEC Form 4 feed)"
+    }
+   },
+   "flags": [
+    "DEBT_TAGS_ABSENT_ASSUMED_0"
+   ],
+   "catalyst_hint": "Accelerating international cannabis revenue (SEC XBRL: $33.5M Jun-25 -> $63.5M Sep-26, +75% YoY) with operating income turning positive; CanAdelaar (Netherlands) acquisition; ~65% of market cap in net cash.",
+   "catalyst_timing": "CanAdelaar integration; quarterly prints; any US/EU regulatory change (not modeled)",
+   "red_flags_found": [
+    "Model ceiling 6.8x < 10x: a 10x needs ~$11B market cap",
+    "Altria is a large holder (verify % in Stage 2)",
+    "Cannabis regulatory dependence",
+    "Web data (Q1-26) older than SEC Q3-26 data - SEC used"
+   ],
+   "founder_led": null,
+   "reason": "Cash-rich (EV ~$390M vs $1.13B market cap) cannabis producer whose revenue growth accelerated to +75% YoY in Q3 2026 with two straight quarters of positive operating income per SEC XBRL. Included as a downside-protected asymmetric option, but the 6.8x ceiling means a 10x needs a regulatory catalyst outside the base model.",
+   "triage_sources": [
+    "https://www.barchart.com/story/news/1846160/cronos-group-reports-2026-first-quarter-results",
+    "https://ir.thecronosgroup.com/node/12836/html"
+   ],
+   "ibkr_price_check": {
+    "conid": 308077703,
+    "last": 3.075,
+    "prior_close": 3.12,
+    "status": "REALTIME",
+    "ts_utc": "2026-12-09T17:42:37+00:00",
+    "source": "IBKR connector get_price_snapshot (SMART)",
+    "yf_price": 3.095,
+    "divergence_pct": -0.65
+   },
+   "sec_data_pack": "01_screen/data/shortlist_enriched/CRON.json"
+  },
+  {
+   "ticker": "GCO",
+   "name": "Genesco Inc.",
+   "archetype": "B",
+   "archetypes_qualified": "B",
+   "sector": "Consumer Cyclical",
+   "industry": "Apparel Retail",
+   "cik": 18498,
+   "score": 87.7,
+   "triage_priority": 76.7,
+   "triage_adj": -3,
+   "rank_score": 73.7,
+   "score_breakdown": {
+    "g": 1.4,
+    "m": 7.5,
+    "v": 32.5,
+    "b": 0.6,
+    "d": 10.0,
+    "bs": 19.0,
+    "size": 6.7,
+    "align": 10,
+    "penalty": 0
+   },
+   "bull_ceiling_5y": {
+    "value": 7.63,
+    "detail": {
+     "g_used": 0.03,
+     "target_opm": 0.064,
+     "own_peak_annual_opm": 0.064,
+     "rev_y5": 2820326901.5210156,
+     "exit_ev_ebit": 12,
+     "dilution_5y": 1.0
+    },
+    "note": "Stage-1 screening gate only (generous assumptions); Stage 2 must rebuild the bridge"
+   },
+   "high_risk_bucket": false,
+   "snapshot": {
+    "price": {
+     "value": 26.82,
+     "source": "yfinance screener (Yahoo)",
+     "fetched_utc": "2026-12-09T16:55:18+00:00"
+    },
+    "market_cap": {
+     "value": 290196480.0,
+     "source": "yfinance screener (Yahoo)",
+     "fetched_utc": "2026-12-09T16:55:18+00:00"
+    },
+    "enterprise_value": {
+     "value": 248861480.0,
+     "source": "derived: mkt cap + SEC debt - SEC cash & ST inv",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "ttm_revenue": {
+     "value": 2433041000.0,
+     "source": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "period_end": "2026-08-01",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "rev_growth_ttm": {
+     "value": 0.02998287624115492,
+     "source": "derived",
+     "period_end": "2026-08-01",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "rev_yoy_latest_q": {
+     "value": -0.0295018911468684,
+     "source": "derived",
+     "period_end": "2026-08-01",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "rev_accel_2q": {
+     "value": -0.1018821745174473,
+     "source": "q0 YoY minus q-2 YoY",
+     "period_end": "2026-08-01",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "gross_margin_ttm": {
+     "value": 0.4754362955659194,
+     "source": "SEC XBRL us-gaap:GrossProfit",
+     "period_end": "2026-08-01",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "gross_margin_ttm_prior": {
+     "value": 0.4682143666008386,
+     "source": "SEC XBRL us-gaap:GrossProfit",
+     "period_end": "2025-08-02",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "op_margin_ttm": {
+     "value": 0.0197855276585967,
+     "source": "SEC XBRL us-gaap:OperatingIncomeLoss",
+     "period_end": "2026-08-01",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "op_margin_ttm_prior": {
+     "value": 0.005817421360883747,
+     "source": "SEC XBRL",
+     "period_end": "2025-08-02",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "fcf_ttm": {
+     "value": 73839000.0,
+     "source": "derived OCF - capex",
+     "period_end": "2026-08-01",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "fcf_margin_ttm": {
+     "value": 0.0303484404907274,
+     "source": "derived",
+     "period_end": "2026-08-01",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "ebitda_ttm": {
+     "value": 101027000.0,
+     "source": "derived OpInc + D&A (SEC XBRL)",
+     "period_end": "2026-08-01",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "sbc_pct_rev": {
+     "value": 0.004892642581855382,
+     "source": "derived",
+     "period_end": "2026-08-01",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "cash_and_st_inv": {
+     "value": 57133000.0,
+     "source": "SEC XBRL us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "period_end": "2026-08-01",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "total_debt": {
+     "value": 15798000.0,
+     "source": "SEC XBRL max-of-candidates [LTD+STB] tags=['LongTermDebt', 'LongTermDebtCurrent', 'LongTermDebtNoncurrent']",
+     "period_end": "2026-08-01",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "share_cagr": {
+     "value": -0.0127078191867342,
+     "source": "SEC XBRL diluted WASO",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "diluted_shares_latest_q": {
+     "value": 10917000.0,
+     "source": "SEC XBRL us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding",
+     "period_end": "2026-08-01",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "cover_page_shares": {
+     "value": 10820152.0,
+     "source": "SEC XBRL dei:EntityCommonStockSharesOutstanding (cover page)",
+     "period_end": "2026-08-28",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "rpo": {
+     "value": null,
+     "source": "UNVERIFIED",
+     "period_end": "2026-08-01",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "rpo_prior_year": {
+     "value": null,
+     "source": "SEC XBRL",
+     "period_end": null,
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "ev_sales": {
+     "value": 0.1022841292029193,
+     "source": "derived"
+    },
+    "ev_ebitda": {
+     "value": 2.463316539143001,
+     "source": "derived"
+    },
+    "insider_pct_gt10": {
+     "value": true,
+     "source": "yfinance screener pctheldinsider filter"
+    },
+    "insider_open_mkt_buyers_6m": {
+     "value": 2.0,
+     "usd": 109963.0,
+     "source": "yfinance insider_transactions (SEC Form 4 feed)"
+    },
+    "ps_5y_percentile": {
+     "value": 0.1428571428571428,
+     "detail": {
+      "current_ps": 0.11927315651483061,
+      "hist_min": 0.09740012129117673,
+      "hist_median": 0.15227980792502638,
+      "hist_max": 0.2572955382532035
+     },
+     "source": "derived: Yahoo monthly closes x SEC diluted shares / SEC TTM revenue"
+    }
+   },
+   "flags": [],
+   "catalyst_hint": "Journeys turnaround (9 straight positive comp quarters; 95 'Journeys 4.0' remodels in FY27 to ~180 total) and margin repair: Q3 FY27 adj. op margin 2.7% vs 2.1%, adj. EPS $1.31 vs $0.79; FY27 adj. EPS guide $2.00-2.40.",
+   "catalyst_timing": "Holiday quarter (reported Mar 2027); FY28 remodel cadence",
+   "red_flags_found": [
+    "FY27 comp guide lowered to -1% to -2%",
+    "Inventory +7% YoY (Journeys)",
+    "Schuh (UK) comps -6%; Genesco Brands -22%",
+    "Mall-traffic dependence"
+   ],
+   "founder_led": null,
+   "reason": "Net-cash footwear retailer at 0.10x EV/sales with two insider open-market buyers in 6 months and P/S near the bottom of its 5-year range; 7.6x ceiling at its own 6.4% peak margin. Web triage confirms Journeys' ninth straight positive comp and improved margins, but full-year comps were cut and inventory is rising.",
+   "triage_sources": [
+    "https://finviz.com/news/429561/genesco-inc-reports-fiscal-2027-third-quarter-results",
+    "https://fashionunited.com/news/business/genesco-grows-third-quarter-profit-despite-lower-sales/2026120376118"
+   ],
+   "ibkr_price_check": {
+    "conid": 7490,
+    "last": 26.94,
+    "prior_close": 26.91,
+    "status": "REALTIME",
+    "ts_utc": "2026-12-09T17:42:13+00:00",
+    "source": "IBKR connector get_price_snapshot (SMART)",
+    "yf_price": 26.82,
+    "divergence_pct": 0.45
+   },
+   "sec_data_pack": "01_screen/data/shortlist_enriched/GCO.json"
+  },
+  {
+   "ticker": "EVER",
+   "name": "EverQuote, Inc.",
+   "archetype": "A",
+   "archetypes_qualified": "A",
+   "sector": "Communication Services",
+   "industry": "Internet Content & Information",
+   "cik": 1640428,
+   "score": 74.7,
+   "triage_priority": 71.5,
+   "triage_adj": 0,
+   "rank_score": 71.5,
+   "score_breakdown": {
+    "g": 12.8,
+    "m": 15.0,
+    "v": 14.9,
+    "b": 0.6,
+    "d": 12.1,
+    "bs": 10.0,
+    "size": 4.3,
+    "align": 5,
+    "penalty": 0
+   },
+   "bull_ceiling_5y": {
+    "value": 9.14,
+    "detail": {
+     "g_used": 0.172,
+     "target_opm": 0.25,
+     "own_peak_annual_opm": 0.084,
+     "rev_y5": 1766553865.3629298,
+     "exit_ev_ebit": 25,
+     "dilution_5y": 1.173
+    },
+    "note": "Stage-1 screening gate only (generous assumptions); Stage 2 must rebuild the bridge"
+   },
+   "high_risk_bucket": false,
+   "snapshot": {
+    "price": {
+     "value": 29.615,
+     "source": "yfinance screener (Yahoo)",
+     "fetched_utc": "2026-12-09T16:55:18+00:00"
+    },
+    "market_cap": {
+     "value": 1050507200.0,
+     "source": "yfinance screener (Yahoo)",
+     "fetched_utc": "2026-12-09T16:55:18+00:00"
+    },
+    "enterprise_value": {
+     "value": 821437200.0,
+     "source": "derived: mkt cap + SEC debt - SEC cash & ST inv",
+     "fetched_utc": "2026-12-09T17:02:39+00:00"
+    },
+    "ttm_revenue": {
+     "value": 799335000.0,
+     "source": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:02:39+00:00"
+    },
+    "rev_growth_ttm": {
+     "value": 0.2399403712988013,
+     "source": "derived",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:02:39+00:00"
+    },
+    "rev_yoy_latest_q": {
+     "value": 0.2537484189950558,
+     "source": "derived",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:02:39+00:00"
+    },
+    "rev_accel_2q": {
+     "value": 0.10839818614662344,
+     "source": "q0 YoY minus q-2 YoY",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:02:39+00:00"
+    },
+    "gross_margin_ttm": {
+     "value": 0.9778603464129556,
+     "source": "SEC XBRL rev - us-gaap:CostOfRevenue",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:02:39+00:00"
+    },
+    "gross_margin_ttm_prior": {
+     "value": 0.9684265716909484,
+     "source": "SEC XBRL rev - us-gaap:CostOfRevenue",
+     "period_end": "2025-09-30",
+     "fetched_utc": "2026-12-09T17:02:39+00:00"
+    },
+    "op_margin_ttm": {
+     "value": 0.1119255381035485,
+     "source": "SEC XBRL us-gaap:OperatingIncomeLoss",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:02:39+00:00"
+    },
+    "op_margin_ttm_prior": {
+     "value": 0.08024744980268546,
+     "source": "SEC XBRL",
+     "period_end": "2025-09-30",
+     "fetched_utc": "2026-12-09T17:02:39+00:00"
+    },
+    "fcf_ttm": {
+     "value": 115321000.0,
+     "source": "derived OCF - capex",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:02:39+00:00"
+    },
+    "fcf_margin_ttm": {
+     "value": 0.1442711754145633,
+     "source": "derived",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:02:39+00:00"
+    },
+    "ebitda_ttm": {
+     "value": 93071000.0,
+     "source": "derived OpInc + D&A (SEC XBRL)",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:02:39+00:00"
+    },
+    "sbc_pct_rev": {
+     "value": 0.02874139128150275,
+     "source": "derived",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:02:39+00:00"
+    },
+    "cash_and_st_inv": {
+     "value": 229070000.0,
+     "source": "SEC XBRL us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:02:39+00:00"
+    },
+    "total_debt": {
+     "value": 0.0,
+     "source": "SEC XBRL max-of-candidates [LTD+STB] tags=[]",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:02:39+00:00"
+    },
+    "share_cagr": {
+     "value": 0.0325047758784526,
+     "source": "SEC XBRL diluted WASO",
+     "fetched_utc": "2026-12-09T17:02:39+00:00"
+    },
+    "diluted_shares_latest_q": {
+     "value": 36928000.0,
+     "source": "SEC XBRL us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:02:39+00:00"
+    },
+    "cover_page_shares": {
+     "value": null,
+     "source": "UNVERIFIED",
+     "period_end": null,
+     "fetched_utc": "2026-12-09T17:02:39+00:00"
+    },
+    "rpo": {
+     "value": null,
+     "source": "UNVERIFIED",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:02:39+00:00"
+    },
+    "rpo_prior_year": {
+     "value": null,
+     "source": "SEC XBRL",
+     "period_end": null,
+     "fetched_utc": "2026-12-09T17:02:39+00:00"
+    },
+    "ev_sales": {
+     "value": 1.0276507346731971,
+     "source": "derived"
+    },
+    "ev_ebitda": {
+     "value": 8.825919996561765,
+     "source": "derived"
+    },
+    "insider_pct_gt10": {
+     "value": true,
+     "source": "yfinance screener pctheldinsider filter"
+    },
+    "insider_open_mkt_buyers_6m": {
+     "value": 0.0,
+     "usd": 0.0,
+     "source": "yfinance insider_transactions (SEC Form 4 feed)"
+    }
+   },
+   "flags": [
+    "DEBT_TAGS_ABSENT_ASSUMED_0",
+    "SPLIT_ADJUSTED"
+   ],
+   "catalyst_hint": "Insurance-marketplace operating leverage as P&C carriers keep ad budgets elevated; Q3-26 revenue $218.1M (+25%), adj. EBITDA $35.5M (+41%); Q4 guide $213-223M; agentic-AI agency initiative.",
+   "catalyst_timing": "Q4-26 print (Feb 2027) and 2027 carrier budget cycle",
+   "red_flags_found": [
+    "P&C underwriting cycle: carrier ad spend is pro-cyclical to their profitability",
+    "Thinner margins from agentic-AI investment",
+    "Share CAGR 3.3% (dual-class)"
+   ],
+   "founder_led": null,
+   "reason": "Net-cash ($229M) insurance-shopping marketplace growing 24% TTM with operating income rising every quarter in SEC XBRL ($14M -> $24M), 9.1x ceiling. Web triage confirms a Q3 beat and raised outlook, but carrier ad spend is cyclical and AI spend is compressing margins near term.",
+   "triage_sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001640428/000119312526443633/ever-ex99_1.htm",
+    "https://finviz.com/news/413759/everquote-crushes-q3-and-lifts-its-outlook-but-pays-for-an-agentic-ai-bet-with-thinner-margins-and-slower-q4-growth"
+   ],
+   "ibkr_price_check": {
+    "conid": 324062315,
+    "last": 29.44,
+    "prior_close": null,
+    "status": "REALTIME",
+    "ts_utc": "2026-12-09T17:41:52+00:00",
+    "source": "IBKR connector get_price_snapshot (SMART)",
+    "yf_price": 29.615,
+    "divergence_pct": -0.59
+   },
+   "sec_data_pack": "01_screen/data/shortlist_enriched/EVER.json"
+  },
+  {
+   "ticker": "CAL",
+   "name": "Caleres, Inc.",
+   "archetype": "B",
+   "archetypes_qualified": "B",
+   "sector": "Consumer Cyclical",
+   "industry": "Apparel Retail",
+   "cik": 14707,
+   "score": 72.0,
+   "triage_priority": 72.9,
+   "triage_adj": -3,
+   "rank_score": 69.9,
+   "score_breakdown": {
+    "g": 2.1,
+    "m": 10.6,
+    "v": 33.5,
+    "b": 1.2,
+    "d": 10.0,
+    "bs": 8.0,
+    "size": 6.7,
+    "align": 0,
+    "penalty": 0
+   },
+   "bull_ceiling_5y": {
+    "value": 10.24,
+    "detail": {
+     "g_used": 0.055,
+     "target_opm": 0.074,
+     "own_peak_annual_opm": 0.074,
+     "rev_y5": 3715279895.5633807,
+     "exit_ev_ebit": 12,
+     "dilution_5y": 1.0
+    },
+    "note": "Stage-1 screening gate only (generous assumptions); Stage 2 must rebuild the bridge"
+   },
+   "high_risk_bucket": false,
+   "snapshot": {
+    "price": {
+     "value": 8.7,
+     "source": "yfinance screener (Yahoo)",
+     "fetched_utc": "2026-12-09T16:55:18+00:00"
+    },
+    "market_cap": {
+     "value": 300193280.0,
+     "source": "yfinance screener (Yahoo)",
+     "fetched_utc": "2026-12-09T16:55:18+00:00"
+    },
+    "enterprise_value": {
+     "value": 529879280.0,
+     "source": "derived: mkt cap + SEC debt - SEC cash & ST inv",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "ttm_revenue": {
+     "value": 2849304000.0,
+     "source": "SEC XBRL us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+     "period_end": "2026-10-31",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "rev_growth_ttm": {
+     "value": 0.05450962946952975,
+     "source": "derived",
+     "period_end": "2026-10-31",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "rev_yoy_latest_q": {
+     "value": 0.0027061544128164,
+     "source": "derived",
+     "period_end": "2026-10-31",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "rev_accel_2q": {
+     "value": -0.08256934088936307,
+     "source": "q0 YoY minus q-2 YoY",
+     "period_end": "2026-10-31",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "gross_margin_ttm": {
+     "value": 0.4701551677181515,
+     "source": "SEC XBRL us-gaap:GrossProfit",
+     "period_end": "2026-10-31",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "gross_margin_ttm_prior": {
+     "value": 0.4328416761102258,
+     "source": "SEC XBRL us-gaap:GrossProfit",
+     "period_end": "2025-11-01",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "op_margin_ttm": {
+     "value": 0.0344993022857511,
+     "source": "SEC XBRL us-gaap:OperatingIncomeLoss",
+     "period_end": "2026-10-31",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "op_margin_ttm_prior": {
+     "value": 0.015067997326442682,
+     "source": "SEC XBRL",
+     "period_end": "2025-11-01",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "fcf_ttm": {
+     "value": 90074000.0,
+     "source": "derived OCF - capex",
+     "period_end": "2026-10-31",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "fcf_margin_ttm": {
+     "value": 0.0316126324183028,
+     "source": "derived",
+     "period_end": "2026-10-31",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "ebitda_ttm": {
+     "value": 146535000.0,
+     "source": "derived OpInc + D&A (SEC XBRL)",
+     "period_end": "2026-10-31",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "sbc_pct_rev": {
+     "value": 0.0046330612668918445,
+     "source": "derived",
+     "period_end": "2026-10-31",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "cash_and_st_inv": {
+     "value": 36714000.0,
+     "source": "SEC XBRL us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "period_end": "2026-10-31",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "total_debt": {
+     "value": 266400000.0,
+     "source": "SEC XBRL max-of-candidates [LTD+STB] tags=['LinesOfCreditCurrent']",
+     "period_end": "2026-10-31",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "share_cagr": {
+     "value": -0.0100717275330121,
+     "source": "SEC XBRL diluted WASO",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "diluted_shares_latest_q": {
+     "value": 32918000.0,
+     "source": "SEC XBRL us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding",
+     "period_end": "2026-10-31",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "cover_page_shares": {
+     "value": 34512958.0,
+     "source": "SEC XBRL dei:EntityCommonStockSharesOutstanding (cover page)",
+     "period_end": "2026-11-27",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "rpo": {
+     "value": null,
+     "source": "UNVERIFIED",
+     "period_end": "2026-10-31",
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "rpo_prior_year": {
+     "value": null,
+     "source": "SEC XBRL",
+     "period_end": null,
+     "fetched_utc": "2026-12-09T17:02:49+00:00"
+    },
+    "ev_sales": {
+     "value": 0.1859679697217285,
+     "source": "derived"
+    },
+    "ev_ebitda": {
+     "value": 3.61605950796738,
+     "source": "derived"
+    },
+    "insider_pct_gt10": {
+     "value": false,
+     "source": "yfinance screener pctheldinsider filter"
+    },
+    "insider_open_mkt_buyers_6m": {
+     "value": 0.0,
+     "usd": 0.0,
+     "source": "yfinance insider_transactions (SEC Form 4 feed)"
+    },
+    "ps_5y_percentile": {
+     "value": 0.0,
+     "detail": {
+      "current_ps": 0.10535670465489116,
+      "hist_min": 0.1345924083364848,
+      "hist_median": 0.19167760414233437,
+      "hist_max": 0.5111315862136526
+     },
+     "source": "derived: Yahoo monthly closes x SEC diluted shares / SEC TTM revenue"
+    }
+   },
+   "flags": [
+    "SPLIT_ADJUSTED"
+   ],
+   "catalyst_hint": "Famous Footwear strategic review (outside partner engaged) and Brand Portfolio margin expansion (Stuart Weitzman integration, Allen Edmonds growth) - potential separation/value unlock.",
+   "catalyst_timing": "Famous Footwear review outcome 2027; new Famous division head Q1 2027",
+   "red_flags_found": [
+    "FY26 adj. EPS guide cut to $1.40-1.50 (from $1.50-1.65)",
+    "Famous Footwear comps -2.6%, adj. op margin 2.4% vs 5.0%",
+    "GAAP EPS flattered by ~$1.23/sh tariff refunds",
+    "Lease-heavy retail; debt $266M"
+   ],
+   "founder_led": null,
+   "reason": "Footwear retailer/brand owner trading at 0.19x EV/sales and P/S in the bottom 20% of its 5-year range, with a 10.2x ceiling if operating margin returns to its own 7.4% peak. Web triage confirms a strategic review of Famous Footwear (a concrete catalyst) but FY26 guidance was cut again in December 2026.",
+   "triage_sources": [
+    "https://www.sec.gov/Archives/edgar/data/0000014707/000001470726000172/cal-ex99d1.htm",
+    "https://finviz.com/news/429862/caleres-lands-in-line-but-a-guidance-cut-and-famous-footwears-slide-overshadow-brand-portfolio-margin-gains"
+   ],
+   "ibkr_price_check": {
+    "conid": 194318432,
+    "last": 8.83,
+    "prior_close": null,
+    "status": "REALTIME",
+    "ts_utc": "2026-12-09T17:38:42+00:00",
+    "source": "IBKR connector get_price_snapshot (SMART)",
+    "yf_price": 8.7,
+    "divergence_pct": 1.49
+   },
+   "sec_data_pack": "01_screen/data/shortlist_enriched/CAL.json"
+  },
+  {
+   "ticker": "TWI",
+   "name": "Titan International, Inc.",
+   "archetype": "B",
+   "archetypes_qualified": "B",
+   "sector": "Industrials",
+   "industry": "Farm & Heavy Construction Machinery",
+   "cik": 899751,
+   "score": 54.5,
+   "triage_priority": 57.9,
+   "triage_adj": -5,
+   "rank_score": 52.9,
+   "score_breakdown": {
+    "g": 0.8,
+    "m": 4.7,
+    "v": 19.3,
+    "b": 0.4,
+    "d": 9.6,
+    "bs": 8.0,
+    "size": 6.7,
+    "align": 5,
+    "penalty": 0
+   },
+   "bull_ceiling_5y": {
+    "value": 11.27,
+    "detail": {
+     "g_used": 0.1,
+     "target_opm": 0.095,
+     "own_peak_annual_opm": 0.095,
+     "rev_y5": 3328421690.880001,
+     "exit_ev_ebit": 12,
+     "dilution_5y": 1.034
+    },
+    "note": "Stage-1 screening gate only (generous assumptions); Stage 2 must rebuild the bridge"
+   },
+   "high_risk_bucket": false,
+   "snapshot": {
+    "price": {
+     "value": 4.51,
+     "source": "yfinance screener (Yahoo)",
+     "fetched_utc": "2026-12-09T16:55:18+00:00"
+    },
+    "market_cap": {
+     "value": 291375648.0,
+     "source": "yfinance screener (Yahoo)",
+     "fetched_utc": "2026-12-09T16:55:18+00:00"
+    },
+    "enterprise_value": {
+     "value": 686053648.0,
+     "source": "derived: mkt cap + SEC debt - SEC cash & ST inv",
+     "fetched_utc": "2026-12-09T17:04:38+00:00"
+    },
+    "ttm_revenue": {
+     "value": 2066688000.0,
+     "source": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:38+00:00"
+    },
+    "rev_growth_ttm": {
+     "value": 0.22118048723416694,
+     "source": "derived",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:38+00:00"
+    },
+    "rev_yoy_latest_q": {
+     "value": -0.0618068734639951,
+     "source": "derived",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:38+00:00"
+    },
+    "rev_accel_2q": {
+     "value": -0.09108090201050345,
+     "source": "q0 YoY minus q-2 YoY",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:38+00:00"
+    },
+    "gross_margin_ttm": {
+     "value": 0.1379758337978446,
+     "source": "SEC XBRL us-gaap:GrossProfit",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:38+00:00"
+    },
+    "gross_margin_ttm_prior": {
+     "value": 0.1389626021275502,
+     "source": "SEC XBRL us-gaap:GrossProfit",
+     "period_end": "2025-09-30",
+     "fetched_utc": "2026-12-09T17:04:38+00:00"
+    },
+    "op_margin_ttm": {
+     "value": 0.0029181956831413,
+     "source": "SEC XBRL us-gaap:OperatingIncomeLoss",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:38+00:00"
+    },
+    "op_margin_ttm_prior": {
+     "value": 0.00511826912452308,
+     "source": "SEC XBRL",
+     "period_end": "2025-09-30",
+     "fetched_utc": "2026-12-09T17:04:38+00:00"
+    },
+    "fcf_ttm": {
+     "value": -26964000.0,
+     "source": "derived OCF - capex",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:38+00:00"
+    },
+    "fcf_margin_ttm": {
+     "value": -0.0130469620958751,
+     "source": "derived",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:38+00:00"
+    },
+    "ebitda_ttm": {
+     "value": 73919000.0,
+     "source": "derived OpInc + D&A (SEC XBRL)",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:38+00:00"
+    },
+    "sbc_pct_rev": {
+     "value": 0.002152719713861018,
+     "source": "derived",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:38+00:00"
+    },
+    "cash_and_st_inv": {
+     "value": 172787000.0,
+     "source": "SEC XBRL us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:38+00:00"
+    },
+    "total_debt": {
+     "value": 567465000.0,
+     "source": "SEC XBRL max-of-candidates [LTD+STB] tags=['FinanceLeaseLiability', 'LongTermDebt', 'LongTermDebtAndCapitalLeaseObligations', 'LongTermDebtAndCapitalLeaseObligationsCurrent', 'LongTermLineOfCredit']",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:38+00:00"
+    },
+    "share_cagr": {
+     "value": 0.0066503849873944,
+     "source": "SEC XBRL diluted WASO",
+     "fetched_utc": "2026-12-09T17:04:38+00:00"
+    },
+    "diluted_shares_latest_q": {
+     "value": 64504000.0,
+     "source": "SEC XBRL us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding",
+     "period_end": "2026-06-30",
+     "fetched_utc": "2026-12-09T17:04:38+00:00"
+    },
+    "cover_page_shares": {
+     "value": 64606569.0,
+     "source": "SEC XBRL dei:EntityCommonStockSharesOutstanding (cover page)",
+     "period_end": "2026-10-23",
+     "fetched_utc": "2026-12-09T17:04:38+00:00"
+    },
+    "rpo": {
+     "value": null,
+     "source": "UNVERIFIED",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:04:38+00:00"
+    },
+    "rpo_prior_year": {
+     "value": null,
+     "source": "SEC XBRL",
+     "period_end": null,
+     "fetched_utc": "2026-12-09T17:04:38+00:00"
+    },
+    "ev_sales": {
+     "value": 0.331958015917255,
+     "source": "derived"
+    },
+    "ev_ebitda": {
+     "value": 9.281154344620465,
+     "source": "derived"
+    },
+    "insider_pct_gt10": {
+     "value": true,
+     "source": "yfinance screener pctheldinsider filter"
+    },
+    "insider_open_mkt_buyers_6m": {
+     "value": null,
+     "usd": null,
+     "source": "yfinance insider_transactions (SEC Form 4 feed)"
+    },
+    "ps_5y_percentile": {
+     "value": 0.0,
+     "detail": {
+      "current_ps": 0.14098676142697883,
+      "hist_min": 0.2229633178520565,
+      "hist_median": 0.302332640772455,
+      "hist_max": 0.5101023023441812
+     },
+     "source": "derived: Yahoo monthly closes x SEC diluted shares / SEC TTM revenue"
+    }
+   },
+   "flags": [
+    "FLAG_REFI"
+   ],
+   "catalyst_hint": "Ag-equipment cycle trough + portfolio simplification: sale of ITM to USCO (close expected Jan-2027) with proceeds to debt reduction; low wheel/tire channel inventories and aging fleet.",
+   "catalyst_timing": "ITM close Jan-2027; ag recovery now pushed to 2027+",
+   "red_flags_found": [
+    "Q4-26 guide cut below prior floor (adj. EBITDA breakeven-$7M)",
+    "Ag recovery repeatedly mistimed by management",
+    "Q3-26 net loss $42.7M incl. ITM sale loss",
+    "SEC TTM revenue includes ITM (discontinued) - ceiling base overstated; Stage 2 must re-base",
+    "REFI: $533M of debt matures in year 2 (SEC LongTermDebtMaturitiesRepaymentsInYearTwo) vs $173M cash + $23M TTM OCF - ITM proceeds/refinancing needed 2027-28 (B-archetype score exempts REFI penalty by design; flagged manually)"
+   ],
+   "founder_led": null,
+   "reason": "Trough-cycle ag/OTR wheel & tire maker at 0.33x EV/sales with near-zero operating margin vs a 9.5% own-peak margin, giving an 11.3x B-archetype ceiling. Web triage confirms the ITM divestiture (deleveraging) but the ag recovery has slipped to 2027 and Q4 guidance was cut.",
+   "triage_sources": [
+    "https://finviz.com/news/411133/titan-international-inc-reports-third-quarter-financial-results",
+    "https://www.sec.gov/Archives/edgar/data/0000899751/000089975126000083/twi-20260930.htm",
+    "https://finviz.com/news/411816/titan-international-narrows-loss-past-estimates-but-a-guidance-cut-below-the-prior-floor-and-the-delayed-ag-recovery-overshadow-the-beat"
+   ],
+   "ibkr_price_check": {
+    "conid": 13073,
+    "last": 4.51,
+    "prior_close": 4.46,
+    "status": "REALTIME",
+    "ts_utc": "2026-12-09T17:09:20+00:00",
+    "source": "IBKR connector get_price_snapshot (SMART)",
+    "yf_price": 4.51,
+    "divergence_pct": 0.0
+   },
+   "sec_data_pack": "01_screen/data/shortlist_enriched/TWI.json"
+  },
+  {
+   "ticker": "PHAT",
+   "name": "Phathom Pharmaceuticals, Inc.",
+   "archetype": "A",
+   "archetypes_qualified": "A",
+   "sector": "Healthcare",
+   "industry": "Biotechnology",
+   "cik": 1783183,
+   "score": 53.4,
+   "triage_priority": 55.8,
+   "triage_adj": -3,
+   "rank_score": 52.8,
+   "score_breakdown": {
+    "g": 18.0,
+    "m": 20.0,
+    "v": 15.0,
+    "b": 1.8,
+    "d": 4.0,
+    "bs": 8.7,
+    "size": 6.0,
+    "align": 0,
+    "penalty": -20
+   },
+   "bull_ceiling_5y": {
+    "value": 10.91,
+    "detail": {
+     "g_used": 0.4,
+     "target_opm": 0.25,
+     "own_peak_annual_opm": -0.914,
+     "rev_y5": 1478375989.4399996,
+     "exit_ev_ebit": 25,
+     "dilution_5y": 1.955
+    },
+    "note": "Stage-1 screening gate only (generous assumptions); Stage 2 must rebuild the bridge"
+   },
+   "high_risk_bucket": true,
+   "snapshot": {
+    "price": {
+     "value": 5.34,
+     "source": "yfinance screener (Yahoo)",
+     "fetched_utc": "2026-12-09T16:55:18+00:00"
+    },
+    "market_cap": {
+     "value": 434096736.0,
+     "source": "yfinance screener (Yahoo)",
+     "fetched_utc": "2026-12-09T16:55:18+00:00"
+    },
+    "enterprise_value": {
+     "value": 415078736.0,
+     "source": "derived: mkt cap + SEC debt - SEC cash & ST inv",
+     "fetched_utc": "2026-12-09T17:03:56+00:00"
+    },
+    "ttm_revenue": {
+     "value": 274881000.0,
+     "source": "SEC XBRL us-gaap:Revenues",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:03:56+00:00"
+    },
+    "rev_growth_ttm": {
+     "value": 0.867524967728786,
+     "source": "derived",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:03:56+00:00"
+    },
+    "rev_yoy_latest_q": {
+     "value": 0.7114172592113768,
+     "source": "derived",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:03:56+00:00"
+    },
+    "rev_accel_2q": {
+     "value": -0.3328690060854429,
+     "source": "q0 YoY minus q-2 YoY",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:03:56+00:00"
+    },
+    "gross_margin_ttm": {
+     "value": 0.8068000334690284,
+     "source": "SEC XBRL us-gaap:GrossProfit",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:03:56+00:00"
+    },
+    "gross_margin_ttm_prior": {
+     "value": 0.8724981316665534,
+     "source": "SEC XBRL us-gaap:GrossProfit",
+     "period_end": "2025-09-30",
+     "fetched_utc": "2026-12-09T17:03:56+00:00"
+    },
+    "op_margin_ttm": {
+     "value": -0.092603708513866,
+     "source": "SEC XBRL us-gaap:OperatingIncomeLoss",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:03:56+00:00"
+    },
+    "op_margin_ttm_prior": {
+     "value": -1.4503363000203817,
+     "source": "SEC XBRL",
+     "period_end": "2025-09-30",
+     "fetched_utc": "2026-12-09T17:03:56+00:00"
+    },
+    "fcf_ttm": {
+     "value": -21041000.0,
+     "source": "derived OCF - capex",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:03:56+00:00"
+    },
+    "fcf_margin_ttm": {
+     "value": -0.0765458507499609,
+     "source": "derived",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:03:56+00:00"
+    },
+    "ebitda_ttm": {
+     "value": -24983000.0,
+     "source": "derived OpInc + D&A (SEC XBRL)",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:03:56+00:00"
+    },
+    "sbc_pct_rev": {
+     "value": 0.08649924876582958,
+     "source": "derived",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:03:56+00:00"
+    },
+    "cash_and_st_inv": {
+     "value": 184558000.0,
+     "source": "SEC XBRL us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:03:56+00:00"
+    },
+    "total_debt": {
+     "value": 165540000.0,
+     "source": "SEC XBRL max-of-candidates [LTD+STB] tags=['LongTermDebt', 'LongTermDebtCurrent', 'LongTermDebtNoncurrent']",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:03:56+00:00"
+    },
+    "share_cagr": {
+     "value": 0.1434542766008459,
+     "source": "SEC XBRL diluted WASO",
+     "fetched_utc": "2026-12-09T17:03:56+00:00"
+    },
+    "diluted_shares_latest_q": {
+     "value": 84892631.0,
+     "source": "SEC XBRL us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:03:56+00:00"
+    },
+    "cover_page_shares": {
+     "value": 81291520.0,
+     "source": "SEC XBRL dei:EntityCommonStockSharesOutstanding (cover page)",
+     "period_end": "2026-10-27",
+     "fetched_utc": "2026-12-09T17:03:56+00:00"
+    },
+    "rpo": {
+     "value": null,
+     "source": "UNVERIFIED",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:03:56+00:00"
+    },
+    "rpo_prior_year": {
+     "value": null,
+     "source": "SEC XBRL",
+     "period_end": null,
+     "fetched_utc": "2026-12-09T17:03:56+00:00"
+    },
+    "ev_sales": {
+     "value": 1.5100306532645036,
+     "source": "derived"
+    },
+    "ev_ebitda": {
+     "value": null,
+     "source": "derived"
+    },
+    "insider_pct_gt10": {
+     "value": false,
+     "source": "yfinance screener pctheldinsider filter"
+    },
+    "insider_open_mkt_buyers_6m": {
+     "value": 0.0,
+     "usd": 0.0,
+     "source": "yfinance insider_transactions (SEC Form 4 feed)"
+    }
+   },
+   "flags": [
+    "ATM/SHELF>=2(-5)",
+    "FLAG_ATM",
+    "FLAG_DILUTION",
+    "SEVERE_DILUTION(-15)"
+   ],
+   "catalyst_hint": "Voquezna (vonoprazan) launch curve: Q3-26 revenue $84.7M (+71%), operating loss narrowed to ~$0 in SEC XBRL; company expects cash-flow positive in 2027.",
+   "catalyst_timing": "Cash-flow breakeven 2027; Voquezna exclusivity/patent milestones (verify in Stage 2)",
+   "red_flags_found": [
+    "FY26 guide cut in July to $310-325M",
+    "Term loan $175M at 9.85% due Feb-2029 (+ royalty obligations - verify)",
+    "Severe dilution: share CAGR 14% (-15 in score)",
+    "Single-product company"
+   ],
+   "founder_led": null,
+   "reason": "Single-product commercial pharma with 81% gross margin whose SEC quarterly revenue rose from $39.5M to $84.7M in five quarters while operating losses shrank to breakeven; 10.9x ceiling net of ~2x modeled dilution. Web triage confirms +71% YoY Q3 growth but FY26 guidance was cut in July and the balance sheet carries a 9.85% term loan.",
+   "triage_sources": [
+    "https://finviz.com/news/411267/phathom-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-business-update",
+    "https://www.nasdaq.com/articles/phathom-pharmaceuticals-q2-earnings-call-highlights"
+   ],
+   "ibkr_price_check": {
+    "conid": 389073036,
+    "last": 5.27,
+    "prior_close": 5.1,
+    "status": "REALTIME",
+    "ts_utc": "2026-12-09T17:30:26+00:00",
+    "source": "IBKR connector get_price_snapshot (SMART)",
+    "yf_price": 5.34,
+    "divergence_pct": -1.31
+   },
+   "sec_data_pack": "01_screen/data/shortlist_enriched/PHAT.json"
+  },
+  {
+   "ticker": "MBUU",
+   "name": "Malibu Boats, Inc.",
+   "archetype": "B",
+   "archetypes_qualified": "B",
+   "sector": "Consumer Cyclical",
+   "industry": "Recreational Vehicles",
+   "cik": 1590976,
+   "score": 57.5,
+   "triage_priority": 51.2,
+   "triage_adj": 0,
+   "rank_score": 51.2,
+   "score_breakdown": {
+    "g": 10.0,
+    "m": 1.0,
+    "v": 17.5,
+    "b": 1.9,
+    "d": 10.0,
+    "bs": 10.9,
+    "size": 6.1,
+    "align": 0,
+    "penalty": 0
+   },
+   "bull_ceiling_5y": {
+    "value": 7.95,
+    "detail": {
+     "g_used": 0.1,
+     "target_opm": 0.176,
+     "own_peak_annual_opm": 0.176,
+     "rev_y5": 1566700906.9800005,
+     "exit_ev_ebit": 12,
+     "dilution_5y": 1.0
+    },
+    "note": "Stage-1 screening gate only (generous assumptions); Stage 2 must rebuild the bridge"
+   },
+   "high_risk_bucket": false,
+   "snapshot": {
+    "price": {
+     "value": 20.3394,
+     "source": "yfinance screener (Yahoo)",
+     "fetched_utc": "2026-12-09T16:55:18+00:00"
+    },
+    "market_cap": {
+     "value": 399736576.0,
+     "source": "yfinance screener (Yahoo)",
+     "fetched_utc": "2026-12-09T16:55:18+00:00"
+    },
+    "enterprise_value": {
+     "value": 532258576.0,
+     "source": "derived: mkt cap + SEC debt - SEC cash & ST inv",
+     "fetched_utc": "2026-12-09T17:03:07+00:00"
+    },
+    "ttm_revenue": {
+     "value": 972798000.0,
+     "source": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:03:07+00:00"
+    },
+    "rev_growth_ttm": {
+     "value": 0.1710384079237861,
+     "source": "derived",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:03:07+00:00"
+    },
+    "rev_yoy_latest_q": {
+     "value": 0.2989118433958291,
+     "source": "derived",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:03:07+00:00"
+    },
+    "rev_accel_2q": {
+     "value": 0.2681415361300832,
+     "source": "q0 YoY minus q-2 YoY",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:03:07+00:00"
+    },
+    "gross_margin_ttm": {
+     "value": 0.1607990559191116,
+     "source": "SEC XBRL us-gaap:GrossProfit",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:03:07+00:00"
+    },
+    "gross_margin_ttm_prior": {
+     "value": 0.1731197499981943,
+     "source": "SEC XBRL us-gaap:GrossProfit",
+     "period_end": "2025-09-30",
+     "fetched_utc": "2026-12-09T17:03:07+00:00"
+    },
+    "op_margin_ttm": {
+     "value": 0.017568909475554,
+     "source": "SEC XBRL us-gaap:OperatingIncomeLoss",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:03:07+00:00"
+    },
+    "op_margin_ttm_prior": {
+     "value": 0.031936382437276846,
+     "source": "SEC XBRL",
+     "period_end": "2025-09-30",
+     "fetched_utc": "2026-12-09T17:03:07+00:00"
+    },
+    "fcf_ttm": {
+     "value": 1151000.0,
+     "source": "derived OCF - capex",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:03:07+00:00"
+    },
+    "fcf_margin_ttm": {
+     "value": 0.0011831849983244,
+     "source": "derived",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:03:07+00:00"
+    },
+    "ebitda_ttm": {
+     "value": 50314000.0,
+     "source": "derived OpInc + D&A (SEC XBRL)",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:03:07+00:00"
+    },
+    "sbc_pct_rev": {
+     "value": 0.005505767898371501,
+     "source": "derived",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:03:07+00:00"
+    },
+    "cash_and_st_inv": {
+     "value": 40344000.0,
+     "source": "SEC XBRL us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:03:07+00:00"
+    },
+    "total_debt": {
+     "value": 172866000.0,
+     "source": "SEC XBRL max-of-candidates [LTD+STB] tags=['LongTermDebt', 'LongTermDebtCurrent', 'LongTermDebtNoncurrent']",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:03:07+00:00"
+    },
+    "share_cagr": {
+     "value": -0.0121330582175266,
+     "source": "SEC XBRL diluted WASO",
+     "fetched_utc": "2026-12-09T17:03:07+00:00"
+    },
+    "diluted_shares_latest_q": {
+     "value": 19940439.0,
+     "source": "SEC XBRL us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:03:07+00:00"
+    },
+    "cover_page_shares": {
+     "value": null,
+     "source": "UNVERIFIED",
+     "period_end": null,
+     "fetched_utc": "2026-12-09T17:03:07+00:00"
+    },
+    "rpo": {
+     "value": null,
+     "source": "UNVERIFIED",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:03:07+00:00"
+    },
+    "rpo_prior_year": {
+     "value": null,
+     "source": "SEC XBRL",
+     "period_end": null,
+     "fetched_utc": "2026-12-09T17:03:07+00:00"
+    },
+    "ev_sales": {
+     "value": 0.547141930801667,
+     "source": "derived"
+    },
+    "ev_ebitda": {
+     "value": 10.578737051317724,
+     "source": "derived"
+    },
+    "insider_pct_gt10": {
+     "value": false,
+     "source": "yfinance screener pctheldinsider filter"
+    },
+    "insider_open_mkt_buyers_6m": {
+     "value": null,
+     "usd": null,
+     "source": "yfinance insider_transactions (SEC Form 4 feed)"
+    },
+    "ps_5y_percentile": {
+     "value": 0.0,
+     "detail": {
+      "current_ps": 0.4109142658599216,
+      "hist_min": 0.4880579955352053,
+      "hist_median": 0.7198469303591195,
+      "hist_max": 1.206731234315675
+     },
+     "source": "derived: Yahoo monthly closes x SEC diluted shares / SEC TTM revenue"
+    }
+   },
+   "flags": [],
+   "catalyst_hint": "Marine-cycle recovery + buyback: FY27 guide net sales $1.08-1.12B and adj. EBITDA $101-109M (vs $73.9M FY26); $70M FY27 repurchase authorization (~17% of market cap); Saxdor acquisition.",
+   "catalyst_timing": "Six-month transition period ending Dec-2026 (fiscal year change); dealer-inventory normalization 1H CY2027",
+   "red_flags_found": [
+    "Dealer inventory still being reduced; elevated promotions",
+    "Peak 17.6% op margin (2022) used in ceiling is a boom-cycle number",
+    "Fiscal-year change complicates comparisons"
+   ],
+   "founder_led": null,
+   "reason": "Recreational boat maker whose SEC quarterly operating income recovered from -$3.5M to +$13.2M over four quarters, with latest-quarter revenue +30% YoY; 7.9x ceiling at its own peak margin. Web triage confirms FY27 EBITDA guidance ~40% above FY26 and a buyback sized at ~17% of market cap, though dealers are still destocking.",
+   "triage_sources": [
+    "https://finviz.com/news/416687/malibu-boats-inc-announces-results-for-the-three-months-ended-september-30-2026",
+    "https://finviz.com/news/386072/malibu-boats-inc-announces-fourth-quarter-and-full-year-fiscal-2026-results"
+   ],
+   "ibkr_price_check": {
+    "conid": 143541502,
+    "last": 20.0,
+    "prior_close": 20.13,
+    "status": "REALTIME",
+    "ts_utc": "2026-12-09T17:28:05+00:00",
+    "source": "IBKR connector get_price_snapshot (SMART)",
+    "yf_price": 20.3394,
+    "divergence_pct": -1.67
+   },
+   "sec_data_pack": "01_screen/data/shortlist_enriched/MBUU.json"
+  },
+  {
+   "ticker": "ANGX",
+   "name": "Angel Studios, Inc.",
+   "archetype": "A",
+   "archetypes_qualified": "A",
+   "sector": "Communication Services",
+   "industry": "Entertainment",
+   "cik": 1865200,
+   "score": 51.8,
+   "triage_priority": 48.0,
+   "triage_adj": 0,
+   "rank_score": 48.0,
+   "score_breakdown": {
+    "g": 18.0,
+    "m": 18.3,
+    "v": 15.0,
+    "b": 1.9,
+    "d": 6.0,
+    "bs": 8.0,
+    "size": 4.6,
+    "align": 0,
+    "penalty": -20
+   },
+   "bull_ceiling_5y": {
+    "value": 8.58,
+    "detail": {
+     "g_used": 0.4,
+     "target_opm": 0.25,
+     "own_peak_annual_opm": 0.061,
+     "rev_y5": 2666317956.545599,
+     "exit_ev_ebit": 25,
+     "dilution_5y": 2.173
+    },
+    "note": "Stage-1 screening gate only (generous assumptions); Stage 2 must rebuild the bridge"
+   },
+   "high_risk_bucket": true,
+   "snapshot": {
+    "price": {
+     "value": 4.54,
+     "source": "yfinance screener (Yahoo)",
+     "fetched_utc": "2026-12-09T16:55:18+00:00"
+    },
+    "market_cap": {
+     "value": 892139072.0,
+     "source": "yfinance screener (Yahoo)",
+     "fetched_utc": "2026-12-09T16:55:18+00:00"
+    },
+    "enterprise_value": {
+     "value": 922078026.0,
+     "source": "derived: mkt cap + SEC debt - SEC cash & ST inv",
+     "fetched_utc": "2026-12-09T17:02:38+00:00"
+    },
+    "ttm_revenue": {
+     "value": 495760315.0,
+     "source": "SEC XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:02:38+00:00"
+    },
+    "rev_growth_ttm": {
+     "value": 1.0430650482840096,
+     "source": "derived",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:02:38+00:00"
+    },
+    "rev_yoy_latest_q": {
+     "value": 1.077480986310321,
+     "source": "derived",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:02:38+00:00"
+    },
+    "rev_accel_2q": {
+     "value": -0.34881566567413813,
+     "source": "q0 YoY minus q-2 YoY",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:02:38+00:00"
+    },
+    "gross_margin_ttm": {
+     "value": 0.59955176928593,
+     "source": "SEC XBRL rev - us-gaap:CostOfRevenue",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:02:38+00:00"
+    },
+    "gross_margin_ttm_prior": {
+     "value": 0.612119855063963,
+     "source": "SEC XBRL rev - us-gaap:CostOfRevenue",
+     "period_end": "2025-09-30",
+     "fetched_utc": "2026-12-09T17:02:38+00:00"
+    },
+    "op_margin_ttm": {
+     "value": -0.2072416808917026,
+     "source": "SEC XBRL us-gaap:OperatingIncomeLoss",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:02:38+00:00"
+    },
+    "op_margin_ttm_prior": {
+     "value": -0.50134494759743,
+     "source": "SEC XBRL",
+     "period_end": "2025-09-30",
+     "fetched_utc": "2026-12-09T17:02:38+00:00"
+    },
+    "fcf_ttm": {
+     "value": -1759859.0,
+     "source": "derived OCF - capex",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:02:38+00:00"
+    },
+    "fcf_margin_ttm": {
+     "value": -0.0035498182221382,
+     "source": "derived",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:02:38+00:00"
+    },
+    "ebitda_ttm": {
+     "value": -86116009.0,
+     "source": "derived OpInc + D&A (SEC XBRL)",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:02:38+00:00"
+    },
+    "sbc_pct_rev": {
+     "value": 0.026558045494222342,
+     "source": "derived",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:02:38+00:00"
+    },
+    "cash_and_st_inv": {
+     "value": 45561046.0,
+     "source": "SEC XBRL us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:02:38+00:00"
+    },
+    "total_debt": {
+     "value": 75500000.0,
+     "source": "SEC XBRL max-of-candidates [Notes] tags=['NotesPayable']",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:02:38+00:00"
+    },
+    "share_cagr": {
+     "value": 0.1679068144192632,
+     "source": "SEC XBRL diluted WASO",
+     "fetched_utc": "2026-12-09T17:02:38+00:00"
+    },
+    "diluted_shares_latest_q": {
+     "value": 189346763.0,
+     "source": "SEC XBRL us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:02:38+00:00"
+    },
+    "cover_page_shares": {
+     "value": null,
+     "source": "UNVERIFIED",
+     "period_end": null,
+     "fetched_utc": "2026-12-09T17:02:38+00:00"
+    },
+    "rpo": {
+     "value": null,
+     "source": "UNVERIFIED",
+     "period_end": "2026-09-30",
+     "fetched_utc": "2026-12-09T17:02:38+00:00"
+    },
+    "rpo_prior_year": {
+     "value": null,
+     "source": "SEC XBRL",
+     "period_end": null,
+     "fetched_utc": "2026-12-09T17:02:38+00:00"
+    },
+    "ev_sales": {
+     "value": 1.8599270617294168,
+     "source": "derived"
+    },
+    "ev_ebitda": {
+     "value": null,
+     "source": "derived"
+    },
+    "insider_pct_gt10": {
+     "value": false,
+     "source": "yfinance screener pctheldinsider filter"
+    },
+    "insider_open_mkt_buyers_6m": {
+     "value": null,
+     "usd": null,
+     "source": "yfinance insider_transactions (SEC Form 4 feed)"
+    }
+   },
+   "flags": [
+    "ATM/SHELF>=2(-5)",
+    "FLAG_ATM",
+    "FLAG_DILUTION",
+    "SEVERE_DILUTION(-15)"
+   ],
+   "catalyst_hint": "Guild membership flywheel (2.94M paying members; Guild revenue $115.6M, +95%); Q3-26 revenue $159.0M (+108%).",
+   "catalyst_timing": "Q4-26 slate/Guild growth; path to operating breakeven 2027 (verify)",
+   "red_flags_found": [
+    "S&M ~55% of revenue",
+    "SPAC-origin listing",
+    "Severe dilution: share CAGR ~17% (-15 in score); modeled 5Y dilution 2.2x",
+    "Operating losses every quarter in SEC XBRL",
+    "Dual-class (Yahoo share count 140M vs SEC diluted 189M)"
+   ],
+   "founder_led": null,
+   "reason": "Membership-driven film studio whose SEC quarterly revenue doubled YoY to $159M with 60% gross margin, though operating losses persist; 8.6x ceiling after heavy modeled dilution. Web triage confirms Guild members of 2.94M and Guild revenue +95%, with marketing spend at ~55% of revenue the key risk.",
+   "triage_sources": [
+    "https://www.morningstar.com/news/business-wire/20261110251735/angel-reports-third-quarter-2026-results",
+    "https://stockanalysis.com/news/pr/292979-angel-reports-third-quarter-2026-results/"
+   ],
+   "ibkr_price_check": {
+    "conid": 812853295,
+    "last": 4.54,
+    "prior_close": 4.4,
+    "status": "REALTIME",
+    "ts_utc": "2026-12-09T17:40:56+00:00",
+    "source": "IBKR connector get_price_snapshot (SMART)",
+    "yf_price": 4.54,
+    "divergence_pct": 0.0
+   },
+   "sec_data_pack": "01_screen/data/shortlist_enriched/ANGX.json"
+  }
+ ]
+}

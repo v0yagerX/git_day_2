@@ -1,0 +1,49 @@
+{
+ "ticker": "CRMD",
+ "fetched_utc": "2026-12-09T17:35:41+00:00",
+ "press_releases": [
+  {
+   "filed": "2026-11-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410098/000141009826000063/crmd_q32026earningspr.htm",
+   "chars": 25574,
+   "hits": {
+    "guidance": [
+     "EX-99.1 2 crmd_q32026earningspr.htm EX-99.1 Document Exhibit 99.1 CORMEDIX THERAPEUTICS REPORTS THIRD QUARTER 2026 FINANCIAL RESULTS AND PROVIDES BUSINESS UPDATE \u2012 Recently announced acquisition of assets of Heron Therapeutics \u2012 \u2012 Q3 2026 consolidated revenue of $54.5 million \u2012 \u2012 Q3 2026 net loss of $14.7 million ; Adjusted EBITDA of $3.1 million \u2012 \u2012 Company maintains FY 2026 revenue and narrows A",
+     "CorMedix believes the transaction will be immediately accretive to earnings and free cash flow upon closing, which it anticipates in the first quarter of 2027, subject to approval by Heron\u2019s stockholders, regulatory clearance and other customary closing conditions. \u2022 CorMedix announces $54.5 million of total revenue and grant income (\"consolidated revenue\") for the third quarter of 2026, above str",
+     "The Company anticipates agency action on the application in the first quarter of 2027. \u2022 In connection with the Heron asset acquisition, CorMedix entered into a term loan agreement to provide up to $150 million in non-dilutive capital, of which the Company expects to utilize $75 million upon closing.",
+     "This is the estimated timeframe when the Company expects to have better visibility into 2027 utilization and pricing for customers and any potential upside from Medicare Advantage contracting. \u2022 Cash and short-term investments, excluding restricted cash, at September 30, 2026 totaled $355.2 million.",
+     "With an anticipated revenue contribution of between $125 million and $150 million for the full-year 2027, we expect the Heron transaction to effectively double the Company\u2019s non-DefenCath annual product revenue.",
+     "Net income in the third quarter of 2025 was positively impacted by a one-time tax benefit of $59.7 million derived from the realization of deferred tax assets associated with the anticipated use of 100% of CorMedix net operation loss carryforwards."
+    ],
+    "backlog": [],
+    "capacity": [],
+    "contract": [
+     "Recent Corporate Highlights: \u2022 CorMedix and Heron Therapeutics, Inc. (\"Heron\") announced on November 9, 2026, that they have entered into a definitive asset purchase agreement under which CorMedix will acquire substantially all of the assets of Heron.",
+     "The Company anticipates agency action on the application in the first quarter of 2027. \u2022 In connection with the Heron asset acquisition, CorMedix entered into a term loan agreement to provide up to $150 million in non-dilutive capital, of which the Company expects to utilize $75 million upon closing."
+    ],
+    "margin": [],
+    "risk": []
+   }
+  },
+  {
+   "filed": "2026-11-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026114665/ea031044501ex99-1.htm",
+   "chars": 7056,
+   "hits": {
+    "guidance": [
+     "EX-99.1 2 ea031044501ex99-1.htm PRESS RELEASE DATED NOVEMBER 2, 2026 Exhibit 99.1 CORMEDIX THERAPEUTICS PROVIDES BUSINESS UPDATE, REAFFIRMS 2026 TOTAL REVENUE GUIDANCE, AND REPORTS THIRD Quarter Cash Position Parsippany, NJ \u2013 November 2, 2026 \u2013 CorMedix Therapeutics (Nasdaq: CRMD) today provided a business update in advance of a conference call expected to be held on November 12, 2026 to discuss t",
+     "Business Updates \u25cf CorMedix announces unaudited cash and cash equivalents on hand as of September 30, 2026 of approximately $355 million. \u25cf CorMedix reaffirms its August 2026 total revenue guidance of between $325 million and $345 million for the full-year 2026. \u25cf On October 28, 2026, CMS released the 2027 End-Stage Renal Disease Prospective Payment System (ESRD PPS) final rule, which provided for",
+     "Investors should not interpret third-party projections as guidance provided or endorsed by CorMedix. \u25cf Based on CorMedix evaluation of sales data and insights that the Company has in connection with DefenCath fee-for-service utilization, including terms of its contractual arrangements with customers, the Company anticipates that the DefenCath Add-on will decline in Q2 of 2027 compared to Q1, but i",
+     "In addition, CorMedix believes that the Add-on rate for all four quarters in 2027 will exceed the current rate of $2.37 and that the average Add-on rate for all four quarters in 2027 will equate to more than 2x the current rate of $2.37 . \u25cf CorMedix expects to hold a conference call on November 12, 2026 to discuss its financial results and additional business updates at that time.",
+     "Forward-looking statements are often identified by the use of words such as, but not limited to, \u201canticipate,\u201d \u201cbelieve,\u201d \u201ccan,\u201d \u201ccontinue,\u201d \u201ccould,\u201d \u201cestimate,\u201d \u201cexpect,\u201d \u201cintend,\u201d \u201cmay,\u201d \u201cplan,\u201d \u201cproject,\u201d \u201cseek,\u201d \u201cshould,\u201d \u201ctarget,\u201d \u201cwill,\u201d \u201cwould,\u201d and similar expressions or variations intended to identify forward-looking statements.",
+     "All statements, other than statements of historical facts, regarding management\u2019s expectations, beliefs, goals, plans or CorMedix\u2019s prospects should be considered forward-looking statements including, but not limited to statements regarding financial and business guidance; sales, revenue and operating expense estimates; the 2027 post-TDAPA Add-on changes for DefenCath; and CorMedix\u2019s forecasts and"
+    ],
+    "backlog": [],
+    "capacity": [],
+    "contract": [],
+    "margin": [],
+    "risk": []
+   }
+  }
+ ]
+}

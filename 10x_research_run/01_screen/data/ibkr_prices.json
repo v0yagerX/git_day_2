@@ -1,0 +1,106 @@
+{
+ "KLIC": {
+  "conid": 270963,
+  "last": 57.95,
+  "prior_close": null,
+  "status": "REALTIME",
+  "ts_utc": "2026-12-09T17:21:57+00:00",
+  "source": "IBKR connector get_price_snapshot (SMART)"
+ },
+ "LEGN": {
+  "conid": 425569443,
+  "last": 16.83,
+  "prior_close": null,
+  "status": "REALTIME",
+  "ts_utc": "2026-12-09T17:42:18+00:00",
+  "source": "IBKR connector get_price_snapshot (SMART)"
+ },
+ "ERO": {
+  "conid": 491932200,
+  "last": 22.04,
+  "prior_close": 22.14,
+  "status": "REALTIME",
+  "ts_utc": "2026-12-09T17:41:14+00:00",
+  "source": "IBKR connector get_price_snapshot (SMART)"
+ },
+ "OMDA": {
+  "conid": 789886445,
+  "last": 12.21,
+  "prior_close": 12.35,
+  "status": "REALTIME",
+  "ts_utc": "2026-12-09T17:42:59+00:00",
+  "source": "IBKR connector get_price_snapshot (SMART)"
+ },
+ "EVER": {
+  "conid": 324062315,
+  "last": 29.44,
+  "prior_close": null,
+  "status": "REALTIME",
+  "ts_utc": "2026-12-09T17:41:52+00:00",
+  "source": "IBKR connector get_price_snapshot (SMART)"
+ },
+ "PHAT": {
+  "conid": 389073036,
+  "last": 5.27,
+  "prior_close": 5.1,
+  "status": "REALTIME",
+  "ts_utc": "2026-12-09T17:30:26+00:00",
+  "source": "IBKR connector get_price_snapshot (SMART)"
+ },
+ "ANGX": {
+  "conid": 812853295,
+  "last": 4.54,
+  "prior_close": 4.4,
+  "status": "REALTIME",
+  "ts_utc": "2026-12-09T17:40:56+00:00",
+  "source": "IBKR connector get_price_snapshot (SMART)"
+ },
+ "CRON": {
+  "conid": 308077703,
+  "last": 3.075,
+  "prior_close": 3.12,
+  "status": "REALTIME",
+  "ts_utc": "2026-12-09T17:42:37+00:00",
+  "source": "IBKR connector get_price_snapshot (SMART)"
+ },
+ "TWI": {
+  "conid": 13073,
+  "last": 4.51,
+  "prior_close": 4.46,
+  "status": "REALTIME",
+  "ts_utc": "2026-12-09T17:09:20+00:00",
+  "source": "IBKR connector get_price_snapshot (SMART)"
+ },
+ "CAL": {
+  "conid": 194318432,
+  "last": 8.83,
+  "prior_close": null,
+  "status": "REALTIME",
+  "ts_utc": "2026-12-09T17:38:42+00:00",
+  "source": "IBKR connector get_price_snapshot (SMART)"
+ },
+ "GCO": {
+  "conid": 7490,
+  "last": 26.94,
+  "prior_close": 26.91,
+  "status": "REALTIME",
+  "ts_utc": "2026-12-09T17:42:13+00:00",
+  "source": "IBKR connector get_price_snapshot (SMART)"
+ },
+ "MBUU": {
+  "conid": 143541502,
+  "last": 20.0,
+  "prior_close": 20.13,
+  "status": "REALTIME",
+  "ts_utc": "2026-12-09T17:28:05+00:00",
+  "source": "IBKR connector get_price_snapshot (SMART)"
+ },
+ "MNDY": {
+  "conid": 495763831,
+  "last": 68.66,
+  "prior_close": 68.31,
+  "status": "REALTIME",
+  "ts_utc": "2026-12-09T17:30:12+00:00",
+  "source": "IBKR connector get_price_snapshot (SMART)"
+ }
+}

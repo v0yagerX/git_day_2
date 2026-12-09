@@ -1,0 +1,49 @@
+{
+ "ticker": "PHAT",
+ "fetched_utc": "2026-12-09T17:35:46+00:00",
+ "press_releases": [
+  {
+   "filed": "2026-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526436959/d180192dex991.htm",
+   "chars": 27603,
+   "hits": {
+    "guidance": [
+     "Q2 2026 \u2022 Generated positive operating cash flow for the second consecutive quarter \u2022 Reaffirmed full-year 2026 financial guidance \u2022 Conference call and webcast today, October 29, 2026, at 8:00 a.m.",
+     "We remain confident in our ability to meet our financial obligations and deliver on our full-year 2026 guidance.\u201d Recent Business Highlights and Third Quarter 2026 Results VOQUEZNA Commercial Progress: \u2022 Over 2 million total VOQUEZNA prescriptions have been filled since launch through October 16, 2026.",
+     "On October 23, 2026, FDA opened a public comment docket on issues raised in the litigation, with comments due November 23, 2026. \u2022 Phathom believes the FDA carefully and correctly evaluated this issue in its June 6, 2025 decision granting Phathom\u2019s December 11, 2024 Citizen Petition, in which FDA recognized 10 years of NCE exclusivity for VOQUEZNA tablets through May 3, 2032, as reflected in the O"
+    ],
+    "backlog": [],
+    "capacity": [
+     "For additional discussion of these and other risks, see the risk disclosure in our filings with the Securities and Exchange Commission (SEC), including our Annual Report on Form 10-K, our Quarterly Report on Form 10-Q and any subsequent filings with the SEC."
+    ],
+    "contract": [],
+    "margin": [],
+    "risk": []
+   }
+  },
+  {
+   "filed": "2026-07-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526324865/d114879dex991.htm",
+   "chars": 24798,
+   "hits": {
+    "guidance": [
+     "Q2 2025 \u2022 Initiating Phase 3 clinical trial evaluating as-needed dosing of VOQUEZNA \u00ae in patients with Non-Erosive GERD (NERD) \u2022 Updated full-year 2026 financial guidance \u2022 Conference call and webcast today, July 30, 2026, at 8:00 a.m.",
+     "The Company is maintaining its guidance for gross-to-net discount (55-59%) and gross margin (~80%)."
+    ],
+    "backlog": [
+     "Pipeline Updates: \u2022 VOQUEZNA Phase 3 As-Needed Program \u2022 Building on previously reported positive Phase 2 results , Phathom plans to initiate a registrational Phase 3 clinical program evaluating VOQUEZNA for as-needed (PRN) use in patients with Non-Erosive GERD (NERD)."
+    ],
+    "capacity": [
+     "The Company believes, if the Phase 3 trial is successful, this potential label expansion could address the unmet needs of patients and physicians while expanding the market opportunity for VOQUEZNA. \u2022 Eosinophilic Esophagitis (EoE) \u2022 In June 2026, Phathom completed enrollment in its Phase 2 pHalcon-EoE-201 trial evaluating VOQUEZNA in patients with Eosinophilic Esophagitis (EoE).",
+     "For additional discussion of these and other risks, see the risk disclosure in our filings with the Securities and Exchange Commission (SEC), including our Annual Report on Form 10-K and any subsequent filings with the SEC."
+    ],
+    "contract": [],
+    "margin": [
+     "EX-99.1 2 d114879dex991.htm EX-99.1 EX-99.1 Exhibit 99.1 Phathom Pharmaceuticals Reports Second Quarter 2026 Financial Results and Provides Business Update \u2022 ~1.7 million total VOQUEZNA \u00ae prescriptions filled to date \u2022 Record Q2 2026 net revenues of $74.3 million, increased 88% vs.",
+     "The Company is maintaining its guidance for gross-to-net discount (55-59%) and gross margin (~80%)."
+    ],
+    "risk": []
+   }
+  }
+ ]
+}

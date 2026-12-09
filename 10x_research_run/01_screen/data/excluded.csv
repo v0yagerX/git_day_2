@@ -1,0 +1,606 @@
+symbol,longName,industry,mcap,excl,flags
+FMC,FMC Corporation,Agricultural Inputs,599677632.0,fails_archetype_on_sec_data,
+IPI,"Intrepid Potash, Inc.",Agricultural Inputs,416370048.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+CENX,Century Aluminum Company,Aluminum,2957909760.0,restatement_8k_4.02,DEBT_TAGS_ABSENT_ASSUMED_0
+CSTM,Constellium SE,Aluminum,2791634688.0,fails_archetype_on_sec_data,
+KALU,Kaiser Aluminum Corporation,Aluminum,1641528576.0,fails_archetype_on_sec_data,
+MEOH,Methanex Corporation,Chemicals,4820180480.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+REX,REX American Resources Corporation,Chemicals,1135768064.0,fails_archetype_on_sec_data,SPLIT_ADJUSTED
+GPRE,Green Plains Inc.,Chemicals,867913536.0,fails_archetype_on_sec_data,
+LXU,"LSB Industries, Inc.",Chemicals,725786944.0,fails_archetype_on_sec_data,
+ASIX,AdvanSix Inc.,Chemicals,362185440.0,fails_archetype_on_sec_data,
+RYAM,Rayonier Advanced Materials Inc.,Chemicals,353779200.0,fails_archetype_on_sec_data,
+TROX,Tronox Holdings plc,Chemicals,314618176.0,fails_archetype_on_sec_data,
+HCC,"Warrior Met Coal, Inc.",Coking Coal,4344027648.0,fails_archetype_on_sec_data,
+AMR,"Alpha Metallurgical Resources, Inc.",Coking Coal,1730775040.0,fails_archetype_on_sec_data,
+SXC,"SunCoke Energy, Inc.",Coking Coal,886933632.0,fails_archetype_on_sec_data,
+IE,Ivanhoe Electric Inc.,Copper,908275776.0,revenue_lt_20m,
+TXR,Torex Resources Inc.,Gold,4422275072.0,delinquent_or_no_periodic,NO_REVENUE_SERIES;YF_REFRESHED
+CGAU,Centerra Gold Inc.,Gold,3960588544.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+AAUC,Allied Gold Corporation,Gold,3134557440.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+ARIS,Aris Mining Corporation,Gold,3023358976.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+FSM,Fortuna Mining Corp.,Gold,2568939776.0,fails_archetype_on_sec_data,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED
+DRD,DRDGOLD Limited,Gold,2002483840.0,stale_financials_unrefreshed,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;FX_CONVERTED_ZAR@0.057579
+ELE,Elemental Royalty Corporation,Gold,1127268864.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+OGG,Osisko Gold Group Inc.,Gold,682260672.0,cash_runway_lt_18m,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_CAD@0.69936
+GAU,Galiano Gold Inc.,Gold,581760832.0,fails_archetype_on_sec_data,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED
+GORO,Goldgroup Mining Inc.,Gold,502201472.0,delinquent_or_no_periodic,NO_REVENUE_SERIES;YF_REFRESHED
+CMCL,Caledonia Mining Corporation Plc,Gold,366399776.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED
+ITRG,Integra Resources Corp.,Gold,326022688.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+IDR,"Idaho Strategic Resources, Inc.",Gold,239040624.0,fails_archetype_on_sec_data,
+CMP,"Compass Minerals International, Inc.",Other Industrial Metals & Mining,905984512.0,fails_archetype_on_sec_data,
+SCZM,Santacruz Silver Mining Ltd.,Other Industrial Metals & Mining,758835776.0,fails_archetype_on_sec_data,NO_XBRL;YF_REFRESHED
+CRML,Critical Metals Corp.,Other Industrial Metals & Mining,492346784.0,unverifiable_financials,NO_REVENUE_SERIES;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS
+SGML,Sigma Lithium Corporation,Other Industrial Metals & Mining,463157184.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+GSM,Ferroglobe PLC,Other Industrial Metals & Mining,,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+UAMY,United States Antimony Corporation,Other Industrial Metals & Mining,329271392.0,cash_runway_lt_18m,
+ALOY,REalloys Inc.,Other Industrial Metals & Mining,274486688.0,revenue_lt_20m,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+VMET,Versamet Royalties Corporation,Other Precious Metals & Mining,833633984.0,fails_archetype_on_sec_data,NO_REVENUE_SERIES;YF_REFRESHED
+ASM,Avino Silver & Gold Mines Ltd.,Other Precious Metals & Mining,698828352.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED
+MUX,McEwen Inc.,Other Precious Metals & Mining,616627008.0,fails_archetype_on_sec_data,
+VOXR,Vox Royalty Corp.,Other Precious Metals & Mining,306591200.0,cash_runway_lt_18m,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED
+CLW,Clearwater Paper Corporation,Paper & Paper Products,269405280.0,fails_archetype_on_sec_data,SPLIT_ADJUSTED
+AYA,Aya Gold & Silver Inc.,Silver,3392916992.0,delinquent_or_no_periodic,NO_XBRL;YF_REFRESHED
+EXK,Endeavour Silver Corp.,Silver,2128392832.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+SVM,Silvercorp Metals Inc.,Silver,1695124352.0,fails_archetype_on_sec_data,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED
+ESI,Element Solutions Inc,Specialty Chemicals,7679598080.0,fails_archetype_on_sec_data,
+CBT,Cabot Corporation,Specialty Chemicals,3684827648.0,fails_archetype_on_sec_data,
+MTX,Minerals Technologies Inc.,Specialty Chemicals,1790929152.0,fails_archetype_on_sec_data,
+CC,The Chemours Company,Specialty Chemicals,1771038336.0,fails_archetype_on_sec_data,
+STDN,"Standard Nuclear, Inc.",Specialty Chemicals,1101654912.0,revenue_lt_20m,DEBT_TAGS_ABSENT_ASSUMED_0;YF_REFRESHED
+ECVT,Ecovyst Inc.,Specialty Chemicals,1074618752.0,fails_archetype_on_sec_data,
+KRO,"Kronos Worldwide, Inc.",Specialty Chemicals,833306048.0,fails_archetype_on_sec_data,SHARE_DATA_SUSPECT;SPLIT_ADJUSTED
+KOP,Koppers Holdings Inc.,Specialty Chemicals,590865216.0,fails_archetype_on_sec_data,
+MATV,"Mativ Holdings, Inc.",Specialty Chemicals,586139008.0,fails_archetype_on_sec_data,
+LWLG,"Lightwave Logic, Inc.",Specialty Chemicals,475218624.0,restatement_8k_4.02,DEBT_TAGS_ABSENT_ASSUMED_0
+ASPI,ASP Isotopes Inc.,Specialty Chemicals,437894752.0,share_cagr_gt_25pct,
+GEVO,"Gevo, Inc.",Specialty Chemicals,395801984.0,fails_archetype_on_sec_data,
+ALTO,"Alto Ingredients, Inc.",Specialty Chemicals,242799184.0,fails_archetype_on_sec_data,SPLIT_ADJUSTED
+MTUS,Metallus Inc.,Steel,701401216.0,cash_runway_lt_18m,
+LFTO,"Liftoff Mobile, Inc.",Advertising Agencies,4523314688.0,fails_archetype_on_sec_data,;YF_REFRESHED
+ZD,"Ziff Davis, Inc.",Advertising Agencies,1667030784.0,fails_archetype_on_sec_data,
+QNST,"QuinStreet, Inc.",Advertising Agencies,1267319680.0,fails_archetype_on_sec_data,
+CRTO,Criteo S.A.,Advertising Agencies,1205261568.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+NEXN,Nexxen International Ltd.,Advertising Agencies,562921984.0,fails_archetype_on_sec_data,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED
+SBGI,"Sinclair, Inc.",Broadcasting,1179880576.0,fails_archetype_on_sec_data,
+NMAX,,Broadcasting,896651648.0,share_cagr_gt_25pct,
+PLTK,Playtika Holding Corp.,Electronic Gaming & Multimedia,813184064.0,fails_archetype_on_sec_data,
+DDI,"DoubleDown Interactive Co., Ltd.",Electronic Gaming & Multimedia,779227840.0,pending_mna_target,STALE_FINANCIALS;YF_REFRESHED
+FIRY,,Electronic Gaming & Multimedia,321583040.0,cash_runway_lt_18m,SPLIT_ADJUSTED
+VSNT,"Versant Media Group, Inc.",Entertainment,4860108800.0,fails_archetype_on_sec_data,
+CNK,"Cinemark Holdings, Inc.",Entertainment,4483201536.0,fails_archetype_on_sec_data,STALE_FINANCIALS;YF_REFRESHED
+LION,Lionsgate Studios Corp.,Entertainment,4102986240.0,fails_archetype_on_sec_data,
+MSGE,Madison Square Garden Entertainment Corp.,Entertainment,4019840000.0,fails_archetype_on_sec_data,
+AMC,"AMC Entertainment Holdings, Inc.",Entertainment,3043781888.0,share_cagr_gt_25pct,SPLIT_ADJUSTED
+IQ,"iQIYI, Inc.",Entertainment,458483232.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_CNY@0.15009
+AMCX,AMC Global Media Inc.,Entertainment,388815968.0,fails_archetype_on_sec_data,
+BILI,Bilibili Inc.,Internet Content & Information,4892444672.0,share_cagr_gt_25pct,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_CNY@0.15009
+ATHM,Autohome Inc.,Internet Content & Information,2508998400.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_CNY@0.15009
+STUB,"StubHub Holdings, Inc.",Internet Content & Information,1951013120.0,fails_archetype_on_sec_data,
+WB,Weibo Corporation,Internet Content & Information,1217307648.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;SPLIT_ADJUSTED;YF_REFRESHED
+BMBL,Bumble Inc.,Internet Content & Information,929148032.0,pending_mna_target,
+MAX,"MediaAlpha, Inc.",Internet Content & Information,863557440.0,fails_archetype_on_sec_data,
+CARS,Cars.com Inc.,Internet Content & Information,684277952.0,fails_archetype_on_sec_data,
+MOMO,Hello Group Inc.,Internet Content & Information,551651648.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_CNY@0.15009
+GRPN,"Groupon, Inc.",Internet Content & Information,405262880.0,fails_archetype_on_sec_data,
+FVRR,Fiverr International Ltd.,Internet Content & Information,277439520.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+ANGI,Angi Inc.,Internet Content & Information,205012656.0,fails_archetype_on_sec_data,SPLIT_ADJUSTED
+TDAY,"USA TODAY Co., Inc.",Publishing,972610880.0,fails_archetype_on_sec_data,
+SCHL,Scholastic Corporation,Publishing,692471296.0,fails_archetype_on_sec_data,
+LUMN,"Lumen Technologies, Inc.",Telecom Services,4643731968.0,cash_runway_lt_18m,
+LBTYA,Liberty Global Ltd.,Telecom Services,3795913472.0,fails_archetype_on_sec_data,
+LBTYK,Liberty Global Ltd.,Telecom Services,3736082688.0,fails_archetype_on_sec_data,
+TKC,Turkcell Iletisim Hizmetleri A.S.,Telecom Services,3443132160.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_TRY@0.019584
+PHI,PLDT Inc.,Telecom Services,,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_PHP@0.015611
+AD,"Array Digital Infrastructure, Inc.",Telecom Services,2959309824.0,cash_runway_lt_18m,
+KYIV,Kyivstar Group Ltd.,Telecom Services,2632073216.0,fails_archetype_on_sec_data,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED
+GLIBK,Liberty Capital Corporation,Telecom Services,1086812544.0,fails_archetype_on_sec_data,
+TV,"Grupo Televisa, S.A.B.",Telecom Services,1010579776.0,fails_archetype_on_sec_data,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_MXN@0.050623
+ATNI,"ATN International, Inc.",Telecom Services,441152128.0,fails_archetype_on_sec_data,
+GOGO,Gogo Inc.,Telecom Services,383176352.0,fails_archetype_on_sec_data,SPLIT_ADJUSTED
+OPTU,,Telecom Services,280496000.0,restatement_8k_4.02,
+PVH,PVH Corp.,Apparel Manufacturing,4117416704.0,fails_archetype_on_sec_data,
+UAA,"Under Armour, Inc.",Apparel Manufacturing,2003829888.0,fails_archetype_on_sec_data,
+UA,"Under Armour, Inc.",Apparel Manufacturing,1920068480.0,fails_archetype_on_sec_data,
+GOOS,Canada Goose Holdings Inc.,Apparel Manufacturing,693568512.0,fails_archetype_on_sec_data,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_CAD@0.69936
+OXM,"Oxford Industries, Inc.",Apparel Manufacturing,326900832.0,fails_archetype_on_sec_data,
+AEO,"American Eagle Outfitters, Inc.",Apparel Retail,3359327744.0,fails_archetype_on_sec_data,SPLIT_ADJUSTED
+BKE,"The Buckle, Inc.",Apparel Retail,2101188608.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+CRI,"Carter's, Inc.",Apparel Retail,1171591552.0,fails_archetype_on_sec_data,
+CTRN,"Citi Trends, Inc.",Apparel Retail,309560256.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+GPI,"Group 1 Automotive, Inc.",Auto & Truck Dealerships,2867951360.0,fails_archetype_on_sec_data,
+BGSI,Boyd Group Services Inc.,Auto & Truck Dealerships,2051686912.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+CWH,"Camping World Holdings, Inc.",Auto & Truck Dealerships,487324160.0,fails_archetype_on_sec_data,
+GNTX,Gentex Corporation,Auto Parts,4048012288.0,fails_archetype_on_sec_data,
+MBLY,Mobileye Global Inc.,Auto Parts,3685495040.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0;SHARE_DATA_SUSPECT;SPLIT_ADJUSTED;SHARE_CAGR_RESTORED_MULTICLASS?
+VGNT,Versigent PLC,Auto Parts,3136810240.0,fails_archetype_on_sec_data,;YF_REFRESHED
+PHIN,PHINIA Inc.,Auto Parts,2512143360.0,fails_archetype_on_sec_data,
+AAP,"Advance Auto Parts, Inc.",Auto Parts,2487271936.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+VC,Visteon Corporation,Auto Parts,2169850880.0,fails_archetype_on_sec_data,
+HSAI,Hesai Group,Auto Parts,2036614656.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_CNY@0.15009
+ADNT,Adient plc,Auto Parts,1087831808.0,fails_archetype_on_sec_data,
+SMP,"Standard Motor Products, Inc.",Auto Parts,979465024.0,fails_archetype_on_sec_data,
+GT,The Goodyear Tire & Rubber Company,Auto Parts,947363648.0,fails_archetype_on_sec_data,SPLIT_ADJUSTED
+DCH,Dauch Corporation,Auto Parts,944590208.0,share_cagr_gt_25pct,
+FOXF,Fox Factory Holding Corp.,Auto Parts,672930688.0,fails_archetype_on_sec_data,
+MLR,"Miller Industries, Inc.",Auto Parts,507990880.0,fails_archetype_on_sec_data,
+CPS,Cooper-Standard Holdings Inc.,Auto Parts,300515456.0,fails_archetype_on_sec_data,
+HLLY,Holley Inc.,Auto Parts,294385952.0,fails_archetype_on_sec_data,
+STRT,Strattec Security Corporation,Auto Parts,240927760.0,fails_archetype_on_sec_data,
+KSS,Kohl's Corporation,Department Stores,2682579968.0,fails_archetype_on_sec_data,SPLIT_ADJUSTED
+FOSL,"Fossil Group, Inc.",Footwear & Accessories,566372032.0,fails_archetype_on_sec_data,
+HNI,HNI Corporation,"Furnishings, Fixtures & Appliances",3696057600.0,fails_archetype_on_sec_data,
+MLKN,"MillerKnoll, Inc.","Furnishings, Fixtures & Appliances",1345035904.0,fails_archetype_on_sec_data,
+HBB,Hamilton Beach Brands Holding Company,"Furnishings, Fixtures & Appliances",400351680.0,fails_archetype_on_sec_data,
+FLXS,"Flexsteel Industries, Inc.","Furnishings, Fixtures & Appliances",266366272.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+RSI,"Rush Street Interactive, Inc.",Gambling,3222200064.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+ACEL,"Accel Entertainment, Inc.",Gambling,1105008768.0,fails_archetype_on_sec_data,;GM_IMPLAUSIBLE_UNVERIFIED
+HVT,"Haverty Furniture Companies, Inc.",Home Improvement Retail,358497472.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+PTRN,Pattern Group Inc.,Internet Retail,3959862784.0,share_cagr_gt_25pct,DEBT_TAGS_ABSENT_ASSUMED_0
+RERE,ATRenew Inc.,Internet Retail,850524928.0,fails_archetype_on_sec_data,NO_REVENUE_SERIES;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_CNY@0.15009
+JMIA,Jumia Technologies AG,Internet Retail,517132000.0,cash_runway_lt_18m,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED
+TDUP,ThredUp Inc.,Internet Retail,167715088.0,fails_archetype_on_sec_data,
+PLNT,"Planet Fitness, Inc.",Leisure,4195603200.0,fails_archetype_on_sec_data,
+CALY,Callaway Golf Company,Leisure,3104119808.0,fails_archetype_on_sec_data,
+FUN,Six Flags Entertainment Corporation,Leisure,1130523520.0,fails_archetype_on_sec_data,
+JAKK,"JAKKS Pacific, Inc.",Leisure,382782752.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0;SHARE_DATA_SUSPECT;SPLIT_ADJUSTED;GM_IMPLAUSIBLE_UNVERIFIED
+FNKO,"Funko, Inc.",Leisure,356980608.0,fails_archetype_on_sec_data,
+PLAY,"Dave & Buster's Entertainment, Inc.",Leisure,219258912.0,cash_runway_lt_18m,
+XPOF,"Xponential Fitness, Inc.",Leisure,204912672.0,fails_archetype_on_sec_data,
+CVEO,Civeo Corporation,Lodging,352848672.0,fails_archetype_on_sec_data,
+SIG,Signet Jewelers Limited,Luxury Goods,3871231488.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+LUXE,LuxExperience B.V.,Luxury Goods,1438908160.0,fails_archetype_on_sec_data,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_EUR@1.0877
+MOV,"Movado Group, Inc.",Luxury Goods,613872832.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+SON,Sonoco Products Company,Packaging & Containers,4705496064.0,fails_archetype_on_sec_data,
+OI,"O-I Glass, Inc.",Packaging & Containers,636553664.0,fails_archetype_on_sec_data,
+BFAM,Bright Horizons Family Solutions Inc.,Personal Services,2311713792.0,fails_archetype_on_sec_data,
+PII,Polaris Inc.,Recreational Vehicles,3435197696.0,fails_archetype_on_sec_data,
+DFH,"Dream Finders Homes, Inc.",Residential Construction,865452416.0,cash_runway_lt_18m,
+HOV,"Hovnanian Enterprises, Inc.",Residential Construction,380364640.0,fails_archetype_on_sec_data,SHARE_DATA_SUSPECT;SPLIT_ADJUSTED
+PENN,"PENN Entertainment, Inc.",Resorts & Casinos,2556192256.0,fails_archetype_on_sec_data,
+MLCO,Melco Resorts & Entertainment Limited,Resorts & Casinos,1407037568.0,china_hk_macau_domicile,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+CHA,Chagee Holdings Limited,Restaurants,2424601856.0,china_hk_macau_domicile,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_CNY@0.15009
+ARCO,Arcos Dorados Holdings Inc.,Restaurants,1418815744.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+BLMN,"Bloomin' Brands, Inc.",Restaurants,893539904.0,fails_archetype_on_sec_data,
+LOCO,"El Pollo Loco Holdings, Inc.",Restaurants,447835872.0,fails_archetype_on_sec_data,
+BRCB,"Black Rock Coffee Bar, Inc.",Restaurants,268228512.0,cash_runway_lt_18m,
+JACK,Jack in the Box Inc.,Restaurants,222967376.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+MNSO,MINISO Group Holding Limited,Specialty Retail,2748871936.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_CNY@0.15009
+SBH,"Sally Beauty Holdings, Inc.",Specialty Retail,1634953472.0,fails_archetype_on_sec_data,
+SVV,"Savers Value Village, Inc.",Specialty Retail,1467804800.0,fails_archetype_on_sec_data,
+EYE,"National Vision Holdings, Inc.",Specialty Retail,1420431232.0,fails_archetype_on_sec_data,
+BNED,"Barnes & Noble Education, Inc.",Specialty Retail,532454080.0,fails_archetype_on_sec_data,SHARE_DATA_SUSPECT;SPLIT_ADJUSTED
+QVCG,"QVC Group, Inc.",Specialty Retail,419999104.0,fails_archetype_on_sec_data,
+BBW,"Build-A-Bear Workshop, Inc.",Specialty Retail,256981328.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+AIN,Albany International Corp.,Textile Manufacturing,1897860480.0,fails_archetype_on_sec_data,
+TRIP,"Tripadvisor, Inc.",Travel Services,897275392.0,fails_archetype_on_sec_data,
+LRN,"Stride, Inc.",Education & Training Services,3506033152.0,fails_archetype_on_sec_data,
+PRDO,Perdoceo Education Corporation,Education & Training Services,1745988608.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+UTI,"Universal Technical Institute, Inc.",Education & Training Services,1157625856.0,fails_archetype_on_sec_data,
+STRA,"Strategic Education, Inc.",Education & Training Services,1118504960.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+COUR,"Coursera, Inc.",Education & Training Services,973938496.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+LINC,Lincoln Educational Services Corporation,Education & Training Services,723058432.0,fails_archetype_on_sec_data,SHARE_DATA_SUSPECT;SPLIT_ADJUSTED
+PXED,"Phoenix Education Partners, Inc.",Education & Training Services,717761920.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+DMC,Del Monte Corporation,Farm Products,1208630400.0,cash_runway_lt_18m,
+AGRO,Adecoagro S.A.,Farm Products,1160752384.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+VFF,"Village Farms International, Inc.",Farm Products,280722912.0,fails_archetype_on_sec_data,
+UNFI,"United Natural Foods, Inc.",Food Distribution,3219256320.0,fails_archetype_on_sec_data,
+ANDE,"The Andersons, Inc.",Food Distribution,1422582144.0,cash_runway_lt_18m,
+IMKTA,"Ingles Markets, Incorporated",Grocery Stores,1312769792.0,fails_archetype_on_sec_data,
+GO,Grocery Outlet Holding Corp.,Grocery Stores,1127992448.0,fails_archetype_on_sec_data,
+YSWY,"Yesway, Inc.",Grocery Stores,697309120.0,fails_archetype_on_sec_data,;YF_REFRESHED
+NGVC,"Natural Grocers by Vitamin Cottage, Inc.",Grocery Stores,630812416.0,fails_archetype_on_sec_data,
+VLGEA,"Village Super Market, Inc.",Grocery Stores,502356640.0,fails_archetype_on_sec_data,
+SPB,"Spectrum Brands Holdings, Inc.",Household & Personal Products,1761319552.0,fails_archetype_on_sec_data,
+MAGN,Magnera Corporation,Household & Personal Products,461749920.0,fails_archetype_on_sec_data,
+NUS,"Nu Skin Enterprises, Inc.",Household & Personal Products,249718432.0,fails_archetype_on_sec_data,
+CENT,Central Garden & Pet Company,Packaged Foods,2213963776.0,fails_archetype_on_sec_data,
+CENTA,Central Garden & Pet Company,Packaged Foods,1971870464.0,fails_archetype_on_sec_data,
+HLF,Herbalife Ltd.,Packaged Foods,1932180352.0,fails_archetype_on_sec_data,
+SENEA,Seneca Foods Corporation,Packaged Foods,1178336128.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;SPLIT_ADJUSTED;YF_REFRESHED
+SMPL,The Simply Good Foods Company,Packaged Foods,1115307648.0,fails_archetype_on_sec_data,
+FLO,"Flowers Foods, Inc.",Packaged Foods,902406528.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+OFRM,"Once Upon A Farm, PBC",Packaged Foods,468371808.0,fails_archetype_on_sec_data,;YF_REFRESHED
+MAMA,"Mama's Creations, Inc.",Packaged Foods,397453184.0,fails_archetype_on_sec_data,
+PRE,Prenetics Global Limited,Packaged Foods,203436000.0,china_hk_macau_domicile,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED
+TPB,"Turning Point Brands, Inc.",Tobacco,1057212544.0,fails_archetype_on_sec_data,
+PTEN,"Patterson-UTI Energy, Inc.",Oil & Gas Drilling,4090172416.0,fails_archetype_on_sec_data,SHARE_DATA_SUSPECT;SPLIT_ADJUSTED
+HP,"Helmerich & Payne, Inc.",Oil & Gas Drilling,3604820224.0,fails_archetype_on_sec_data,
+SDRL,Seadrill Limited,Oil & Gas Drilling,2681315072.0,fails_archetype_on_sec_data,
+PDS,Precision Drilling Corporation,Oil & Gas Drilling,1262718080.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_CAD@0.69936
+NBR,Nabors Industries Ltd.,Oil & Gas Drilling,1195178624.0,fails_archetype_on_sec_data,
+CRGY,Crescent Energy Company,Oil & Gas E&P,5257489408.0,fails_archetype_on_sec_data,
+MUR,Murphy Oil Corporation,Oil & Gas E&P,4516944896.0,fails_archetype_on_sec_data,
+CRK,"Comstock Resources, Inc.",Oil & Gas E&P,3420628480.0,cash_runway_lt_18m,
+GPOR,Gulfport Energy Corporation,Oil & Gas E&P,2818137600.0,fails_archetype_on_sec_data,
+BTE,Baytex Energy Corp.,Oil & Gas E&P,2758192128.0,fails_archetype_on_sec_data,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED;GM_IMPLAUSIBLE_UNVERIFIED;FX_CONVERTED_CAD@0.69936
+TALO,Talos Energy Inc.,Oil & Gas E&P,2543245312.0,fails_archetype_on_sec_data,
+LB,LandBridge Corporation,Oil & Gas E&P,6227239424.0,fails_archetype_on_sec_data,
+NOG,"Northern Oil and Gas, Inc.",Oil & Gas E&P,2387982080.0,fails_archetype_on_sec_data,
+GFR,Greenfire Resources Ltd.,Oil & Gas E&P,1843992192.0,pending_mna_target,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_CAD@0.69936
+VET,Vermilion Energy Inc.,Oil & Gas E&P,1641176064.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_CAD@0.69936
+KRP,"Kimbell Royalty Partners, LP",Oil & Gas E&P,2097624064.0,fails_archetype_on_sec_data,
+MNR,Mach Natural Resources LP,Oil & Gas E&P,1342718848.0,share_cagr_gt_25pct,
+DMLP,"Dorchester Minerals, L.P.",Oil & Gas E&P,1315919360.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+INR,"Infinity Natural Resources, Inc.",Oil & Gas E&P,1297773184.0,cash_runway_lt_18m,
+HPK,"HighPeak Energy, Inc.",Oil & Gas E&P,992069952.0,fails_archetype_on_sec_data,
+GPRK,GeoPark Limited,Oil & Gas E&P,978513152.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+KOS,Kosmos Energy Ltd.,Oil & Gas E&P,961815552.0,fails_archetype_on_sec_data,
+REPX,"Riley Exploration Permian, Inc.",Oil & Gas E&P,855327616.0,fails_archetype_on_sec_data,
+GRNT,"Granite Ridge Resources, Inc.",Oil & Gas E&P,705268672.0,fails_archetype_on_sec_data,
+OBE,Obsidian Energy Ltd.,Oil & Gas E&P,584588608.0,cash_runway_lt_18m,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_CAD@0.69936
+EGY,"VAALCO Energy, Inc.",Oil & Gas E&P,495453280.0,fails_archetype_on_sec_data,
+WTI,"W&T Offshore, Inc.",Oil & Gas E&P,462362432.0,fails_archetype_on_sec_data,
+PNRG,PrimeEnergy Resources Corporation,Oil & Gas E&P,389846048.0,fails_archetype_on_sec_data,
+GTE,Gran Tierra Energy Inc.,Oil & Gas E&P,357710112.0,fails_archetype_on_sec_data,SPLIT_ADJUSTED
+REI,"Ring Energy, Inc.",Oil & Gas E&P,260539600.0,fails_archetype_on_sec_data,
+WHD,"Cactus, Inc.",Oil & Gas Equipment & Services,5205356544.0,share_cagr_gt_25pct,
+SEI,"Solaris Energy Infrastructure, Inc.",Oil & Gas Equipment & Services,6689687552.0,cash_runway_lt_18m,
+OII,"Oceaneering International, Inc.",Oil & Gas Equipment & Services,3504438784.0,fails_archetype_on_sec_data,
+WTTR,"Select Water Solutions, Inc.",Oil & Gas Equipment & Services,2546252544.0,cash_runway_lt_18m,
+LBRT,Liberty Energy Inc.,Oil & Gas Equipment & Services,2137807744.0,cash_runway_lt_18m,
+NESR,National Energy Services Reunited Corp.,Oil & Gas Equipment & Services,2051286912.0,fails_archetype_on_sec_data,
+INVX,"Innovex International, Inc.",Oil & Gas Equipment & Services,1705024256.0,share_cagr_gt_25pct,
+WBI,WaterBridge Infrastructure LLC,Oil & Gas Equipment & Services,3556654336.0,cash_runway_lt_18m,
+XPRO,Expro Ltd,Oil & Gas Equipment & Services,1423115008.0,fails_archetype_on_sec_data,;YF_REFRESHED
+VTOL,Bristow Group Inc.,Oil & Gas Equipment & Services,1227020416.0,fails_archetype_on_sec_data,
+FLOC,,Oil & Gas Equipment & Services,2063139328.0,fails_archetype_on_sec_data,
+FTK,"Flotek Industries, Inc.",Oil & Gas Equipment & Services,959828992.0,fails_archetype_on_sec_data,SPLIT_ADJUSTED
+TTI,"TETRA Technologies, Inc.",Oil & Gas Equipment & Services,913586560.0,fails_archetype_on_sec_data,
+AESI,Atlas Energy Solutions Inc.,Oil & Gas Equipment & Services,729000448.0,cash_runway_lt_18m,
+EROK,EagleRock Land LLC,Oil & Gas Equipment & Services,3026265344.0,cash_runway_lt_18m,;YF_REFRESHED
+OIS,"Oil States International, Inc.",Oil & Gas Equipment & Services,479063360.0,fails_archetype_on_sec_data,
+NGS,"Natural Gas Services Group, Inc.",Oil & Gas Equipment & Services,399813856.0,cash_runway_lt_18m,
+CLB,Core Laboratories Inc.,Oil & Gas Equipment & Services,396828928.0,fails_archetype_on_sec_data,
+HMH,HMH Holding Inc.,Oil & Gas Equipment & Services,161425856.0,fails_archetype_on_sec_data,;YF_REFRESHED
+TGS,Transportadora de Gas del Sur S.A.,Oil & Gas Integrated,3205256704.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_ARS@0.00061576
+DEC,Diversified Energy Company,Oil & Gas Integrated,868422784.0,fails_archetype_on_sec_data,
+GLNG,Golar LNG Limited,Oil & Gas Midstream,4446324224.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+STNG,Scorpio Tankers Inc.,Oil & Gas Midstream,4275810560.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+DHT,"DHT Holdings, Inc.",Oil & Gas Midstream,4129768448.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+TRMD,TORM plc,Oil & Gas Midstream,3899488768.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+HESM,Hess Midstream LP,Oil & Gas Midstream,6247204352.0,fails_archetype_on_sec_data,
+BWLP,BW LPG Limited,Oil & Gas Midstream,3700152320.0,fails_archetype_on_sec_data,NO_REVENUE_SERIES;STALE_FINANCIALS;YF_REFRESHED
+TNK,Teekay Tankers Ltd.,Oil & Gas Midstream,3287231488.0,fails_archetype_on_sec_data,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED
+LPG,Dorian LPG Ltd.,Oil & Gas Midstream,2207882752.0,fails_archetype_on_sec_data,
+NAT,Nordic American Tankers Limited,Oil & Gas Midstream,1574366080.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+TEN,Tsakos Energy Navigation Limited,Oil & Gas Midstream,1453958144.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+GLP,Global Partners LP,Oil & Gas Midstream,1370209408.0,fails_archetype_on_sec_data,
+TK,Teekay Corporation Ltd.,Oil & Gas Midstream,1255740416.0,stale_financials_unrefreshed,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS
+NVGS,Navigator Gas plc,Oil & Gas Midstream,1208728704.0,delinquent_or_no_periodic,NO_REVENUE_SERIES;YF_REFRESHED
+DK,"Delek US Holdings, Inc.",Oil & Gas Refining & Marketing,3437428480.0,fails_archetype_on_sec_data,
+CVI,"CVR Energy, Inc.",Oil & Gas Refining & Marketing,3194789120.0,fails_archetype_on_sec_data,
+PARR,"Par Pacific Holdings, Inc.",Oil & Gas Refining & Marketing,3164864000.0,fails_archetype_on_sec_data,
+IEP,Icahn Enterprises L.P.,Oil & Gas Refining & Marketing,2013176320.0,fails_archetype_on_sec_data,SHARE_DATA_SUSPECT
+WKC,World Kinect Corporation,Oil & Gas Refining & Marketing,1854246272.0,fails_archetype_on_sec_data,
+APC,ARKO Petroleum Corp.,Oil & Gas Refining & Marketing,767783360.0,fails_archetype_on_sec_data,SHARE_DATA_SUSPECT;YF_REFRESHED
+CLNE,Clean Energy Fuels Corp.,Oil & Gas Refining & Marketing,299896800.0,fails_archetype_on_sec_data,
+ARLP,"Alliance Resource Partners, L.P.",Thermal Coal,2870377728.0,fails_archetype_on_sec_data,SHARE_DATA_SUSPECT
+UUUU,Energy Fuels Inc.,Uranium,1502898560.0,cash_runway_lt_18m,SPLIT_ADJUSTED
+URG,Ur-Energy Inc.,Uranium,155867920.0,cash_runway_lt_18m,SPLIT_ADJUSTED
+SEZL,Sezzle Inc.,Credit Services,4950281728.0,restatement_8k_4.02,SPLIT_ADJUSTED
+ECPG,"Encore Capital Group, Inc.",Credit Services,2145268736.0,fails_archetype_on_sec_data,
+UPST,"Upstart Holdings, Inc.",Credit Services,1706075520.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+JCAP,"Jefferson Capital, Inc.",Credit Services,1084933760.0,fails_archetype_on_sec_data,
+FINV,FinVolution Group,Credit Services,705921088.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_CNY@0.15009
+LU,Lufax Holding Ltd,Credit Services,685117568.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_CNY@0.15009
+QFIN,"Qfin Holdings, Inc.",Credit Services,645510784.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_CNY@0.15009
+NAVI,"Navient Holdings, Inc.",Credit Services,497196768.0,fails_archetype_on_sec_data,NO_REVENUE_SERIES;YF_REFRESHED
+TARS,"Tarsus Pharmaceuticals, Inc.",Biotechnology,3933843712.0,fails_archetype_on_sec_data,
+IOVA,"Iovance Biotherapeutics, Inc.",Biotechnology,3217766400.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0;SHARE_DATA_SUSPECT;SPLIT_ADJUSTED
+TLX,Telix Pharmaceuticals Limited,Biotechnology,2935736320.0,stale_financials_unrefreshed,ANNUAL_ONLY;STALE_FINANCIALS
+LKFT,Lakefront Biotherapeutics NV,Biotechnology,2389848576.0,cash_runway_lt_18m,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED;GM_IMPLAUSIBLE_UNVERIFIED;FX_CONVERTED_EUR@1.0877
+SEPN,"Septerna, Inc.",Biotechnology,2325157120.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0;SHARE_DATA_SUSPECT
+BHVN,Biohaven Ltd.,Biotechnology,2237180672.0,high_risk_biotech_bucket,NO_REVENUE_SERIES;DEBT_TAGS_ABSENT_ASSUMED_0;YF_REFRESHED
+HRMY,"Harmony Biosciences Holdings, Inc.",Biotechnology,2083499136.0,fails_archetype_on_sec_data,
+ZYME,Zymeworks Inc.,Biotechnology,1931272448.0,cash_runway_lt_18m,
+NUVB,Nuvation Bio Inc.,Biotechnology,1833926656.0,fails_archetype_on_sec_data,SHARE_DATA_SUSPECT
+NRIX,"Nurix Therapeutics, Inc.",Biotechnology,1709759616.0,share_cagr_gt_25pct,DEBT_TAGS_ABSENT_ASSUMED_0
+PGEN,"Precigen, Inc.",Biotechnology,1652915456.0,cash_runway_lt_18m,
+MESO,Mesoblast Limited,Biotechnology,1525794816.0,stale_financials_unrefreshed,ANNUAL_ONLY;STALE_FINANCIALS
+URGN,UroGen Pharma Ltd.,Biotechnology,1414294016.0,cash_runway_lt_18m,
+INVA,"Innoviva, Inc.",Biotechnology,1367166976.0,fails_archetype_on_sec_data,
+MNKD,MannKind Corporation,Biotechnology,1325157248.0,cash_runway_lt_18m,
+VSTM,"Verastem, Inc.",Biotechnology,970313920.0,cash_runway_lt_18m,DEBT_TAGS_ABSENT_ASSUMED_0;SPLIT_ADJUSTED
+OABI,"OmniAb, Inc.",Biotechnology,733677440.0,high_risk_biotech_bucket,DEBT_TAGS_ABSENT_ASSUMED_0
+ABUS,Arbutus Biopharma Corporation,Biotechnology,653793920.0,fails_archetype_on_sec_data,;FCF_DISTORTED_CHECK(customer funds/working capital?)
+GERN,Geron Corporation,Biotechnology,647460032.0,cash_runway_lt_18m,ANNUAL_ONLY;SHARE_DATA_SUSPECT;STALE_FINANCIALS;SPLIT_ADJUSTED;YF_REFRESHED
+OBIO,"Orchestra BioMed Holdings, Inc.",Biotechnology,639871360.0,high_risk_biotech_bucket,DEBT_TAGS_ABSENT_ASSUMED_0;SPLIT_ADJUSTED;GM_IMPLAUSIBLE_UNVERIFIED
+FENC,Fennec Pharmaceuticals Inc.,Biotechnology,525516672.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0;SPLIT_ADJUSTED
+ALEC,"Alector, Inc.",Biotechnology,451320864.0,cash_runway_lt_18m,
+MDXG,"MiMedx Group, Inc.",Biotechnology,422454560.0,fails_archetype_on_sec_data,
+QTTB,Q32 Bio Inc.,Biotechnology,341132256.0,fails_archetype_on_sec_data,ANNUAL_ONLY;SHARE_DATA_SUSPECT;STALE_FINANCIALS;SPLIT_ADJUSTED;YF_REFRESHED
+AGEN,Agenus Inc.,Biotechnology,323853632.0,cash_runway_lt_18m,SPLIT_ADJUSTED;GM_IMPLAUSIBLE_UNVERIFIED
+DTIL,"Precision BioSciences, Inc.",Biotechnology,308801760.0,high_risk_biotech_bucket,DEBT_TAGS_ABSENT_ASSUMED_0;SPLIT_ADJUSTED
+PLX,"Protalix BioTherapeutics, Inc.",Biotechnology,285419552.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+YARW,Yarrow Bioscience Inc,Biotechnology,246958432.0,high_risk_biotech_bucket,ANNUAL_ONLY;SHARE_DATA_SUSPECT;STALE_FINANCIALS;SPLIT_ADJUSTED;YF_REFRESHED
+CDNA,"CareDx, Inc.",Diagnostics & Research,4497662464.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+OGN,Organon & Co.,Drug Manufacturers—General,3659631872.0,fails_archetype_on_sec_data,
+XERS,"Xeris Biopharma Holdings, Inc.",Drug Manufacturers—Specialty & Generic,3383622912.0,fails_archetype_on_sec_data,
+BHC,Bausch Health Companies Inc.,Drug Manufacturers—Specialty & Generic,3375886080.0,fails_archetype_on_sec_data,
+HIMS,"Hims & Hers Health, Inc.",Drug Manufacturers—Specialty & Generic,3274460160.0,fails_archetype_on_sec_data,
+TRLV,Trulieve Cannabis Corp.,Drug Manufacturers—Specialty & Generic,1616734592.0,fails_archetype_on_sec_data,
+HROW,"Harrow, Inc.",Drug Manufacturers—Specialty & Generic,1344625536.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+IRWD,"Ironwood Pharmaceuticals, Inc.",Drug Manufacturers—Specialty & Generic,967644096.0,fails_archetype_on_sec_data,
+TLRY,"Tilray Brands, Inc.",Drug Manufacturers—Specialty & Generic,283013088.0,fails_archetype_on_sec_data,SPLIT_ADJUSTED
+EBS,Emergent BioSolutions Inc.,Drug Manufacturers—Specialty & Generic,259389600.0,fails_archetype_on_sec_data,
+GLAS,Glass House Brands Inc.,Drug Manufacturers—Specialty & Generic,206185920.0,cash_runway_lt_18m,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+HTFL,"Heartflow, Inc.",Health Information Services,4011188224.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0;SHARE_DATA_SUSPECT
+TDOC,"Teladoc Health, Inc.",Health Information Services,1452880640.0,fails_archetype_on_sec_data,
+GDRX,"GoodRx Holdings, Inc.",Health Information Services,693848512.0,restatement_8k_4.02,
+CARL,"Carlsmed, Inc.",Health Information Services,673318464.0,fails_archetype_on_sec_data,SHARE_DATA_SUSPECT
+EVH,"Evolent Health, Inc.",Health Information Services,462036064.0,fails_archetype_on_sec_data,
+CTEV,,Health Information Services,373084032.0,cash_runway_lt_18m,SPLIT_ADJUSTED
+CLOV,"Clover Health Investments, Corp.",Healthcare Plans,2114912000.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+ALHC,"Alignment Healthcare, Inc.",Healthcare Plans,1339317760.0,fails_archetype_on_sec_data,SPLIT_ADJUSTED
+ARDT,"Ardent Health, Inc.",Medical Care Facilities,2311855616.0,fails_archetype_on_sec_data,
+AMN,"AMN Healthcare Services, Inc.",Medical Care Facilities,1322322048.0,fails_archetype_on_sec_data,
+NUTX,Nutex Health Inc.,Medical Care Facilities,1029050560.0,fails_archetype_on_sec_data,
+GMRS,GMR Solutions Inc.,Medical Care Facilities,761029504.0,fails_archetype_on_sec_data,;YF_REFRESHED
+STLN,"The Oncology Institute, Inc.",Medical Care Facilities,323821504.0,fails_archetype_on_sec_data,
+CYH,"Community Health Systems, Inc.",Medical Care Facilities,158654992.0,cash_runway_lt_18m,
+AXGN,"Axogen, Inc.",Medical Devices,3769014272.0,fails_archetype_on_sec_data,
+TMDX,"TransMedics Group, Inc.",Medical Devices,3210279424.0,fails_archetype_on_sec_data,
+ALMR,"Alamar Biosciences, Inc.",Medical Devices,2018441856.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0;YF_REFRESHED
+INSP,"Inspire Medical Systems, Inc.",Medical Devices,1663026944.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+BFLY,"Butterfly Network, Inc.",Medical Devices,1574013568.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+CBLL,,Medical Devices,1151069568.0,share_cagr_gt_25pct,
+AHCO,AdaptHealth Corp.,Medical Devices,1074454400.0,fails_archetype_on_sec_data,
+ATEC,"Alphatec Holdings, Inc.",Medical Devices,1062589504.0,fails_archetype_on_sec_data,
+BBNX,"Beta Bionics, Inc.",Medical Devices,1023460096.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0;SHARE_DATA_SUSPECT
+AORT,"Artivion, Inc.",Medical Devices,963354112.0,cash_runway_lt_18m,
+INMD,InMode Ltd.,Medical Devices,717575872.0,fails_archetype_on_sec_data,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED
+DCTH,"Delcath Systems, Inc.",Medical Devices,705154176.0,share_cagr_gt_25pct,DEBT_TAGS_ABSENT_ASSUMED_0
+SGHT,"Sight Sciences, Inc.",Medical Devices,703629824.0,fails_archetype_on_sec_data,
+SENS,"Senseonics Holdings, Inc.",Medical Devices,610802624.0,cash_runway_lt_18m,SPLIT_ADJUSTED
+QDEL,QuidelOrtho Corporation,Medical Devices,583893184.0,cash_runway_lt_18m,
+MOBI,"Mobia Medical, Inc.",Medical Devices,578239296.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0;YF_REFRESHED
+RCEL,"AVITA Medical, Inc.",Medical Devices,541226816.0,cash_runway_lt_18m,
+SI,"Shoulder Innovations, Inc.",Medical Devices,493773088.0,fails_archetype_on_sec_data,SHARE_DATA_SUSPECT
+NPCE,"NeuroPace, Inc.",Medical Devices,309034016.0,fails_archetype_on_sec_data,
+CLPT,"ClearPoint Neuro, Inc.",Medical Devices,229463680.0,cash_runway_lt_18m,
+KMTS,"Kestra Medical Technologies, Ltd.",Medical Instruments & Supplies,1687087872.0,share_cagr_gt_25pct,
+XRAY,DENTSPLY SIRONA Inc.,Medical Instruments & Supplies,1639721600.0,fails_archetype_on_sec_data,
+VVVV,vVARDIS Holding AG,Medical Instruments & Supplies,910256704.0,unverifiable_financials,NO_REVENUE_SERIES
+AVAV,"AeroVironment, Inc.",Aerospace & Defense,6971584000.0,restatement_8k_4.02,
+VSEC,VSE Corporation,Aerospace & Defense,5171024896.0,share_cagr_gt_25pct,
+MDA,MDA Space Ltd.,Aerospace & Defense,5131209216.0,delinquent_or_no_periodic,NO_REVENUE_SERIES;YF_REFRESHED;FX_CONVERTED_CAD@0.69936
+DPC,DPC Holdings PLC,Aerospace & Defense,5024087552.0,fails_archetype_on_sec_data,;YF_REFRESHED
+BETA,"BETA Technologies, Inc.",Aerospace & Defense,4187042048.0,sbc_gt_35pct_rev,SHARE_DATA_SUSPECT
+VVX,"V2X, Inc.",Aerospace & Defense,2584786688.0,fails_archetype_on_sec_data,
+HAWK,"HawkEye 360, Inc.",Aerospace & Defense,1892988160.0,fails_archetype_on_sec_data,;YF_REFRESHED
+RDW,Redwire Corporation,Aerospace & Defense,1685227136.0,share_cagr_gt_25pct,
+LYNX,Lyntris Inc.,Aerospace & Defense,1628509056.0,unverifiable_financials,
+AADX,"Applied Aerospace & Defense, Inc.",Aerospace & Defense,1500685568.0,cash_runway_lt_18m,;YF_REFRESHED
+AVEX,AEVEX Corp.,Aerospace & Defense,1161827840.0,fails_archetype_on_sec_data,;YF_REFRESHED
+KOPN,Kopin Corporation,Aerospace & Defense,525596064.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+RCAT,"Red Cat Holdings, Inc.",Aerospace & Defense,315106656.0,cash_runway_lt_18m,
+SKYW,"SkyWest, Inc.",Airlines,2983399168.0,fails_archetype_on_sec_data,
+AERO,,Airlines,2500856320.0,fails_archetype_on_sec_data,NO_REVENUE_SERIES;YF_REFRESHED
+RJET,Republic Airways Holdings Inc.,Airlines,959784000.0,fails_archetype_on_sec_data,
+VLRS,"Controladora Vuela Compañía de Aviación, S.A.B. de C.V.",Airlines,879952768.0,fails_archetype_on_sec_data,NO_REVENUE_SERIES;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED
+CAAP,Corporación América Airports S.A.,Airports & Air Services,3909295104.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+AAON,"AAON, Inc.",Building Products & Equipment,7275257344.0,restatement_8k_4.02,DEBT_TAGS_ABSENT_ASSUMED_0;SPLIT_ADJUSTED
+SPXC,"SPX Technologies, Inc.",Building Products & Equipment,7245252608.0,fails_archetype_on_sec_data,
+TREX,"Trex Company, Inc.",Building Products & Equipment,5311646208.0,fails_archetype_on_sec_data,
+ROCK,"Gibraltar Industries, Inc.",Building Products & Equipment,842473920.0,cash_runway_lt_18m,
+NPKI,NPK International Inc.,Building Products & Equipment,738523456.0,fails_archetype_on_sec_data,
+LMB,"Limbach Holdings, Inc.",Building Products & Equipment,670224064.0,fails_archetype_on_sec_data,
+JBI,"Janus International Group, Inc.",Building Products & Equipment,483326048.0,fails_archetype_on_sec_data,
+PPIH,"Perma-Pipe International Holdings, Inc.",Building Products & Equipment,265523808.0,fails_archetype_on_sec_data,
+JLHL,Julong Holding Limited,Building Products & Equipment,243263888.0,stale_financials_unrefreshed,ANNUAL_ONLY;STALE_FINANCIALS;FX_CONVERTED_CNY@0.15009
+AEHL,Antelope Enterprise Holdings Limited,Building Products & Equipment,199057024.0,stale_financials_unrefreshed,ANNUAL_ONLY;STALE_FINANCIALS
+PAM,Pampa Energía S.A.,Conglomerates,3324774144.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+SEB,Seaboard Corporation,Conglomerates,3264653824.0,fails_archetype_on_sec_data,
+DLX,Deluxe Corporation,Conglomerates,994257088.0,fails_archetype_on_sec_data,
+FIP,FTAI Infrastructure Inc.,Conglomerates,384090656.0,cash_runway_lt_18m,
+RCMT,"RCM Technologies, Inc.",Conglomerates,229553744.0,fails_archetype_on_sec_data,
+BOOM,DMC Global Inc.,Conglomerates,170284464.0,fails_archetype_on_sec_data,
+FPS,"Forgent Power Solutions, Inc.",Electrical Equipment & Parts,6606107136.0,fails_archetype_on_sec_data,
+ACCV,Accelevation Holdings Corp.,Electrical Equipment & Parts,2515500032.0,fails_archetype_on_sec_data,NO_REVENUE_SERIES;DEBT_TAGS_ABSENT_ASSUMED_0;YF_REFRESHED
+AMPX,"Amprius Technologies, Inc.",Electrical Equipment & Parts,1055833984.0,cash_runway_lt_18m,DEBT_TAGS_ABSENT_ASSUMED_0
+EOSE,"Eos Energy Enterprises, Inc.",Electrical Equipment & Parts,544307008.0,cash_runway_lt_18m,
+KE,"Kimball Electronics, Inc.",Electrical Equipment & Parts,439484480.0,fails_archetype_on_sec_data,
+HYLN,Hyliion Holdings Corp.,Electrical Equipment & Parts,379318496.0,revenue_lt_20m,DEBT_TAGS_ABSENT_ASSUMED_0
+TE,T1 Energy Inc.,Electrical Equipment & Parts,356848544.0,cash_runway_lt_18m,
+ENVX,Enovix Corporation,Electrical Equipment & Parts,230539760.0,sbc_gt_35pct_rev,
+KBR,"KBR, Inc.",Engineering & Construction,4785205248.0,fails_archetype_on_sec_data,
+ROAD,"Construction Partners, Inc.",Engineering & Construction,4395880448.0,fails_archetype_on_sec_data,
+PRIM,Primoris Services Corporation,Engineering & Construction,3508654592.0,fails_archetype_on_sec_data,
+LGN,Legence Corp.,Engineering & Construction,5287310848.0,fails_archetype_on_sec_data,
+ITG,"ITG, Inc.",Engineering & Construction,1328976256.0,cash_runway_lt_18m,;YF_REFRESHED
+ORN,"Orion Group Holdings, Inc.",Engineering & Construction,279125728.0,cash_runway_lt_18m,
+MTW,"The Manitowoc Company, Inc.",Farm & Heavy Construction Machinery,866206336.0,fails_archetype_on_sec_data,
+AEBI,Aebi Schmidt Holding AG,Farm & Heavy Construction Machinery,705947072.0,fails_archetype_on_sec_data,SHARE_DATA_SUSPECT;SPLIT_ADJUSTED
+CMCO,Columbus McKinnon Corporation,Farm & Heavy Construction Machinery,571733568.0,cash_runway_lt_18m,
+HY,"Hyster-Yale, Inc.",Farm & Heavy Construction Machinery,325169280.0,fails_archetype_on_sec_data,
+REZI,"Resideo Technologies, Inc.",Industrial Distribution,3190957056.0,fails_archetype_on_sec_data,
+TITN,Titan Machinery Inc.,Industrial Distribution,478442880.0,fails_archetype_on_sec_data,
+ALTG,Alta Equipment Group Inc.,Industrial Distribution,235578480.0,fails_archetype_on_sec_data,
+PBI,Pitney Bowes Inc.,Integrated Freight & Logistics,2074662400.0,fails_archetype_on_sec_data,
+HUBG,"Hub Group, Inc.",Integrated Freight & Logistics,1328254208.0,restatement_8k_4.02,SHARE_DATA_SUSPECT;STALE_FINANCIALS;SPLIT_ADJUSTED
+FWRD,Forward Air Corporation,Integrated Freight & Logistics,780696064.0,fails_archetype_on_sec_data,
+RLGT,"Radiant Logistics, Inc.",Integrated Freight & Logistics,459460704.0,fails_archetype_on_sec_data,
+ZIM,ZIM Integrated Shipping Services Ltd.,Marine Shipping,3956083200.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+ECO,Okeanis Eco Tankers Corp.,Marine Shipping,3421483008.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+SBLK,Star Bulk Carriers Corp.,Marine Shipping,3310355968.0,fails_archetype_on_sec_data,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED
+DAC,Danaos Corporation,Marine Shipping,2792797184.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+NMM,Navios Maritime Partners L.P.,Marine Shipping,2540512768.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+CMRE,Costamare Inc.,Marine Shipping,1644139520.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+GSL,"Global Ship Lease, Inc.",Marine Shipping,1524854528.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+HOS,,Marine Shipping,1358462720.0,stale_financials_unrefreshed,ANNUAL_ONLY;STALE_FINANCIALS
+GNK,Genco Shipping & Trading Limited,Marine Shipping,1071358720.0,pending_mna_target,
+SB,"Safe Bulkers, Inc.",Marine Shipping,963075392.0,fails_archetype_on_sec_data,NO_REVENUE_SERIES;YF_REFRESHED
+ASC,Ardmore Shipping Corporation,Marine Shipping,803147776.0,fails_archetype_on_sec_data,
+HSHP,Himalaya Shipping Ltd.,Marine Shipping,798116416.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+PANL,Pangaea Logistics Solutions Ltd.,Marine Shipping,616762944.0,fails_archetype_on_sec_data,
+ESEA,Euroseas Ltd.,Marine Shipping,436022528.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+SHIP,Seanergy Maritime Holdings Corp,Marine Shipping,357517024.0,fails_archetype_on_sec_data,ANNUAL_ONLY;SHARE_DATA_SUSPECT;STALE_FINANCIALS;SPLIT_ADJUSTED;YF_REFRESHED;SHARE_CAGR_RESTORED_MULTICLASS?
+CMC,Commercial Metals Company,Metal Fabrication,6628367872.0,fails_archetype_on_sec_data,
+WOR,"Worthington Enterprises, Inc.",Metal Fabrication,2825044480.0,fails_archetype_on_sec_data,
+RYZ,Ryerson Holding Corporation,Metal Fabrication,1453559424.0,cash_runway_lt_18m,
+IIIN,Insteel Industries Inc.,Metal Fabrication,507355616.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+MEC,"Mayville Engineering Company, Inc.",Metal Fabrication,300147360.0,cash_runway_lt_18m,
+PCT,"PureCycle Technologies, Inc.",Pollution & Treatment Controls,422104352.0,revenue_lt_20m,DEBT_TAGS_ABSENT_ASSUMED_0
+ERII,"Energy Recovery, Inc.",Pollution & Treatment Controls,364733536.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+CAR,"Avis Budget Group, Inc.",Rental & Leasing Services,4990054400.0,fails_archetype_on_sec_data,
+EQPT,EquipmentShare.com Inc.,Rental & Leasing Services,4496276992.0,share_cagr_gt_25pct,
+PRG,"PROG Holdings, Inc.",Rental & Leasing Services,1707664512.0,fails_archetype_on_sec_data,
+LIME,"Neutron Holdings, Inc.",Rental & Leasing Services,1046745984.0,fails_archetype_on_sec_data,;YF_REFRESHED
+WLFC,Willis Lease Finance Corporation,Rental & Leasing Services,925978240.0,fails_archetype_on_sec_data,SPLIT_ADJUSTED
+HTZ,"Hertz Global Holdings, Inc.",Rental & Leasing Services,331871232.0,cash_runway_lt_18m,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+CXW,"CoreCivic, Inc.",Security & Protection Services,2748044032.0,cash_runway_lt_18m,SPLIT_ADJUSTED
+MMS,"Maximus, Inc.",Specialty Business Services,3358682880.0,fails_archetype_on_sec_data,
+ABM,ABM Industries Incorporated,Specialty Business Services,3250765312.0,fails_archetype_on_sec_data,
+TIC,"TIC Solutions, Inc.",Specialty Business Services,2291395072.0,fails_archetype_on_sec_data,
+RHLD,"Resolute Holdings Management, Inc.",Specialty Business Services,1321120512.0,fails_archetype_on_sec_data,
+TH,Target Hospitality Corp.,Specialty Business Services,1207493376.0,fails_archetype_on_sec_data,
+BV,"BrightView Holdings, Inc.",Specialty Business Services,905616000.0,cash_runway_lt_18m,SPLIT_ADJUSTED
+KODK,Eastman Kodak Company,Specialty Business Services,776461504.0,fails_archetype_on_sec_data,
+LZ,"LegalZoom.com, Inc.",Specialty Business Services,757254784.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+BUUU,BUUU Group Limited,Specialty Business Services,732504320.0,china_hk_macau_domicile,ANNUAL_ONLY
+BKSY,BlackSky Technology Inc.,Specialty Business Services,672629440.0,share_cagr_gt_25pct,SPLIT_ADJUSTED
+CASS,"Cass Information Systems, Inc.",Specialty Business Services,639777024.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+QUAD,"Quad/Graphics, Inc.",Specialty Business Services,367125056.0,fails_archetype_on_sec_data,
+SPIR,"Spire Global, Inc.",Specialty Business Services,278165728.0,cash_runway_lt_18m,DEBT_TAGS_ABSENT_ASSUMED_0;SPLIT_ADJUSTED
+JBTM,JBT Marel Corporation,Specialty Industrial Machinery,6330592768.0,fails_archetype_on_sec_data,
+MIDD,The Middleby Corporation,Specialty Industrial Machinery,5673102848.0,fails_archetype_on_sec_data,
+CSW,"CSW Industrials, Inc.",Specialty Industrial Machinery,4749485568.0,fails_archetype_on_sec_data,
+SYM,Symbotic Inc.,Specialty Industrial Machinery,21841328128.0,share_cagr_gt_25pct,DEBT_TAGS_ABSENT_ASSUMED_0
+KAI,Kadant Inc.,Specialty Industrial Machinery,3291202048.0,fails_archetype_on_sec_data,
+XE,"X-Energy, Inc.",Specialty Industrial Machinery,3053841152.0,fails_archetype_on_sec_data,;YF_REFRESHED
+MFP,"Midera Food Processing, Inc.",Specialty Industrial Machinery,2058002432.0,fails_archetype_on_sec_data,;YF_REFRESHED
+ATS,ATS Corporation,Specialty Industrial Machinery,1671841152.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_CAD@0.69936
+HLIO,"Helios Technologies, Inc.",Specialty Industrial Machinery,1528142592.0,fails_archetype_on_sec_data,
+SMR,NuScale Power Corporation,Specialty Industrial Machinery,1248168448.0,revenue_lt_20m,DEBT_TAGS_ABSENT_ASSUMED_0
+PSIX,"Power Solutions International, Inc.",Specialty Industrial Machinery,842465600.0,fails_archetype_on_sec_data,
+PKOH,Park-Ohio Holdings Corp.,Specialty Industrial Machinery,642664128.0,fails_archetype_on_sec_data,
+BW,"Babcock & Wilcox Enterprises, Inc.",Specialty Industrial Machinery,609418752.0,cash_runway_lt_18m,DEBT_TAGS_ABSENT_ASSUMED_0
+EROC,"ERock, Inc.",Specialty Industrial Machinery,2026491008.0,fails_archetype_on_sec_data,;YF_REFRESHED;FCF_DISTORTED_CHECK(customer funds/working capital?)
+RHI,Robert Half Inc.,Staffing & Employment Services,3784403200.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+TNET,"TriNet Group, Inc.",Staffing & Employment Services,3018888192.0,fails_archetype_on_sec_data,
+MAN,ManpowerGroup Inc.,Staffing & Employment Services,2135624064.0,fails_archetype_on_sec_data,
+NSP,"Insperity, Inc.",Staffing & Employment Services,1948996736.0,fails_archetype_on_sec_data,
+KFRC,Kforce Inc.,Staffing & Employment Services,958436160.0,fails_archetype_on_sec_data,
+KELYA,"Kelly Services, Inc.",Staffing & Employment Services,449625472.0,fails_archetype_on_sec_data,
+TBI,"TrueBlue, Inc.",Staffing & Employment Services,358496256.0,cash_runway_lt_18m,
+KMT,Kennametal Inc.,Tools & Accessories,1748345088.0,cash_runway_lt_18m,
+ARCB,ArcBest Corporation,Trucking,2947827200.0,fails_archetype_on_sec_data,
+WERN,"Werner Enterprises, Inc.",Trucking,1555507456.0,fails_archetype_on_sec_data,
+ULH,"Universal Logistics Holdings, Inc.",Trucking,711588160.0,restatement_8k_4.02,
+NVRI,Enviri Corporation,Waste Management,687567168.0,cash_runway_lt_18m,;YF_REFRESHED
+CWK,Cushman & Wakefield Limited,Real Estate Services,3315921408.0,fails_archetype_on_sec_data,
+IHS,IHS Holding Limited,Real Estate Services,2862362624.0,pending_mna_target,STALE_FINANCIALS;YF_REFRESHED
+AGNT,"AGNT, Inc",Real Estate Services,412295648.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+REAX,Real REMAX Group Inc.,Real Estate Services,387703808.0,fails_archetype_on_sec_data,;YF_REFRESHED
+RMR,The RMR Group Inc.,Real Estate Services,276827232.0,fails_archetype_on_sec_data,
+FOR,Forestar Group Inc.,Real Estate—Development,1099058816.0,fails_archetype_on_sec_data,
+ASTS,"AST SpaceMobile, Inc.",Communication Equipment,10523117568.0,share_cagr_gt_25pct,
+AAOI,"Applied Optoelectronics, Inc.",Communication Equipment,3290920960.0,share_cagr_gt_25pct,
+ONDS,Ondas Inc.,Communication Equipment,2401580800.0,sbc_gt_35pct_rev,SHARE_DATA_SUSPECT;SPLIT_ADJUSTED
+VISN,"Vistance Networks, Inc.",Communication Equipment,825535296.0,fails_archetype_on_sec_data,SPLIT_ADJUSTED
+FEIM,"Frequency Electronics, Inc.",Communication Equipment,663065472.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+GILT,Gilat Satellite Networks Ltd.,Communication Equipment,392851232.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+LTRX,"Lantronix, Inc.",Communication Equipment,181204640.0,fails_archetype_on_sec_data,
+RGTI,"Rigetti Computing, Inc.",Computer Hardware,3702022144.0,revenue_lt_20m,DEBT_TAGS_ABSENT_ASSUMED_0;SHARE_DATA_SUSPECT;SPLIT_ADJUSTED
+QBTS,D-Wave Quantum Inc.,Computer Hardware,3616299776.0,revenue_lt_20m,
+IQMX,IQM Quantum Computers Oyj,Computer Hardware,1609770368.0,unverifiable_financials,NO_REVENUE_SERIES;FX_CONVERTED_EUR@1.0877
+QUBT,Quantum Computing Inc.,Computer Hardware,1283594112.0,revenue_lt_20m,DEBT_TAGS_ABSENT_ASSUMED_0;SHARE_DATA_SUSPECT;SPLIT_ADJUSTED
+PSQL,Pasqal Holding SA,Computer Hardware,985042752.0,unverifiable_financials,NO_REVENUE_SERIES
+XTND,"Xtend AI Robotics, Inc.",Computer Hardware,818423488.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0;SHARE_DATA_SUSPECT;YF_REFRESHED
+ADIG,ADI Global Distribution Inc,Computer Hardware,697699776.0,fails_archetype_on_sec_data,;YF_REFRESHED
+UMAC,"Unusual Machines, Inc.",Computer Hardware,574143488.0,sbc_gt_35pct_rev,DEBT_TAGS_ABSENT_ASSUMED_0;SHARE_DATA_SUSPECT
+LPL,"LG Display Co., Ltd.",Consumer Electronics,2609999872.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_KRW@0.00075793
+VICR,Vicor Corporation,Electronic Components,6101768192.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+BHE,"Benchmark Electronics, Inc.",Electronic Components,2092483456.0,fails_archetype_on_sec_data,
+MEI,"Methode Electronics, Inc.",Electronic Components,365718240.0,fails_archetype_on_sec_data,
+NSIT,"Insight Enterprises, Inc.",Electronics & Computer Distribution,4877898752.0,fails_archetype_on_sec_data,
+CNXN,"PC Connection, Inc.",Electronics & Computer Distribution,2147334784.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+APLD,Applied Digital Corporation,Information Technology Services,3961271552.0,cash_runway_lt_18m,ANNUAL_ONLY;YF_REFRESHED
+KD,"Kyndryl Holdings, Inc.",Information Technology Services,3772783872.0,fails_archetype_on_sec_data,
+CSQR,"Csquare, Inc.",Information Technology Services,2721133056.0,cash_runway_lt_18m,;YF_REFRESHED
+GDS,GDS Holdings Limited,Information Technology Services,2612924160.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_CNY@0.15009
+CNXC,Concentrix Corporation,Information Technology Services,2009757824.0,fails_archetype_on_sec_data,
+GLOB,Globant S.A.,Information Technology Services,2003099520.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+CLVT,Clarivate Plc,Information Technology Services,1372585600.0,fails_archetype_on_sec_data,
+INOD,Innodata Inc.,Information Technology Services,1047694400.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0;SHARE_DATA_SUSPECT;SPLIT_ADJUSTED
+TASK,"TaskUs, Inc.",Information Technology Services,914106112.0,fails_archetype_on_sec_data,
+SHAZ,SharonAI Holdings Inc.,Information Technology Services,892889600.0,revenue_lt_20m,SPLIT_ADJUSTED
+BBAI,"BigBear.ai Holdings, Inc.",Information Technology Services,849655040.0,cash_runway_lt_18m,
+VNET,"VNET Group, Inc.",Information Technology Services,585322496.0,china_hk_macau_domicile,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_CNY@0.15009
+WYFI,"WhiteFiber, Inc.",Information Technology Services,429327872.0,cash_runway_lt_18m,
+UIS,Unisys Corporation,Information Technology Services,234846608.0,fails_archetype_on_sec_data,
+TTEC,"TTEC Holdings, Inc.",Information Technology Services,183951856.0,fails_archetype_on_sec_data,
+VPG,"Vishay Precision Group, Inc.",Scientific & Technical Instruments,655007744.0,fails_archetype_on_sec_data,SHARE_DATA_SUSPECT;SPLIT_ADJUSTED
+NVMI,Nova Ltd.,Semiconductor Equipment & Materials,9745566720.0,fails_archetype_on_sec_data,ANNUAL_ONLY;SHARE_DATA_SUSPECT;STALE_FINANCIALS;SPLIT_ADJUSTED;YF_REFRESHED
+IPGP,IPG Photonics Corporation,Semiconductor Equipment & Materials,2802136576.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+ACMR,"ACM Research, Inc.",Semiconductor Equipment & Materials,2752488704.0,fails_archetype_on_sec_data,SHARE_DATA_SUSPECT
+COHU,"Cohu, Inc.",Semiconductor Equipment & Materials,1914772096.0,fails_archetype_on_sec_data,
+AMBA,"Ambarella, Inc.",Semiconductor Equipment & Materials,1432090112.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+ASYS,"Amtech Systems, Inc.",Semiconductor Equipment & Materials,200098320.0,fails_archetype_on_sec_data,SPLIT_ADJUSTED
+SIMO,Silicon Motion Technology Corporation,Semiconductors,5132011520.0,china_hk_macau_domicile,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED
+POWI,"Power Integrations, Inc.",Semiconductors,2243943168.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+NVTS,Navitas Semiconductor Corporation,Semiconductors,1891915776.0,sbc_gt_35pct_rev,
+CEVA,"CEVA, Inc.",Semiconductors,720884224.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0;SPLIT_ADJUSTED
+POET,POET Technologies Inc.,Semiconductors,677700032.0,revenue_lt_20m,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED
+LAES,SEALSQ Corp,Semiconductors,631319488.0,stale_financials_unrefreshed,ANNUAL_ONLY;SHARE_DATA_SUSPECT;STALE_FINANCIALS;SPLIT_ADJUSTED
+INDI,"indie Semiconductor, Inc.",Semiconductors,388737280.0,cash_runway_lt_18m,
+NVEC,NVE Corporation,Semiconductors,364274720.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+QUIK,QuickLogic Corporation,Semiconductors,186601520.0,revenue_lt_20m,
+PEGA,Pegasystems Inc.,Software—Application,4724966912.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0;SPLIT_ADJUSTED
+SRAD,Sportradar Group AG,Software—Application,3832573696.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_EUR@1.0877
+NATL,NCR Atleos Corporation,Software—Application,3686642432.0,fails_archetype_on_sec_data,
+VIA,"Via Transportation, Inc.",Software—Application,3495347712.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0;SHARE_DATA_SUSPECT
+DAVE,Dave Inc.,Software—Application,3133789440.0,fails_archetype_on_sec_data,SPLIT_ADJUSTED
+GRND,Grindr Inc.,Software—Application,2799395840.0,fails_archetype_on_sec_data,
+KC,Kingsoft Cloud Holdings Limited,Software—Application,2187556352.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_CNY@0.15009
+BULL,Webull Corporation,Software—Application,2122135552.0,share_cagr_gt_25pct,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED;FCF_DISTORTED_CHECK(customer funds/working capital?)
+UPBD,"Upbound Group, Inc.",Software—Application,1742075008.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+ADEA,Adeia Inc.,Software—Application,1736081664.0,fails_archetype_on_sec_data,
+BL,"BlackLine, Inc.",Software—Application,1506532608.0,fails_archetype_on_sec_data,
+PDFS,"PDF Solutions, Inc.",Software—Application,1482606848.0,fails_archetype_on_sec_data,
+RSKD,Riskified Ltd.,Software—Application,1401667584.0,fails_archetype_on_sec_data,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED
+SOUN,"SoundHound AI, Inc.",Software—Application,1360175744.0,sbc_gt_35pct_rev,SHARE_DATA_SUSPECT
+WRD,WeRide Inc.,Software—Application,1047725248.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_CNY@0.15009
+BTDR,Bitdeer Technologies Group,Software—Application,990462272.0,cash_runway_lt_18m,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+GTM,ZoomInfo Technologies Inc.,Software—Application,937547520.0,fails_archetype_on_sec_data,
+YALA,Yalla Group Limited,Software—Application,874550144.0,fails_archetype_on_sec_data,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED
+MNTN,"MNTN, Inc.",Software—Application,438822432.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0;SHARE_DATA_SUSPECT
+AIOT,"PowerFleet, Inc.",Software—Application,305002144.0,share_cagr_gt_25pct,SPLIT_ADJUSTED
+EGHT,"8x8, Inc.",Software—Application,298361248.0,fails_archetype_on_sec_data,
+XPER,Xperi Inc.,Software—Application,274121376.0,fails_archetype_on_sec_data,
+ALIT,"Alight, Inc.",Software—Application,365564512.0,fails_archetype_on_sec_data,SHARE_DATA_SUSPECT;SPLIT_ADJUSTED
+DSP,Viant Technology Inc.,Software—Application,769462336.0,fails_archetype_on_sec_data,SPLIT_ADJUSTED
+IMMR,Immersion Corporation,Software—Application,228457552.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0;SPLIT_ADJUSTED
+DOX,Amdocs Limited,Software—Infrastructure,4626106368.0,fails_archetype_on_sec_data,
+APPN,Appian Corporation,Software—Infrastructure,3963919616.0,fails_archetype_on_sec_data,
+CORZ,"Core Scientific, Inc.",Software—Infrastructure,3715383296.0,restatement_8k_4.02,
+DLO,DLocal Limited,Software—Infrastructure,3594051840.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED
+BLSH,Bullish,Software—Infrastructure,3280153600.0,fails_archetype_on_sec_data,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED
+FOUR,"Shift4 Payments, Inc.",Software—Infrastructure,3107145728.0,fails_archetype_on_sec_data,SHARE_DATA_SUSPECT
+FLYW,Flywire Corporation,Software—Infrastructure,2949906688.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+PAGS,PagSeguro Digital Ltd.,Software—Infrastructure,2158062080.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_BRL@0.17577
+STNE,StoneCo Ltd.,Software—Infrastructure,1645285888.0,fails_archetype_on_sec_data,NO_REVENUE_SERIES;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_BRL@0.17577
+PGY,Pagaya Technologies Ltd.,Software—Infrastructure,1288144384.0,fails_archetype_on_sec_data,SPLIT_ADJUSTED
+KPLT,"Katapult Holdings, Inc.",Software—Infrastructure,854429952.0,revenue_lt_20m,SPLIT_ADJUSTED;GM_IMPLAUSIBLE_UNVERIFIED
+TLS,Telos Corporation,Software—Infrastructure,711799168.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0
+PICS,PicS N.V.,Software—Infrastructure,684222272.0,cash_runway_lt_18m,NO_REVENUE_SERIES;YF_REFRESHED;FX_CONVERTED_BRL@0.17577
+RXT,"Rackspace Technology, Inc.",Software—Infrastructure,436740032.0,fails_archetype_on_sec_data,
+RZLV,Rezolve AI PLC,Software—Infrastructure,420763072.0,stale_financials_unrefreshed,ANNUAL_ONLY;STALE_FINANCIALS
+BRUN,"Boost Run, Inc.",Software—Infrastructure,303473024.0,fails_archetype_on_sec_data,;YF_REFRESHED;FCF_DISTORTED_CHECK(customer funds/working capital?)
+ENPH,"Enphase Energy, Inc.",Solar,2655547648.0,fails_archetype_on_sec_data,
+RUN,Sunrun Inc.,Solar,1705822720.0,fails_archetype_on_sec_data,
+SHLS,"Shoals Technologies Group, Inc.",Solar,1256800384.0,cash_runway_lt_18m,
+ARRY,"Array Technologies, Inc.",Solar,672614400.0,fails_archetype_on_sec_data,
+JKS,Jinko Holdings Limited,Solar,361354304.0,fails_archetype_on_sec_data,ANNUAL_ONLY;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_CNY@0.15009
+DGXX,Digi Power X Inc.,Utilities—Independent Power Producers,204321056.0,cash_runway_lt_18m,DEBT_TAGS_ABSENT_ASSUMED_0
+CEPU,Central Puerto S.A.,Utilities—Regulated Electric,1580558080.0,fails_archetype_on_sec_data,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_ARS@0.00061576
+HE,"Hawaiian Electric Industries, Inc.",Utilities—Regulated Electric,1318173696.0,cash_runway_lt_18m,
+CTRI,"Centuri Holdings, Inc.",Utilities—Regulated Gas,2108203264.0,cash_runway_lt_18m,SHARE_DATA_SUSPECT;SPLIT_ADJUSTED
+BEPC,Brookfield Renewable Corporation,Utilities—Renewable,6350844416.0,cash_runway_lt_18m,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED
+ENIC,Enel Chile S.A.,Utilities—Renewable,5927574016.0,fails_archetype_on_sec_data,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED
+MWH,"SOLV Energy, Inc.",Utilities—Renewable,5640385536.0,fails_archetype_on_sec_data,DEBT_TAGS_ABSENT_ASSUMED_0;YF_REFRESHED
+ORA,"Ormat Technologies, Inc.",Utilities—Renewable,5010033664.0,cash_runway_lt_18m,
+FRVO,Fervo Energy Company,Utilities—Renewable,3643507712.0,revenue_lt_20m,;YF_REFRESHED
+RNW,ReNew Energy Global Plc,Utilities—Renewable,2517294848.0,pending_mna_target,ANNUAL_ONLY;DEBT_TAGS_ABSENT_ASSUMED_0;STALE_FINANCIALS;YF_REFRESHED;FX_CONVERTED_INR@0.010819
+XIFR,"XPLR Infrastructure, LP",Utilities—Renewable,552909888.0,fails_archetype_on_sec_data,

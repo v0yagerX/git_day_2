@@ -1,0 +1,45 @@
+{
+ "ticker": "CAL",
+ "fetched_utc": "2026-12-09T17:35:20+00:00",
+ "press_releases": [
+  {
+   "filed": "2026-12-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/14707/000001470726000172/cal-ex99d1.htm",
+   "chars": 32497,
+   "hits": {
+    "guidance": [
+     "Famous Footwear gained market share within Shoe Chains across both Kids and Total Footwear. \u25cf Reported third quarter GAAP earnings per diluted share of $0.45 versus $0.07 last year, and adjusted earnings per diluted share of $0.60, up 58% from $0.38 last year. \u25cf Expects fourth quarter GAAP earnings (loss) per diluted share of ($0.11) to $0.00, and adjusted earnings (loss) per diluted share of ($0.",
+     "Expects full year consolidated net sales up low-to-mid-single digits, GAAP earnings per diluted share of $2.47 to $2.57, and adjusted earnings per diluted share of $1.40 to $1.50. \u200b ST.",
+     "We are making progress, while recognizing there is more work ahead.\u201d \u200b 1 \u201cAs we look forward, s oftening demand trends in the last few weeks have led us to be somewhat more cautious on the fourth quarter outlook.",
+     "We anticipate GAAP earnings (loss) per diluted share of ($0.11) to $0.00 and adjusted earnings (loss) per diluted share ranging from ($0.05) to $0.06. \u200b For full year 2026, we anticipate consolidated net sales to increase low-to-mid-single digits, with gross margin improving 150 to 200 basis points.",
+     "We expect interest expense of approximately $16 to $17 million, a full-year tax rate of 25% to 27%, and capital expenditures of $52 to $55 million."
+    ],
+    "backlog": [],
+    "capacity": [],
+    "contract": [],
+    "margin": [
+     "We anticipate GAAP earnings (loss) per diluted share of ($0.11) to $0.00 and adjusted earnings (loss) per diluted share ranging from ($0.05) to $0.06. \u200b For full year 2026, we anticipate consolidated net sales to increase low-to-mid-single digits, with gross margin improving 150 to 200 basis points."
+    ],
+    "risk": []
+   }
+  },
+  {
+   "filed": "2026-11-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/14707/000110465926130237/cal-ex99d1.htm",
+   "chars": 6367,
+   "hits": {
+    "guidance": [
+     "Caleres expects to report third quarter sales of $792.2 million and adjusted earnings per diluted share two cents below the low end of its previously issued guidance range of $0.62 to $0.70.",
+     "Based on current trends, the company still expects to achieve its most recent annual adjusted earnings per diluted share guidance of $1.50 to $1.65."
+    ],
+    "backlog": [],
+    "capacity": [
+     "The company's reports to the Securities and Exchange Commission contain detailed information relating to such factors, including, without limitation, the information under the caption Risk Factors in Item 1A of the company\u2019s Annual Report on Form 10-K for the year ended January 31, 2026, which information is incorporated by reference herein and updated by the company\u2019s Quarterly Reports on Form 10"
+    ],
+    "contract": [],
+    "margin": [],
+    "risk": []
+   }
+  }
+ ]
+}

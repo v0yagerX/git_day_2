@@ -1,0 +1,80 @@
+{
+ "ticker": "BXC",
+ "fetched_utc": "2026-12-09T17:35:48+00:00",
+ "press_releases": [
+  {
+   "filed": "2026-11-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1301787/000162828026069495/q32026earnings991.htm",
+   "chars": 40868,
+   "hits": {
+    "guidance": [
+     "FOURTH QUARTER 2026 OUTLOOK We are expecting specialty product gross margin to be in the range of 17.5% to 18.5%, and structural product gross margin to be in the range of 9.0% to 10.0%.",
+     "We also expect average daily sales volumes to be slightly lower than the fourth quarter of fiscal 2025 and the third quarter of 2026.",
+     "Forward-looking statements include, without limitation, any statement that predicts, forecasts, indicates or implies future results, performance, liquidity levels or achievements, and may contain the words \u201cbelieve,\u201d \u201canticipate,\u201d \u201ccould,\u201d \u201cexpect,\u201d \u201cestimate,\u201d \u201cintend,\u201d \u201cmay,\u201d \u201cproject,\u201d \u201cplan,\u201d \u201cshould,\u201d \u201cwill,\u201d \u201cwill be,\u201d \u201cwill likely continue,\u201d \u201cwill likely result,\u201d \u201cwould,\u201d or words or phrase",
+     "The forward-looking statements in this press release include statements about our strategy and investments and their potential benefits, our liquidity and its ability to support our strategic initiatives, future share repurchases, and the information set forth under the heading \u201cFOURTH QUARTER 2026 OUTLOOK.\u201d Forward-looking statements in this press release are based on estimates and assumptions ma"
+    ],
+    "backlog": [],
+    "capacity": [
+     "These additions were related primarily to fleet, facility and technology improvements.",
+     "Available liquidity was $689 million, which included an undrawn revolving credit facility that had $339 million of availability plus cash and cash equivalents of $350 million.",
+     "These risks and uncertainties include those discussed in greater detail in our filings with the Securities and Exchange Commission.",
+     "BlueLinx calculates Net Debt as its total short- and long-term debt, including outstanding balances under our term loan and revolving credit facility and the total amount of its obligations under finance leases, less cash and cash equivalents.",
+     "For the fiscal 2025 reporting periods, composed mainly of insurance recoveries received that exceeded the carrying values of property and equipment damaged or destroyed at our Erwin, Tennessee owned facility by Hurricane Helene in 2024."
+    ],
+    "contract": [
+     "Although our credit agreements do not contain leverage covenants, a net leverage ratio excluding finance lease obligations for real property is included within the terms of our revolving credit agreement.",
+     "Our senior secured notes are presented in this table at their face value for the purpose of calculating our net leverage ratio. (2) Net leverage ratio excluding finance lease obligations for real property is included within the terms of our revolving credit agreement."
+    ],
+    "margin": [
+     "Gross profit was $131 million, an increase of $23 million year-over-year, and gross margin was 16.1%, up 170 basis points from 14.4% in the prior year quarter.",
+     "Excluding these inventory and duty-related items, gross margin for third quarter 2026 would have been 16.2% compared to a gross margin of 14.7% in third quarter 2025.",
+     "Gross margin for specialty products was 18.7% compared to 16.6% in the prior year quarter.",
+     "Excluding the import duty-related benefit and unusual inventory provision in 2026, and the $2.2 million import duty-related expense in 2025, specialty products gross margin would have been 18.8% for the third quarter of 2026, compared to 17.0% for the third quarter of 2025.",
+     "Gross profit from sales of structural products was $28.3 million, an increase of $7.4 million from the prior year quarter, and gross margin improved to 10.7%, compared to 9.3% in the prior year quarter. 1 Selling, general and administrative (\u201cSG&A\u201d) expenses were $106 million in third quarter 2026, $16.6 million higher than the prior year quarter.",
+     "FOURTH QUARTER 2026 OUTLOOK We are expecting specialty product gross margin to be in the range of 17.5% to 18.5%, and structural product gross margin to be in the range of 9.0% to 10.0%."
+    ],
+    "risk": [
+     "Certain amounts for prior periods have been reclassified for Acquisition-related expenses and Restructuring and other. (3) Composed mainly of external consulting expenses related to the design and implementation of our business and digital transformation initiatives.",
+     "Amounts for prior periods in fiscal 2026 reflect reclassifications from Restructuring and other, net. (4) Unusual inventory provision for discontinued inventory related to a strategic brand and vendor change for one of our key product lines.",
+     "Certain amounts for prior periods have been reclassified for Acquisition-related expenses, Restructuring and other, and Business/Transformation initiatives."
+    ]
+   }
+  },
+  {
+   "filed": "2026-08-04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1301787/000162828026052586/q22026earnings991.htm",
+   "chars": 38774,
+   "hits": {
+    "guidance": [
+     "THIRD QUARTER 2026 OUTLOOK We are expecting specialty product gross margin to be in the range of 18.0% to 19.0%, and structural product gross margin to be in the range of 8.5% to 9.5%.",
+     "We also expect average daily sales volumes to be higher compared to the third quarter of fiscal 2025, and improve slightly sequentially from second quarter 2026.",
+     "Forward-looking statements include, without limitation, any statement that predicts, forecasts, indicates or implies future results, performance, liquidity levels or achievements, and may contain the words \u201cbelieve,\u201d \u201canticipate,\u201d \u201ccould,\u201d \u201cexpect,\u201d \u201cestimate,\u201d \u201cintend,\u201d \u201cmay,\u201d \u201cproject,\u201d \u201cplan,\u201d \u201cshould,\u201d \u201cwill,\u201d \u201cwill be,\u201d \u201cwill likely continue,\u201d \u201cwill likely result,\u201d \u201cwould,\u201d or words or phrase"
+    ],
+    "backlog": [],
+    "capacity": [
+     "These additions were related primarily to fleet, facility and technology improvements.",
+     "Available liquidity was $655 million, which included an undrawn revolving credit facility that had $337 million of availability plus cash and cash equivalents of $318 million.",
+     "These risks and uncertainties include those discussed in greater detail in our filings with the Securities and Exchange Commission.",
+     "BlueLinx calculates Net Debt as its total short- and long-term debt, including outstanding balances under our term loan and revolving credit facility and the total amount of its obligations under finance leases, less cash and cash equivalents.",
+     "For the fiscal 2025 reporting periods, composed mainly of insurance recoveries received that exceeded the carrying values of property and equipment damaged or destroyed at our Erwin, Tennessee owned facility by Hurricane Helene in 2024."
+    ],
+    "contract": [
+     "Although our credit agreements do not contain leverage covenants, a net leverage ratio excluding finance lease obligations for real property is included within the terms of our revolving credit agreement.",
+     "Our senior secured notes are presented in this table at their face value for the purpose of calculating our net leverage ratio. (2) Net leverage ratio excluding finance lease obligations for real property is included within the terms of our revolving credit agreement."
+    ],
+    "margin": [
+     "Gross profit was $140 million, an increase of $20 million, or 16.7%, year-over-year, and gross margin was 17.2%, up 190 basis points from 15.3% in the prior year quarter.",
+     "Excluding this benefit, second quarter 2026 gross profit would have been $132 million, and gross margin would have been 16.3%, up 100 basis points compared to the prior year quarter.",
+     "Gross margin for specialty products was 20.0% compared to 18.5% in the prior year quarter.",
+     "Excluding the benefit of the import duty-related item, gross profit for specialty products would have been $105 million and gross margin would have been 18.7% for second quarter 2026.",
+     "Gross profit from sales of structural products was $27.1 million, an increase of $7.7 million from the prior year quarter, and gross margin improved to 10.9%, compared to 8.2% in the prior year quarter. 1 Selling, general and administrative (\u201cSG&A\u201d) expenses were $107 million in second quarter 2026, $12.1 million higher than the prior year quarter.",
+     "THIRD QUARTER 2026 OUTLOOK We are expecting specialty product gross margin to be in the range of 18.0% to 19.0%, and structural product gross margin to be in the range of 8.5% to 9.5%."
+    ],
+    "risk": [
+     "Certain amounts for prior periods have been reclassified for Acquisition-related costs and Restructuring and other. (3) For fiscal 2026 reporting periods, composed mainly of severance expenses and professional services fees related to our business and digital transformation initiatives.",
+     "Certain amounts for prior periods have been reclassified for Acquisition-related costs and Restructuring and other. 10 BLUELINX HOLDINGS INC."
+    ]
+   }
+  }
+ ]
+}

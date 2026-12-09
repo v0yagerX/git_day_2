@@ -1,0 +1,64 @@
+{
+ "ticker": "IMXI",
+ "fetched_utc": "2026-12-09T17:35:29+00:00",
+ "press_releases": [
+  {
+   "filed": "2025-08-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1683695/000168369525000098/earningsrelease-2025xq2.htm",
+   "chars": 28664,
+   "hits": {
+    "guidance": [
+     "Given the pending acquisition by Western Union, the Company will not host its previously announced conference call to discuss its second quarter financial results, and the Company is no longer providing financial guidance.",
+     "These statements may include and be identified by words or phrases such as, without limitation, \u201cwould,\u201d \u201cwill,\u201d \u201cshould,\u201d \u201cexpects,\u201d \u201cbelieves,\u201d \u201canticipates,\u201d \u201ccontinues,\u201d \u201ccould,\u201d \u201cmay,\u201d \u201cmight,\u201d \u201cplans,\u201d \u201cpossible,\u201d \u201cpotential,\u201d \u201cpredicts,\u201d \u201cprojects,\u201d \u201cforecasts,\u201d \u201cintends,\u201d \u201cassumes,\u201d \u201cestimates,\u201d \u201capproximately,\u201d \u201cshall,\u201d \u201cour planning assumptions,\u201d \u201cfuture outlook,\u201d \u201ccurrently,\u201d \u201ctarget,\u201d "
+    ],
+    "backlog": [],
+    "capacity": [
+     "Year-to-date Net Free Cash Generated was $25.0 million, up 45.3% from the first half of 2024, primarily reflecting the investments in assets placed into service as a result of the Company's move to the new U.S. headquarters facility in the first half of 2024, partially offset by the decrease in net income.",
+     "In connection with the proposed transaction between Intermex and Western Union, Intermex will file with the Securities and Exchange Commission (the \u201cSEC\u201d) a proxy statement (the \u201cProxy Statement\u201d), the definitive version of which will be sent or provided to Intermex stockholders."
+    ],
+    "contract": [
+     "Western Union Transaction Details As previously announced, on August 10, 2025, the Company entered into an Agreement and Plan of Merger (the \u201cMerger Agreement\u201d) with The Western Union Company (\u201cWestern Union\u201d) under which Western Union will acquire all of the outstanding shares of the Company in an all-cash merger (the \u201cMerger\u201d).",
+     "The Merger Agreement provides that each share of the Company\u2019s common stock issued and outstanding immediately prior to the effective time of the Merger (other than dissenting shares) will be cancelled and converted into the right to receive $16.00 per share in cash, without interest."
+    ],
+    "margin": [
+     "Non-GAAP Measures Adjusted Net Income, Adjusted Earnings per Share, Adjusted EBITDA, Adjusted EBITDA Margin and Net Free Cash Generated, each a Non-GAAP financial measure, are the primary metrics used by management to evaluate the financial performance of our business.",
+     "Adjusted EBITDA Margin is calculated by dividing Adjusted EBITDA by Revenues.",
+     "Adjusted Net Income, Adjusted Earnings per Share, Adjusted EBITDA, Adjusted EBITDA Margin, and Net Free Cash Generated are non-GAAP financial measures and should not be considered as an alternative to operating income, net income, net income margin or earnings per share, as a measure of operating performance or cash flows, or as a measure of liquidity.",
+     "Reconciliations of Net Income, the Company\u2019s closest GAAP measure, to Adjusted Net Income, Adjusted EBITDA, and Net Free Cash Generated, as well as a reconciliation of Earnings per Share (Basic and Diluted) to Adjusted Earnings per Share (Basic and Diluted) and Net Income Margin to Adjusted EBITDA Margin, are outlined in the tables below following the condensed consolidated financial statements."
+    ],
+    "risk": [
+     "Safe Harbor Compliance Statement for Forward-Looking Statements This press release contains certain \u201cforward-looking statements\u201d within the meaning of the Private Securities Litigation Reform Act of 1995, as amended, which reflect our current views concerning certain events that are not historical facts but could have an effect on our future performance, including but without limitation, statement"
+    ]
+   }
+  },
+  {
+   "filed": "2025-05-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1683695/000168369525000061/earningsrelease-2025xq1.htm",
+   "chars": 23329,
+   "hits": {
+    "guidance": [
+     "Financial performance highlights for the first quarter of 2025: \u2022 Revenues of $144.3 million \u2022 Net income of $7.8 million \u2022 Diluted EPS of $0.25 \u2022 Adjusted Diluted EPS of $0.35 \u2022 Adjusted EBITDA of $21.6 million Bob Lisy, Chairman, President, and CEO of Intermex, stated \u201cIntermex's first quarter results reflect the strength and discipline of the Intermex business model, despite an economic and pol",
+     "Guidance Based on our first quarter 2025 financial results and the underlying market dynamics we have observed to date, the Company is revising its previously issued full-year guidance below.",
+     "Accordingly, the Company is discontinuing issuing quarterly guidance.",
+     "A quantitative reconciliation of projected Adjusted EBITDA and Adjusted Diluted EPS to the most comparable GAAP measure is not available without unreasonable efforts because of the inherent difficulty in forecasting and quantifying the amounts necessary under GAAP guidance for operating or other adjusted items including, without limitation, costs and expenses related to acquisitions and other tran",
+     "These statements may include and be identified by words or phrases such as, without limitation, \u201cwould,\u201d \u201cwill,\u201d \u201cshould,\u201d \u201cexpects,\u201d \u201cbelieves,\u201d \u201canticipates,\u201d \u201ccontinues,\u201d \u201ccould,\u201d \u201cmay,\u201d \u201cmight,\u201d \u201cplans,\u201d \u201cpossible,\u201d \u201cpotential,\u201d \u201cpredicts,\u201d \u201cprojects,\u201d \u201cforecasts,\u201d \u201cintends,\u201d \u201cassumes,\u201d \u201cestimates,\u201d \u201capproximately,\u201d \u201cshall,\u201d \u201cour planning assumptions,\u201d \u201cfuture outlook,\u201d \u201ccurrently,\u201d \u201ctarget,\u201d "
+    ],
+    "backlog": [],
+    "capacity": [
+     "Year-over-year Net Free Cash Generated primarily reflects the investments in assets placed into service as a result of the Company's move to the new U.S. headquarters facility in the first quarter of 2024, partially offset by the decrease in net income."
+    ],
+    "contract": [],
+    "margin": [
+     "Non-GAAP Measures Adjusted Net Income, Adjusted Earnings per Share, Adjusted EBITDA, Adjusted EBITDA Margin and Net Free Cash Generated, each a Non-GAAP financial measure, are the primary metrics used by management to evaluate the financial performance of our business.",
+     "Adjusted EBITDA Margin is calculated by dividing Adjusted EBITDA by Revenues.",
+     "Adjusted Net Income, Adjusted Earnings per Share, Adjusted EBITDA, Adjusted EBITDA Margin, and Net Free Cash Generated are non-GAAP financial measures and should not be considered as an alternative to operating income, net income, net income margin or earnings per share, as a measure of operating performance or cash flows, or as a measure of liquidity.",
+     "Reconciliations of Net Income, the Company\u2019s closest GAAP measure, to Adjusted Net Income, Adjusted EBITDA, and Net Free Cash Generated, as well as a reconciliation of Earnings per Share (Basic and Diluted) to Adjusted Earnings per Share (Basic and Diluted) and Net Income Margin to Adjusted EBITDA Margin, are outlined in the tables below following the condensed consolidated financial statements."
+    ],
+    "risk": [
+     "In addition, the Company incurred restructuring costs of approximately $0.3 million primarily related to the Company's foreign operations.",
+     "Safe Harbor Compliance Statement for Forward-Looking Statements This press release contains certain \u201cforward-looking statements\u201d within the meaning of the Private Securities Litigation Reform Act of 1995, as amended, which reflect our current views concerning certain events that are not historical facts but could have an effect on our future performance, including but without limitation, statement"
+    ]
+   }
+  }
+ ]
+}

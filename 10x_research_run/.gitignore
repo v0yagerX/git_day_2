@@ -1,0 +1,4 @@
+01_screen/data/cache/
+01_screen/data/enriched/
+__pycache__/
+*.pyc

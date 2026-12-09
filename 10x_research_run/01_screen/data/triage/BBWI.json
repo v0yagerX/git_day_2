@@ -1,0 +1,54 @@
+{
+ "ticker": "BBWI",
+ "fetched_utc": "2026-12-09T17:36:06+00:00",
+ "press_releases": [
+  {
+   "filed": "2026-11-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/701985/000070198526000031/ex991bbwi-20263qearningsre.htm",
+   "chars": 20786,
+   "hits": {
+    "guidance": [
+     "EX-99.1 2 ex991bbwi-20263qearningsre.htm PRESS RELEASE Document Exhibit 99.1 Bath & Body Works Reports Third Quarter Results Exceeding Guidance and Raises Full-Year Sales Outlook \u2022 Delivers Q3 net sales and adjusted earnings per share above guidance \u2022 Third quarter net sales of $1.6 billion, down 1.0%.",
+     "Earnings per diluted share of $0.19; adjusted earnings per diluted share of $0.26 \u2022 Executing Consumer First Formula with continued progress in digital, customer engagement and expanded distribution \u2022 Announces new $500 million share repurchase program \u2022 Raises full-year 2026 net sales guidance to a decline of 3.4% to 2.1%, updating reported earnings per diluted share guidance to $3.09 to $3.29 an",
+     "Daniel Heaf, chief executive officer of Bath & Body Works, commented, \u201cOur third quarter results exceeded our sales and adjusted earnings per share guidance, and marks encouraging progress in our Consumer First Formula.",
+     "At the conclusion of this press release is a reconciliation of reported-to-adjusted results, including a description of the adjusted items. 2026 Guidance Based on third quarter performance and the company\u2019s current outlook for the fourth quarter, the company is increasing its full-year 2026 net sales guidance to a decline between 3.4% and 2.1% compared to $7,291 million in fiscal 2025.",
+     "The company is also updating full-year reported earnings per diluted share guidance to between $3.09 and $3.29, compared to $3.11 in fiscal 2025, and maintaining adjusted earnings per diluted share guidance of between $2.60 and $2.80, compared to $3.21 in fiscal 2025.",
+     "At the conclusion of this press release is a reconciliation of guidance-to-adjusted guidance, including a description of the adjusted items."
+    ],
+    "backlog": [
+     "Third Quarter 2026 Total Sales (In millions): Third Quarter Year-to-Date 2026 2025 % Change 2026 2025 % Change Stores - U.S. and Canada (a) $ 1,169 $ 1,222 (4.3 %) $ 3,363 $ 3,529 (4.7 %) Direct - U.S. and Canada 307 299 2.6 % 827 815 1.5 % International and Other (b) 101 73 39.3 % 279 223 25.0 % Total Bath & Body Works $ 1,577 $ 1,594 (1.0 %) $ 4,469 $ 4,567 (2.1 %) ________________ (a) Results i"
+    ],
+    "capacity": [],
+    "contract": [
+     "While these are encouraging early proof points, we have more work to do to drive consistent growth across our channels.\u201d \u201cWe are one year into a multi-year transformation, and progress will not always be linear."
+    ],
+    "margin": [],
+    "risk": []
+   }
+  },
+  {
+   "filed": "2026-08-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/701985/000070198526000025/ex991bbwi-20262qearningsre.htm",
+   "chars": 20275,
+   "hits": {
+    "guidance": [
+     "EX-99.1 2 ex991bbwi-20262qearningsre.htm PRESS RELEASE Document Exhibit 99.1 Reports Second Quarter Results Exceeding Guidance and Continued Progress on Transformation \u2022 Delivers Q2 net sales and adjusted earnings per share results above guidance \u2022 Second quarter net sales of $1.5 billion, down 2.3%.",
+     "Earnings per diluted share of $0.58; Adjusted earnings per diluted share of $0.62 \u2022 Delivered growth in Direct net sales, supported by ongoing enhancements to the digital experience over the past year \u2022 Raises full-year 2026 earnings per diluted share guidance to $3.13 to $3.33; adjusted earnings per diluted share guidance to $2.60 to $2.80 and narrows net sales guidance to a decline between 4% to",
+     "Daniel Heaf, chief executive officer of Bath & Body Works, commented, \u201cOur second-quarter results exceeded our sales and earnings per share guidance.",
+     "At the conclusion of this press release is a reconciliation of reported\u2010to\u2010adjusted results, including a description of the adjusted items. 2026 Guidance The company is narrowing its full-year 2026 guidance of net sales to decline between 4% to 2.5% compared to $7,291 million in fiscal 2025.",
+     "The company is also raising its full-year 2026 earnings per diluted share guidance to between $3.13 and $3.33 compared to $3.11 in fiscal 2025 and full-year 2026 adjusted earnings per diluted share guidance to between $2.60 and $2.80, compared to adjusted earnings per diluted share of $3.21 in 2025.",
+     "There are no share repurchases assumed in our outlook."
+    ],
+    "backlog": [
+     "Second Quarter 2026 Total Sales (In millions): Second Quarter Year-to-Date 2026 2025 % Change 2026 2025 % Change Stores - U.S. and Canada (a) $ 1,131 $ 1,196 (5.4 %) $ 2,194 $ 2,307 (4.9 %) Direct - U.S. and Canada 275 267 3.0 % 521 517 0.8 % International and Other (b) 108 86 24.9 % 177 150 18.1 % Total Bath & Body Works $ 1,514 $ 1,549 (2.3 %) $ 2,892 $ 2,974 (2.7 %) ________________ (a) Results"
+    ],
+    "capacity": [],
+    "contract": [],
+    "margin": [],
+    "risk": [
+     "Reported and adjusted second quarter 2026 results included approximately $80 million of tariff refunds received in the quarter."
+    ]
+   }
+  }
+ ]
+}

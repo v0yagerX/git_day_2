@@ -1,0 +1,46 @@
+{
+ "ticker": "ANGX",
+ "fetched_utc": "2026-12-09T17:36:03+00:00",
+ "press_releases": [
+  {
+   "filed": "2026-11-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1865200/000186520026000098/angx-ex99d1.htm",
+   "chars": 16536,
+   "hits": {
+    "guidance": [
+     "Forward-looking statements are often identified by words such as \u201cexpects,\u201d \u201cbelieves,\u201d \u201cmay,\u201d \u201cwill,\u201d \u201cshould,\u201d \u201cwould,\u201d or similar expressions.",
+     "Statements regarding the Company's 2026 theatrical slate, Guild growth expectations, Adjusted EBITDA guidance, and other expectations regarding future performance are forward-looking statements based on management's current expectations and assumptions."
+    ],
+    "backlog": [],
+    "capacity": [],
+    "contract": [],
+    "margin": [],
+    "risk": []
+   }
+  },
+  {
+   "filed": "2026-08-04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1865200/000186520026000068/angx-20260804xex99d1.htm",
+   "chars": 20734,
+   "hits": {
+    "guidance": [
+     "Bitcoin holdings remain unchanged at 303.1 BTC. \u200b Outlook The Company has slated seven theatrical releases in the second half of 2026, with each release benefiting from the interest and word of mouth of current Guild members and serving as a growth driver to attract new Guild members.",
+     "We have seen significant growth in Guild membership tied to our past theatrical releases, and anticipate continued Guild growth as a result of our future theatrical releases.",
+     "The Company reiterates its previously stated guidance to reduce its full-year 2026 Adjusted EBITDA loss to no more than $25 million.",
+     "Forward-looking statements are often identified by words such as \u201cexpects,\u201d \u201cbelieves,\u201d \u201cmay,\u201d \u201cwill,\u201d \u201cshould,\u201d \u201cwould,\u201d or similar expressions.",
+     "Statements regarding the Company's 2026 theatrical slate, Guild growth expectations, Adjusted EBITDA guidance, and other expectations regarding future performance are forward-looking statements based on management's current expectations and assumptions."
+    ],
+    "backlog": [],
+    "capacity": [
+     "The Angel Guild's recurring revenue stream reflects this community expansion directly: Guild revenue grew 93.8% year-over-year to $90.7 million, and in Q2 2026, represented approximately 81.2% of total Company revenue.",
+     "The Company did not draw on the Trinity credit facility in Q2."
+    ],
+    "contract": [],
+    "margin": [
+     "Gross Margin percentage was approximately 54%, compared to approximately 69% in the prior-year period."
+    ],
+    "risk": []
+   }
+  }
+ ]
+}

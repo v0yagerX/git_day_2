@@ -1,0 +1,210 @@
+[
+  {
+    "step": "s1_universe",
+    "logged_utc": "2026-12-09T16:55:18+00:00",
+    "universe_total_reported": 3300,
+    "tagged_rows": 3285,
+    "coverage_pct": 99.5,
+    "exclusion_counts": {
+      "": 1865,
+      "excluded_industry": 1110,
+      "adv_lt_2m": 813,
+      "no_sec_cik": 6
+    },
+    "clean_rows": 1865,
+    "source": "yfinance screener paged by industry; SEC company_tickers_exchange.json for CIK"
+  },
+  {
+    "step": "s2_prefilter",
+    "logged_utc": "2026-12-09T16:57:51+00:00",
+    "server_side_totals": {
+      "A_core": 255,
+      "A_gmexp": 76,
+      "B_cheap": 550,
+      "OCF_pos": 1723,
+      "C_core": 217,
+      "INS10": 1011,
+      "INS25": 493
+    },
+    "in_clean_universe": {
+      "A_core": 185,
+      "A_gmexp": 66,
+      "B_cheap": 428,
+      "B_drawdown": 184,
+      "C_core": 200,
+      "INS10": 589
+    },
+    "pre_A": 251,
+    "pre_B": 534,
+    "pre_C": 200,
+    "union": 811,
+    "c_industries": [
+      "Electrical Equipment & Parts",
+      "Utilities\u2014Independent Power Producers",
+      "Utilities\u2014Renewable",
+      "Uranium",
+      "Solar",
+      "Oil & Gas Equipment & Services",
+      "Semiconductors",
+      "Semiconductor Equipment & Materials",
+      "Communication Equipment",
+      "Electronic Components",
+      "Computer Hardware",
+      "Scientific & Technical Instruments",
+      "Aerospace & Defense",
+      "Specialty Industrial Machinery",
+      "Engineering & Construction",
+      "Metal Fabrication",
+      "Building Products & Equipment",
+      "Pollution & Treatment Controls",
+      "Infrastructure Operations",
+      "Security & Protection Services",
+      "Industrial Distribution",
+      "Copper",
+      "Other Industrial Metals & Mining",
+      "Specialty Chemicals"
+    ],
+    "source": "yfinance screener (Yahoo / S&P Capital IQ fundamentals)"
+  },
+  {
+    "step": "s3_enrich",
+    "logged_utc": "2026-12-09T17:05:51+00:00",
+    "enriched": 811,
+    "errors": 0,
+    "error_samples": [],
+    "no_revenue": 21,
+    "source": "SEC EDGAR companyfacts + submissions (data.sec.gov)"
+  },
+  {
+    "step": "s4_survival",
+    "logged_utc": "2026-12-09T17:34:59+00:00",
+    "fx_rates_yahoo": {
+      "ARS": 0.0006157635361887515,
+      "BRL": 0.1757747381925583,
+      "CAD": 0.6993642449378967,
+      "CNY": 0.15009155869483948,
+      "EUR": 1.0876659154891968,
+      "INR": 0.010819349437952042,
+      "KRW": 0.000757926027290523,
+      "MXN": 0.05062342807650566,
+      "PHP": 0.015611096285283566,
+      "TRY": 0.01958414539694786,
+      "TWD": 0.03027825616300106,
+      "ZAR": 0.057578809559345245
+    },
+    "input": 811,
+    "yf_refreshed_stale": 173,
+    "gm_implausible": 7,
+    "share_cagr_restored": 3,
+    "exclusions": {
+      "unverifiable_financials": 5,
+      "china_hk_macau": 6,
+      "restatement_402": 10,
+      "delinquent": 5,
+      "stale_unrefreshed": 9,
+      "biotech_bucket": 5,
+      "rev_lt_20m": 14,
+      "mna_target": 6,
+      "runway_lt_18m": 75,
+      "dilution_gt_25": 22,
+      "sbc_gt_35": 6,
+      "no_archetype_on_sec_data": 442
+    },
+    "survivors": 206,
+    "archetype_counts": {
+      "A": 44,
+      "B": 76,
+      "C": 97
+    },
+    "b_pre": 200,
+    "b_ps_computed": 181
+  },
+  {
+    "step": "s5_score",
+    "logged_utc": "2026-12-09T17:35:00+00:00",
+    "china_via_yahoo": [
+      "RLX"
+    ],
+    "headroom_fail_lt5x": 155,
+    "headroom_assumptions": {
+      "A": {
+        "decay": 0.7,
+        "gmin": 0.05,
+        "gmax": 0.4,
+        "mult": 25
+      },
+      "B": {
+        "decay": 1.0,
+        "gmin": 0.02,
+        "gmax": 0.1,
+        "mult": 12
+      },
+      "C": {
+        "decay": 0.6,
+        "gmin": 0.05,
+        "gmax": 0.3,
+        "mult": 18
+      }
+    },
+    "scored": 206,
+    "by_arch": {
+      "C": 92,
+      "B": 76,
+      "A": 38
+    },
+    "insider_checked": 120,
+    "triage": 35,
+    "triage_by_arch": {
+      "B": 16,
+      "A": 13,
+      "C": 6
+    },
+    "weights": {
+      "A": {
+        "g": 30,
+        "m": 25,
+        "v": 15,
+        "b": 5,
+        "d": 15,
+        "bs": 10
+      },
+      "B": {
+        "g": 10,
+        "m": 20,
+        "v": 35,
+        "b": 5,
+        "d": 10,
+        "bs": 20
+      },
+      "C": {
+        "g": 20,
+        "m": 20,
+        "v": 15,
+        "b": 20,
+        "d": 15,
+        "bs": 10
+      }
+    }
+  },
+  {
+    "step": "s6_triage_programmatic",
+    "logged_utc": "2026-12-09T17:36:12+00:00",
+    "candidates": 35,
+    "source": "SEC EDGAR 8-K Item 2.02 Exhibit 99.1 press releases"
+  },
+  {
+    "step": "s6b_web_triage",
+    "logged_utc": "2026-12-09T17:46:48+00:00",
+    "recorded": 35,
+    "advance": 12,
+    "watchlist": 7,
+    "drop": 16,
+    "written_utc": "2026-12-09T17:46:48+00:00"
+  },
+  {
+    "step": "s7_shortlist",
+    "logged_utc": "2026-12-09T17:46:48+00:00",
+    "shortlisted": 12,
+    "triage_dropped": 23
+  }
+]

@@ -1,0 +1,43 @@
+{
+ "ticker": "EVER",
+ "fetched_utc": "2026-12-09T17:35:22+00:00",
+ "press_releases": [
+  {
+   "filed": "2026-11-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640428/000119312526443633/ever-ex99_1.htm",
+   "chars": 25450,
+   "hits": {
+    "guidance": [
+     "Our continued strong growth and execution are enabling us to invest in AI initiatives, while simultaneously generating strong cash flow, maintaining a fortress balance sheet and returning capital to shareholders.\u201d Fourth Quarter 2026 Outlook: \u25cf Revenue of $213.0 \u2013 $223.0 million. \u25cf Variable Marketing Dollars of $57.0 \u2013 $60.0 million. \u25cf Adjusted EBITDA of $29.0 \u2013 $32.0 million.",
+     "In some cases, you can identify forward-looking statements by terms such as \u201caim,\u201d \u201cmay,\u201d \u201cshould,\u201d \u201cexpects,\u201d \u201cmight,\u201d \u201cplans,\u201d \u201canticipates,\u201d \u201ccould,\u201d \u201cintends,\u201d \u201cgoals,\u201d \u201ctarget,\u201d \u201cprojects,\u201d \u201ccontemplates,\u201d \u201cbelieves,\u201d \u201cestimates,\u201d \u201cpredicts,\u201d \u201cpotential,\u201d \u201cseek,\u201d \u201cwill,\u201d \u201cwould\u201d or \u201ccontinues,\u201d or the negative of these terms or other similar expressions."
+    ],
+    "backlog": [],
+    "capacity": [
+     "Risk Factors in our Annual Report on Form 10-K for the year ended December 31, 2025 and in our subsequent periodic filings with the Securities and Exchange Commission."
+    ],
+    "contract": [],
+    "margin": [
+     "The Company also recently announced that its Board of Directors approved a $50 million share repurchase program. \u201cWe reported a record third quarter, delivering revenue growth of 25% year-over-year, highlighting the strength of our market position as a trusted growth partner for our customers,\u201d said Joseph Sanborn, Chief Financial Officer and Chief Administrative Officer of EverQuote. \u201cWe are focu"
+    ],
+    "risk": []
+   }
+  },
+  {
+   "filed": "2026-08-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640428/000119312526330540/ever-ex99_1.htm",
+   "chars": 23945,
+   "hits": {
+    "guidance": [
+     "In some cases, you can identify forward-looking statements by terms such as \u201caim,\u201d \u201cmay,\u201d \u201cshould,\u201d \u201cexpects,\u201d \u201cmight,\u201d \u201cplans,\u201d \u201canticipates,\u201d \u201ccould,\u201d \u201cintends,\u201d \u201cgoals,\u201d \u201ctarget,\u201d \u201cprojects,\u201d \u201ccontemplates,\u201d \u201cbelieves,\u201d \u201cestimates,\u201d \u201cpredicts,\u201d \u201cpotential,\u201d \u201cseek,\u201d \u201cwill,\u201d \u201cwould\u201d or \u201ccontinues,\u201d or the negative of these terms or other similar expressions."
+    ],
+    "backlog": [],
+    "capacity": [
+     "Risk Factors in our Annual Report on Form 10-K for the year ended December 31, 2025 and in our subsequent periodic filings with the Securities and Exchange Commission."
+    ],
+    "contract": [],
+    "margin": [],
+    "risk": []
+   }
+  }
+ ]
+}

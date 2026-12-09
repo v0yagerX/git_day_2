@@ -1,0 +1,58 @@
+{
+ "ticker": "MNRO",
+ "fetched_utc": "2026-12-09T17:35:57+00:00",
+ "press_releases": [
+  {
+   "filed": "2026-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/876427/000119312526437009/d12848dex991.htm",
+   "chars": 28394,
+   "hits": {
+    "guidance": [
+     "Company Expectations Monro is not providing fiscal 2027 financial guidance at this time but will provide perspective on its expectations for fiscal 2027 during its earnings conference call.",
+     "Monro brings customers the professionalism and high-quality service they expect from a national retailer, with the convenience and trust of a neighborhood garage.",
+     "Forward-looking statements can be identified by such words and phrases as \u201ccontinue,\u201d \u201cdesign,\u201d \u201cexpect,\u201d \u201cmay,\u201d \u201cbelieve,\u201d \u201cfocus,\u201d \u201cwill,\u201d \u201cplan,\u201d \u201cestimate,\u201d and other similar words or phrases.",
+     "Except as required by law, the Company does not undertake and specifically disclaims any obligation to update any forward-looking statement to reflect the occurrence of anticipated or unanticipated events or circumstances after the date of such statements."
+    ],
+    "backlog": [
+     "The year-over-year difference in effective tax rate is primarily due to the impact of discrete tax expense related to share-based awards and other adjustments, none of which are individually significant."
+    ],
+    "capacity": [
+     "New Credit Facilities On October 23, 2026, the Company entered into a new credit agreement with Ares Capital Corporation, providing for $375.0 million in senior secured credit facilities, consisting of a $250.0 million term loan facility and a $125.0 million revolving credit facility, both maturing on October 23, 2030 (the \u201cNew Credit Facilities\u201d), with fees commensurate with a private lending fac",
+     "The New Credit Facilities replace the Company\u2019s prior credit facility that had been in place since April 2019, which was repaid upon the closing of the New Credit Facilities."
+    ],
+    "contract": [
+     "New Credit Facilities On October 23, 2026, the Company entered into a new credit agreement with Ares Capital Corporation, providing for $375.0 million in senior secured credit facilities, consisting of a $250.0 million term loan facility and a $125.0 million revolving credit facility, both maturing on October 23, 2030 (the \u201cNew Credit Facilities\u201d), with fees commensurate with a private lending fac",
+     "The credit agreement for the New Credit Facilities includes customary affirmative and negative covenants, including financial maintenance covenants, certain prepayment requirements, and restrictions on the amount of dividend payments, subject to compliance with certain financial metric requirements."
+    ],
+    "margin": [
+     "Gross margin decreased 50 basis points compared to the prior year period, primarily from higher occupancy costs as a percentage of sales, which were partially offset by lower material costs as a percentage of sales.",
+     "Comparable store sales decreased 1.7%, compared to an increase of 3.4% in the prior year period. \u2022 Gross margin for the six-month period was 35.1%, compared to 35.6% in the prior year period. \u2022 Operating income was 1.1% of sales, compared to 1.1% of sales in the prior year period."
+    ],
+    "risk": []
+   }
+  },
+  {
+   "filed": "2026-07-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/876427/000119312526322170/d66984dex991.htm",
+   "chars": 20708,
+   "hits": {
+    "guidance": [
+     "Company Expectations Monro is not providing fiscal 2027 financial guidance at this time but will provide perspective on its expectations for fiscal 2027 during its earnings conference call.",
+     "Monro brings customers the professionalism and high-quality service they expect from a national retailer, with the convenience and trust of a neighborhood garage.",
+     "Forward-looking statements can be identified by such words and phrases as \u201ccontinue,\u201d \u201cexpect,\u201d \u201cmay,\u201d \u201cbelieve,\u201d \u201cfocus,\u201d \u201cwill,\u201d \u201cplan,\u201d \u201cshould,\u201d \u201cestimate,\u201d and other similar words or phrases.",
+     "Except as required by law, the Company does not undertake and specifically disclaims any obligation to update any forward-looking statement to reflect the occurrence of anticipated or unanticipated events or circumstances after the date of such statements."
+    ],
+    "backlog": [],
+    "capacity": [
+     "We believe that this is a direct result of our promotional effectiveness and the timely expansion of our tier four tire offerings, which allowed us to meet the needs of our customers across the price spectrum.",
+     "Fitzsimmons continued, \u201cWhile we\u2019re not satisfied with our results, we remain confident that the operational progress we\u2019ve made is building a foundation for improved performance as consumer spending stabilizes.\u201d Financial Position As of June 27, 2026, the Company had availability under its credit facility of $261.5 million and cash and equivalents of $9.5 million."
+    ],
+    "contract": [],
+    "margin": [
+     "Gross margin decreased 50 basis points compared to the prior year period, primarily from higher occupancy costs as a percentage of sales, which were partially offset by lower technician labor costs as a percentage of sales."
+    ],
+    "risk": []
+   }
+  }
+ ]
+}

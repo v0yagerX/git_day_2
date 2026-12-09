@@ -1,0 +1,223 @@
+[
+ {
+  "ticker": "KTB",
+  "verdict": "drop",
+  "category": "archetype_misfit",
+  "reason": "A-archetype growth is inorganic: Helly Hansen (closed May 31, 2025) contributed ~18 points of FY25 growth and FY26 guidance is only +12-13% ($2.66-2.71B) with the Lee divestiture pending. The 23.5x ceiling is an acquisition artifact.",
+  "sources": [
+   "https://www.just-style.com/news/kontoor-brands-fy25-result/",
+   "https://www.fool.com/earnings/call-transcripts/2026/03/03/kontoor-brands-ktb-q4-2025-earnings-transcript/"
+  ]
+ },
+ {
+  "ticker": "ZUMZ",
+  "verdict": "watchlist",
+  "category": "no_catalyst",
+  "reason": "Net-cash and at the bottom of its 5-year P/S range, but Q3 comps fell 6.0% and quarter-to-date comps to Dec 1 fell 10.6% with Q4 sales guided down low double digits. Deteriorating trend with no identifiable catalyst - a falling knife until comps stabilize.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0001318008/000117184326007891/exh_991.htm",
+   "https://fashionunited.com/news/business/zumiez-reports-third-quarter-sales-decline-amid-soft-us-traffic/2026120476138"
+  ]
+ },
+ {
+  "ticker": "VRRM",
+  "verdict": "watchlist",
+  "category": "broken_thesis",
+  "reason": "Avis terminated its contract effective Sept 2026 ($135-145M revenue, >10% of sales); the stock fell ~71% on May 26-27, 2026 and FY guidance was cut to $985-995M. Leverage plus customer-concentration loss: re-screen after 2 quarters of post-Avis results.",
+  "sources": [
+   "https://www.nasdaq.com/articles/verra-mobility-stock-tanks-71",
+   "https://stocktwits.com/news-articles/markets/equity/vrrm-stock-hits-record-lows-analysts-downgrade-stock-avis-deal-termination/cZggKnwRerp"
+  ]
+ },
+ {
+  "ticker": "SHOE",
+  "verdict": "drop",
+  "category": "broken_thesis",
+  "reason": "Q3 2026 sales fell to $280.0M with a GAAP net loss and adjusted EPS guidance was slashed to $0.20-0.28; management is now reversing most of the Shoe Station rebanners that were the turnaround thesis.",
+  "sources": [
+   "https://finviz.com/news/426601/shoe-station-group-reports-third-quarter-2026-results",
+   "https://retaildive.com/news/shoe-station-flip-flops-rebanner-plan-again-shoe-carnival/875727"
+  ]
+ },
+ {
+  "ticker": "ARKO",
+  "verdict": "drop",
+  "category": "secular_decline",
+  "reason": "FY26 adj. EBITDA guide ($250-265M) leans on volatility-driven fuel margins (48.8c/gal) while gallons and traffic declines are accelerating and merchandise contribution fell; leveraged convenience retail in secular volume decline with a 7.3x ceiling.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0001823794/000119312526448519/arko-ex99_1.htm",
+   "https://finviz.com/news/417353/arko-misses-on-eps-as-fuel-margin-windfall-masks-accelerating-gallon-declines"
+  ]
+ },
+ {
+  "ticker": "IMXI",
+  "verdict": "drop",
+  "category": "event_binary",
+  "reason": "Western Union terminated the Intermex merger on Nov 10, 2026 citing California DFPI conditions; Intermex rejects the termination and seeks specific performance. The equity is now a litigation binary, not an operating thesis.",
+  "sources": [
+   "https://www.westernunion.com/blog/en/western-union-announces-termination-of-agreement-to-acquire-intermex/",
+   "https://finviz.com/news/420824/intermex-rejects-western-unions-purported-termination-of-merger-agreement"
+  ]
+ },
+ {
+  "ticker": "BTU",
+  "verdict": "drop",
+  "category": "commodity_peak_artifact",
+  "reason": "Thermal coal: B-archetype ceiling uses the 27.7% 2022 peak operating margin (commodity price spike), while TTM operating margin is -4.5%; not a repeatable earnings base.",
+  "sources": [
+   "SEC XBRL + Yahoo (data/scored.csv)"
+  ]
+ },
+ {
+  "ticker": "STRL",
+  "verdict": "drop",
+  "category": "size",
+  "reason": "Market cap ~$9.0B (above the $5B core range; 10x would require ~$90B) and the 5.8x ceiling fails the spirit of the 10x mandate - the AI/data-center capex wave is already priced.",
+  "sources": [
+   "SEC XBRL + Yahoo (data/scored.csv)"
+  ]
+ },
+ {
+  "ticker": "EMBC",
+  "verdict": "watchlist",
+  "category": "ceiling_artifact",
+  "reason": "The 10.7x ceiling uses a 44.8% 'own peak' operating margin from FY2020 (FY2020-21: 44.8%/42.2%; FY2023-25 only 14.9-22.4% per SEC XBRL); at the FY27 guided adjusted operating margin of 21.25-22.75% the same formula gives ~4.1x (below the 5x gate). Organic revenue fell 7.6% in FY26 and leverage is 3.6x, so this is a levered FCF-yield stub (FY27 FCF guide $130-150M), not a 10x candidate.",
+  "sources": [
+   "https://finviz.com/news/426613/embecta-reports-fiscal-fourth-quarter-and-full-year-2026-financial-results",
+   "https://www.nasdaq.com/articles/embecta-q4-earnings-call-highlights"
+  ]
+ },
+ {
+  "ticker": "USNA",
+  "verdict": "drop",
+  "category": "broken_thesis",
+  "reason": "Q3 2026 sales fell ~4% to $205.9M, full-year outlook was cut (~$900M sales, $77M adj. EBITDA) and a $29.1M Hiya goodwill impairment was booked; no catalyst and a 6.3x ceiling.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0000896264/000089626426000064/q32026earningsreleaseex991.htm",
+   "https://finviz.com/news/414804/usana-health-sciences-reports-third-quarter-2026-results"
+  ]
+ },
+ {
+  "ticker": "CRMD",
+  "verdict": "watchlist",
+  "category": "ceiling_artifact",
+  "reason": "The 26.8x ceiling is built on TDAPA-inflated margins: SEC XBRL shows Q3 2026 revenue of $54.5M (-48% YoY, vs $127M in Q1-26) and an operating loss of -$6.6M after TDAPA add-on payments ended June 30, 2026. Despite 4 insider buyers and EV of only ~$230M, the post-TDAPA run-rate (~$200M revenue, loss-making) and reportedly suspended 2027 DefenCath guidance make the 10x math non-credible today.",
+  "sources": [
+   "https://finviz.com/news/413238/cormedix-reaffirms-2026-revenue-guidance-of-325-million-345-million-and-reports-355-million-cash-position",
+   "https://nasdaq.com/articles/cormedix-crmd-q3-2026-earnings-call-transcript"
+  ]
+ },
+ {
+  "ticker": "SANM",
+  "verdict": "drop",
+  "category": "size",
+  "reason": "Market cap ~$8.3B, 5.8% target margin EMS business; 6.7x ceiling depends on revenue reaching ~$54B. Capex-wave beneficiary already re-rated.",
+  "sources": [
+   "SEC XBRL + Yahoo (data/scored.csv)"
+  ]
+ },
+ {
+  "ticker": "BXC",
+  "verdict": "drop",
+  "category": "commodity_peak_artifact",
+  "reason": "Building-products distributor: ceiling uses its ~10% FY2022 peak margin vs 1.2% TTM; housing-cycle beta, not a company-specific catalyst.",
+  "sources": [
+   "SEC XBRL + Yahoo (data/scored.csv)"
+  ]
+ },
+ {
+  "ticker": "STAA",
+  "verdict": "watchlist",
+  "category": "low_headroom",
+  "reason": "Shareholders rejected Alcon's offer (Jan 6, 2026); STAAR is independent with Broadwood at ~30%, but growth is off a depressed China base and the ceiling is only 5.7x at 110x EV/EBITDA.",
+  "sources": [
+   "https://www.massdevice.com/staar-terminates-alcon-deal-stockholder-vote/",
+   "https://www.nasdaq.com/articles/alcon-terminates-merger-agreement-staar-surgical"
+  ]
+ },
+ {
+  "ticker": "BCC",
+  "verdict": "drop",
+  "category": "commodity_peak_artifact",
+  "reason": "Wood products/building materials: ceiling uses the 13.8% FY2022 lumber-spike peak margin vs 2.8% TTM; market cap $2.2B.",
+  "sources": [
+   "SEC XBRL + Yahoo (data/scored.csv)"
+  ]
+ },
+ {
+  "ticker": "MNRO",
+  "verdict": "drop",
+  "category": "low_headroom",
+  "reason": "Comps turned negative again (-1.8% in Q2 FY27) with gross margin down 50bp after the 145-store closure program; 'explore all options' language points to a capped sale outcome and the ceiling is only 5.2x.",
+  "sources": [
+   "https://finviz.com/news/411361/monro-inc-announces-second-quarter-fiscal-2027-financial-results",
+   "https://www.businesswire.com/news/home/20260527470245/en"
+  ]
+ },
+ {
+  "ticker": "BCRX",
+  "verdict": "watchlist",
+  "category": "ceiling_artifact",
+  "reason": "TTM revenue ($962M SEC) is inflated by a one-off $407M Q4-25 quarter; run-rate is ~$720M (FY26 guide $715-730M) with Orladeyo roughly flat (+10% ex-Europe), so the 9.4x ceiling overstates. The navenibart (Astria) pivotal readout in Q3 2027 is a genuine binary catalyst - revisit then.",
+  "sources": [
+   "https://finviz.com/news/415233/biocryst-reports-third-quarter-2026-financial-results",
+   "https://www.nasdaq.com/press-release/biocryst-reports-first-quarter-2026-financial-results-and-provides-business-update"
+  ]
+ },
+ {
+  "ticker": "OOMA",
+  "verdict": "drop",
+  "category": "low_headroom",
+  "reason": "Growth of ~25% is partly acquired (AirDial +75% is the organic driver) and FY27 guidance is $332-333.5M; the ceiling of 6.5x leaves no 10x path.",
+  "sources": [
+   "https://www.barchart.com/story/news/4135632/ooma-reports-fiscal-second-quarter-2027-financial-results",
+   "https://www.nasdaq.com/articles/ooma-q2-earnings-call-highlights"
+  ]
+ },
+ {
+  "ticker": "BBWI",
+  "verdict": "drop",
+  "category": "low_headroom",
+  "reason": "Shrinking revenue (-2%) with $3.4B debt; 6.4x ceiling requires returning to a 25.5% peak margin - a value-trap profile rather than a 10x setup.",
+  "sources": [
+   "SEC XBRL + Yahoo (data/scored.csv)"
+  ]
+ },
+ {
+  "ticker": "MNDY",
+  "verdict": "watchlist",
+  "category": "low_headroom",
+  "reason": "Data check: Yahoo market cap ($2.92B) implies 42.3M shares vs 51.16M on the SEC cover; at the IBKR last of $68.66 the true market cap is ~$3.51B and the ceiling falls from 6.1x to ~5.1x. Down ~58% from its 52-week-ago level on AI-disruption fears with 2027 guidance withdrawn - a contrarian quality-growth idea, but not a 10x candidate on the math.",
+  "sources": [
+   "https://finance.yahoo.com/news/software-armageddon-claims-victim-monday-212342765.html",
+   "https://www.nasdaq.com/articles/why-mondaycom-stock-was-tumbling-today"
+  ]
+ },
+ {
+  "ticker": "NEXA",
+  "verdict": "drop",
+  "category": "commodity_and_data",
+  "reason": "Zinc producer, 6-K/20-F filer with no press-release exhibits (S6) and ANNUAL_ONLY data; net debt ~$1.2B vs $1.4B market cap and the ceiling relies on a 21% margin assumption.",
+  "sources": [
+   "SEC XBRL + Yahoo (data/scored.csv)"
+  ]
+ },
+ {
+  "ticker": "DY",
+  "verdict": "drop",
+  "category": "size_and_data_gap",
+  "reason": "Market cap ~$5.35B and SEC operating-income/gross-margin tags missing (own peak margin UNVERIFIED), so the 9.2x ceiling rests on a default 12% margin assumption.",
+  "sources": [
+   "SEC XBRL + Yahoo (data/scored.csv)"
+  ]
+ },
+ {
+  "ticker": "ACDC",
+  "verdict": "drop",
+  "category": "balance_sheet",
+  "reason": "REFI_RISK and ATM/shelf penalties: ~$1.02B debt vs $44M cash and -11.8% TTM operating margin; frac-services cyclicality with modeled 25% dilution.",
+  "sources": [
+   "SEC XBRL + Yahoo (data/scored.csv)"
+  ]
+ }
+]

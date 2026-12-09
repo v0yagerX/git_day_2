@@ -1,0 +1,148 @@
+Crumb fetch rate-limited (HTTP 429), continuing without crumb
+Basic Materials          Agricultural Inputs                              5
+Basic Materials          Aluminum                                         4
+Basic Materials          Building Materials                               8
+Basic Materials          Chemicals                                       13
+Basic Materials          Coking Coal                                      5
+Basic Materials          Copper                                           4
+Basic Materials          Gold                                            35
+Basic Materials          Lumber & Wood Production                         4
+Basic Materials          Other Industrial Metals & Mining                35
+Basic Materials          Other Precious Metals & Mining                  12
+Basic Materials          Paper & Paper Products                           2
+Basic Materials          Silver                                           8
+Basic Materials          Specialty Chemicals                             37
+Basic Materials          Steel                                           10
+Communication Services   Advertising Agencies                            12
+Communication Services   Broadcasting                                     8
+Communication Services   Electronic Gaming & Multimedia                   6
+Communication Services   Entertainment                                   21
+Communication Services   Internet Content & Information                  38
+Communication Services   Publishing                                       5
+Communication Services   Telecom Services                                27
+Consumer Cyclical        Apparel Manufacturing                           16
+Consumer Cyclical        Apparel Retail                                  17
+Consumer Cyclical        Auto & Truck Dealerships                        15
+Consumer Cyclical        Auto Manufacturers                               7
+Consumer Cyclical        Auto Parts                                      33
+Consumer Cyclical        Department Stores                                3
+Consumer Cyclical        Footwear & Accessories                           8
+Consumer Cyclical        Furnishings, Fixtures & Appliances              16
+Consumer Cyclical        Gambling                                         7
+Consumer Cyclical        Home Improvement Retail                          3
+Consumer Cyclical        Internet Retail                                 13
+Consumer Cyclical        Leisure                                         19
+Consumer Cyclical        Lodging                                          4
+Consumer Cyclical        Luxury Goods                                     6
+Consumer Cyclical        Packaging & Containers                          14
+Consumer Cyclical        Personal Services                                6
+Consumer Cyclical        Recreational Vehicles                           11
+Consumer Cyclical        Residential Construction                        13
+Consumer Cyclical        Resorts & Casinos                               13
+Consumer Cyclical        Restaurants                                     27
+Consumer Cyclical        Specialty Retail                                19
+Consumer Cyclical        Textile Manufacturing                            1
+Consumer Cyclical        Travel Services                                  6
+Consumer Defensive       Beverages—Brewers                                3
+Consumer Defensive       Beverages—Non-Alcoholic                          6
+Consumer Defensive       Beverages—Wineries & Distilleries                3
+Consumer Defensive       Confectioners                                    1
+Consumer Defensive       Discount Stores                                  3
+Consumer Defensive       Education & Training Services                   18
+Consumer Defensive       Farm Products                                    9
+Consumer Defensive       Food Distribution                                4
+Consumer Defensive       Grocery Stores                                   9
+Consumer Defensive       Household & Personal Products                   13
+Consumer Defensive       Packaged Foods                                  33
+Consumer Defensive       Tobacco                                          4
+Energy                   Oil & Gas Drilling                               7
+Energy                   Oil & Gas E&P                                   41
+Energy                   Oil & Gas Equipment & Services                  34
+Energy                   Oil & Gas Integrated                             3
+Energy                   Oil & Gas Midstream                             35
+Energy                   Oil & Gas Refining & Marketing                  12
+Energy                   Thermal Coal                                     5
+Energy                   Uranium                                          8
+Financial Services       Asset Management                               319
+Financial Services       Banks—Diversified                                2
+Financial Services       Banks—Regional                                 263
+Financial Services       Capital Markets                                 45
+Financial Services       Credit Services                                 36
+Financial Services       Financial Conglomerates                          4
+Financial Services       Financial Data & Stock Exchanges                 2
+Financial Services       Insurance Brokers                               13
+Financial Services       Insurance—Diversified                            4
+Financial Services       Insurance—Life                                  12
+Financial Services       Insurance—Property & Casualty                   35
+Financial Services       Insurance—Reinsurance                            4
+Financial Services       Insurance—Specialty                             14
+Financial Services       Mortgage Finance                                 7
+Financial Services       Shell Companies                                233
+Healthcare               Biotechnology                                  295
+Healthcare               Diagnostics & Research                          14
+Healthcare               Drug Manufacturers—General                       3
+Healthcare               Drug Manufacturers—Specialty & Generic          41
+Healthcare               Health Information Services                     23
+Healthcare               Healthcare Plans                                 4
+Healthcare               Medical Care Facilities                         29
+Healthcare               Medical Devices                                 63
+Healthcare               Medical Distribution                             2
+Healthcare               Medical Instruments & Supplies                  27
+Healthcare               Pharmaceutical Retailers                         1
+Industrials              Aerospace & Defense                             47
+Industrials              Airlines                                        11
+Industrials              Airports & Air Services                          5
+Industrials              Building Products & Equipment                   20
+Industrials              Business Equipment & Supplies                    4
+Industrials              Conglomerates                                   21
+Industrials              Consulting Services                              9
+Industrials              Electrical Equipment & Parts                    27
+Industrials              Engineering & Construction                      26
+Industrials              Farm & Heavy Construction Machinery             15
+Industrials              Industrial Distribution                         13
+Industrials              Infrastructure Operations                        0
+Industrials              Integrated Freight & Logistics                   8
+Industrials              Marine Shipping                                 30
+Industrials              Metal Fabrication                                9
+Industrials              Pollution & Treatment Controls                   5
+Industrials              Railroads                                        4
+Industrials              Rental & Leasing Services                       14
+Industrials              Security & Protection Services                  10
+Industrials              Specialty Business Services                     20
+Industrials              Specialty Industrial Machinery                  35
+Industrials              Staffing & Employment Services                  11
+Industrials              Tools & Accessories                              4
+Industrials              Trucking                                        11
+Industrials              Waste Management                                 5
+Real Estate              REIT—Diversified                                17
+Real Estate              REIT—Healthcare Facilities                      13
+Real Estate              REIT—Hotel & Motel                              17
+Real Estate              REIT—Industrial                                 12
+Real Estate              REIT—Mortgage                                   35
+Real Estate              REIT—Office                                     14
+Real Estate              REIT—Residential                                13
+Real Estate              REIT—Retail                                     25
+Real Estate              REIT—Specialty                                   9
+Real Estate              Real Estate Services                            20
+Real Estate              Real Estate—Development                          6
+Real Estate              Real Estate—Diversified                          2
+Technology               Communication Equipment                         22
+Technology               Computer Hardware                               18
+Technology               Consumer Electronics                             3
+Technology               Electronic Components                           23
+Technology               Electronics & Computer Distribution              7
+Technology               Information Technology Services                 39
+Technology               Scientific & Technical Instruments              10
+Technology               Semiconductor Equipment & Materials             20
+Technology               Semiconductors                                  27
+Technology               Software—Application                           110
+Technology               Software—Infrastructure                         81
+Technology               Solar                                            7
+Utilities                Utilities—Diversified                            3
+Utilities                Utilities—Independent Power Producers            5
+Utilities                Utilities—Regulated Electric                    12
+Utilities                Utilities—Regulated Gas                         11
+Utilities                Utilities—Regulated Water                        9
+Utilities                Utilities—Renewable                              9
+TOTAL reported 3300 tagged 3285 clean 1865
+{'': 1865, 'excluded_industry': 1110, 'adv_lt_2m': 813, 'no_sec_cik': 6}
