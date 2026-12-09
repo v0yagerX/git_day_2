@@ -100,11 +100,13 @@ PROBS = "\n".join(prob_lines)
 sweep = wf_result("06_search/sweep_workflow_output.json")
 s_lines = ["| Ticker | Company | Lens | Discovery P5 (quick) | Skeptic P5 | Skeptic verdict | Skeptic one-liner |", "|---|---|---|---|---|---|---|"]
 skeptic_rows = []
+lens_map = J("06_search/candidate_lens_map.json")  # ticker -> discovery lens(es), from the sweep journal
+fnum = lambda v: None if v in (None, "") else float(v)
 for s in sweep["screened"]:
     c, k = s.get("candidate") or {}, s.get("skeptic") or {}
-    skeptic_rows.append((c.get("ticker"), c.get("name", ""), ", ".join(s.get("lenses", [])) or c.get("lens", ""), c.get("p5_touch_quick"),
-                         k.get("p5_touch_skeptic"), k.get("verdict", "skeptic failed"),
-                         first_sentences(k.get("one_line") or k.get("summary") or k.get("fatal_flaw") or "", 1, 220)))
+    skeptic_rows.append((c.get("ticker"), c.get("name", ""), ", ".join(lens_map.get(c.get("ticker"), [])), fnum(c.get("p5_touch_quick")),
+                         fnum(k.get("p5_touch_skeptic")), k.get("verdict", "skeptic failed"),
+                         first_sentences(k.get("reasoning") or "", 2, 300)))
 skeptic_rows.sort(key=lambda r: -(r[4] if r[4] is not None else -1))
 for r in skeptic_rows:
     s_lines.append(f"| {r[0]} | {r[1]} | {r[2]} | {pct(r[3], 0)} | {pct(r[4], 0)} | {r[5]} | {r[6].replace('|', '/')} |")

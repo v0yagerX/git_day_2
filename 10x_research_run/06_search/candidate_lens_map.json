@@ -1,0 +1,124 @@
+{
+ "QVCG": [
+  "special_situations"
+ ],
+ "APPS": [
+  "quant_leftovers"
+ ],
+ "UCTT": [
+  "quant_leftovers"
+ ],
+ "RH": [
+  "quant_leftovers"
+ ],
+ "ADV": [
+  "quant_leftovers"
+ ],
+ "ATLC": [
+  "quant_leftovers"
+ ],
+ "SEDG": [
+  "quant_leftovers"
+ ],
+ "MRAM": [
+  "microcap_inflection"
+ ],
+ "OSS": [
+  "microcap_inflection"
+ ],
+ "FLNC": [
+  "power_grid_nuclear"
+ ],
+ "NNE": [
+  "power_grid_nuclear"
+ ],
+ "BW": [
+  "power_grid_nuclear",
+  "ai_infra_semis"
+ ],
+ "SMR": [
+  "power_grid_nuclear"
+ ],
+ "LEU": [
+  "power_grid_nuclear"
+ ],
+ "AAOI": [
+  "ai_infra_semis"
+ ],
+ "ICHR": [
+  "ai_infra_semis"
+ ],
+ "AXTI": [
+  "ai_infra_semis"
+ ],
+ "POET": [
+  "ai_infra_semis"
+ ],
+ "ELMT": [
+  "defense_space"
+ ],
+ "BKSY": [
+  "defense_space"
+ ],
+ "YSS": [
+  "defense_space"
+ ],
+ "SATL": [
+  "defense_space"
+ ],
+ "GILT": [
+  "defense_space"
+ ],
+ "URGN": [
+  "healthcare_launch"
+ ],
+ "PGEN": [
+  "healthcare_launch"
+ ],
+ "SNDX": [
+  "healthcare_launch"
+ ],
+ "ABEO": [
+  "healthcare_launch"
+ ],
+ "DCTH": [
+  "healthcare_launch"
+ ],
+ "UPST": [
+  "insider_founder"
+ ],
+ "GLXY": [
+  "insider_founder"
+ ],
+ "FUN": [
+  "insider_founder"
+ ],
+ "CTEV": [
+  "insider_founder"
+ ],
+ "STUB": [
+  "insider_founder"
+ ],
+ "TROX": [
+  "international_sec"
+ ],
+ "GAU": [
+  "international_sec"
+ ],
+ "ODD": [
+  "international_sec",
+  "fallen_growth_ipos"
+ ],
+ "INOD": [
+  "fallen_growth_ipos"
+ ],
+ "HIMS": [
+  "fallen_growth_ipos"
+ ],
+ "LIME": [
+  "fallen_growth_ipos"
+ ],
+ "MNTN": [
+  "fallen_growth_ipos"
+ ]
+}
