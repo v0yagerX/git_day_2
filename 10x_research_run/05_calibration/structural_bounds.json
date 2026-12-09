@@ -1,0 +1,45 @@
+{
+ "method": "What does a >50% probability of touching 5x within 5 years require? Two model-based bounds.\n\n1) Model-free bound under the market's own pricing (risk-neutral measure Q). With no dividends, the discounted price\n   e^{-rt} S_t is a non-negative Q-martingale, so by Doob's maximal inequality\n       Q( max_{t<=T} e^{-rt} S_t >= c S_0 ) <= 1/c.\n   A nominal 5x touch implies a discounted touch of at least 5 e^{-rT}, hence Q(touch 5x within T) <= e^{rT} / 5.\n   This holds for EVERY stock regardless of volatility, jumps or skew. The real-world probability exceeds it only by\n   the stock's risk premium. So a >50% real-world estimate means claiming the market is badly mispricing the name.\n2) GBM first-passage (real-world drift mu, volatility sigma):\n       P(max S >= 5 S0 within T) = N((-b + nu T)/(sigma sqrt T)) + exp(2 nu b / sigma^2) N((-b - nu T)/(sigma sqrt T)),\n   with b = ln 5 and nu = mu - sigma^2/2. Tabulated, then solved for the drift mu* that gives exactly 50%.\nr = 5-year US Treasury yield fetched live from Yahoo (^FVX), logged with its date.",
+ "risk_free_5y": {
+  "value": 0.04778,
+  "source": "Yahoo Finance ^FVX (CBOE 5-Year Treasury yield index /100)",
+  "date": "2026-12-09"
+ },
+ "doob_bound_Q_touch5_within_5y": 0.254,
+ "doob_bound_Q_touch10_within_5y": 0.127,
+ "gbm_touch5_5y_table": {
+  "sigma=0.3": {
+   "mu=0.08": 0.0299,
+   "mu=0.15": 0.0843,
+   "mu=0.3": 0.3871
+  },
+  "sigma=0.5": {
+   "mu=0.08": 0.1108,
+   "mu=0.15": 0.1755,
+   "mu=0.3": 0.3807
+  },
+  "sigma=0.7": {
+   "mu=0.08": 0.1642,
+   "mu=0.15": 0.217,
+   "mu=0.3": 0.361
+  },
+  "sigma=1.0": {
+   "mu=0.08": 0.2004,
+   "mu=0.15": 0.2367,
+   "mu=0.3": 0.3278
+  },
+  "sigma=1.5": {
+   "mu=0.08": 0.2135,
+   "mu=0.15": 0.2335,
+   "mu=0.3": 0.2812
+  }
+ },
+ "drift_needed_for_50pct_touch5_5y": {
+  "sigma=0.3": 0.3393,
+  "sigma=0.5": 0.3717,
+  "sigma=0.7": 0.4226,
+  "sigma=1.0": 0.5371,
+  "sigma=1.5": 0.8382
+ },
+ "for_reference_terminal_5x_requires_cagr": 0.3797
+}
