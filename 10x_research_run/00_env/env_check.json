@@ -1,0 +1,77 @@
+{
+  "run_utc": "2026-12-09T16:19:58+00:00",
+  "python": "3.13.18",
+  "packages": {
+    "yfinance": "1.8.0",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3",
+    "requests": "2.34.2",
+    "bs4": "4.15.0",
+    "lxml": "6.1.3",
+    "openpyxl": "3.1.5"
+  },
+  "endpoints": {
+    "sec_company_tickers_exchange": {
+      "ok": true,
+      "detail": "10338 listed tickers",
+      "secs": 0.8,
+      "checked_utc": "2026-12-09T16:19:59+00:00"
+    },
+    "sec_xbrl_companyfacts": {
+      "ok": true,
+      "detail": "AAPL us-gaap concepts=512",
+      "secs": 0.5,
+      "checked_utc": "2026-12-09T16:19:59+00:00"
+    },
+    "sec_xbrl_frames": {
+      "ok": true,
+      "detail": "1940 filers CY2025Q3 Revenues",
+      "secs": 0.6,
+      "checked_utc": "2026-12-09T16:20:00+00:00"
+    },
+    "sec_submissions": {
+      "ok": true,
+      "detail": "AAPL recent filings=1001",
+      "secs": 0.5,
+      "checked_utc": "2026-12-09T16:20:00+00:00"
+    },
+    "sec_full_text_search": {
+      "ok": true,
+      "detail": "hits=872",
+      "secs": 1.1,
+      "checked_utc": "2026-12-09T16:20:02+00:00"
+    },
+    "yfinance_quote_fundamentals_screener": {
+      "ok": true,
+      "detail": {
+        "aapl_last": 352.07,
+        "q_income_cols": 5,
+        "q_cashflow_rows": 46,
+        "insider_rows": 91,
+        "screener_universe_150M_10B": 7377
+      },
+      "secs": 1.6,
+      "checked_utc": "2026-12-09T16:20:03+00:00"
+    },
+    "yahoo_raw_http": {
+      "ok": false,
+      "http": 429,
+      "checked_utc": "2026-12-09T16:20:03+00:00"
+    },
+    "fmp_api_nokey": {
+      "ok": false,
+      "http": 401,
+      "checked_utc": "2026-12-09T16:20:04+00:00"
+    },
+    "polygon_api_nokey": {
+      "ok": false,
+      "http": 401,
+      "checked_utc": "2026-12-09T16:20:04+00:00"
+    },
+    "nasdaq_screener_api": {
+      "ok": false,
+      "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=15)\"))",
+      "checked_utc": "2026-12-09T16:20:19+00:00"
+    }
+  }
+}
