@@ -46,13 +46,36 @@ The bar is 50%.
    - Why it doesn't count: that cell is a survivorship artifact. Our price data contains only stocks still listed today at $150M or more, so the penny stocks that kept falling are missing.
    - The null model: a zero-skill model with the same sample filter already produces {{SV_NULL0}}-{{SV_NULL10}} for that cell. Corrected for this, the cell's real rate is about {{SV_PIT}}.
 
-**Why the high probabilities in the theses fell apart.** Every name started with a story that implied large upside. In every case, checking the facts traced the gap to one of these:
-- earnings at or near a cyclical peak (KLIC, ERO, MBUU, TWI);
-- one-off items inside margins (LEGN's milestone and SBC reversal);
-- dilution or claims ahead of the common stock (ANGX's funding needs, PHAT's royalty and term-loan claims);
-- contested regulatory or trade positions (PHAT's exclusivity, CRON's Israeli duty).
+**Why the high probabilities in the theses fell apart.** Every name started with a story that implied large upside. In every case, checking the facts traced the gap to one or more of six recurring problems.
+- **Profits or revenue at a cyclical peak:**
+  - KLIC: revenue above every prior peak, driven by a China capacity build;
+  - ERO: copper near a record;
+  - EVER: peak carrier ad budgets.
+- **One-off items inside the profits being capitalised:**
+  - LEGN: a $56M milestone and an SBC reversal;
+  - CAL: a $55.6M tariff refund booked in cost of goods;
+  - TWI: tariff refunds;
+  - GCO: a tax refund inside FCF.
+- **A 5x needs a market cap or multiple the company has never had:**
+  - MBUU: 7-9x EBITDA, against the 4.0-4.6x it was paid at peak margins;
+  - TWI: above every prior peak market cap;
+  - CAL: the all-time high;
+  - GCO: 1.3x its post-2021 peak cap;
+  - OMDA: 2.3x its all-time-high close.
+- **Dilution or claims ahead of the common stock:**
+  - ANGX: growth funded by dilution;
+  - PHAT: $692M of loan and royalty claims;
+  - MBUU: a new shelf and an earnout it can settle in shares.
+- **Counterparty concentration:**
+  - OMDA: Cigna affiliates at 63% of revenue;
+  - EVER: one carrier at 34%;
+  - KLIC: two Chinese OSATs at 29.6%.
+- **Contested regulatory or trade positions:**
+  - PHAT: drug exclusivity;
+  - CRON: an Israeli anti-dumping duty;
+  - CAL: Section 301 tariffs.
 
-In no case was it hidden value. Section 3 lists each disputed point with the ruling and the evidence.
+In no case did the checks uncover value the market was missing. Section 3 lists each disputed point with the ruling and the evidence.
 
 **If you want to act on this research, the bar has to change.** These are options, not recommendations.
 - *A lower multiple.* Even a 2x base case is rare on this list ({{N_BASE_GE2}} of {{N_DEEP}}). A ">50% chance of 2x" bar would also fail here as it stands.
