@@ -1,0 +1,188 @@
+{
+ "generated_note": "see module docstring for biases",
+ "n_tickers_with_prices": 3282,
+ "windows": {
+  "2011-12->2016-12": {
+   "all_start_caps": {
+    "n": 1434,
+    "touch_ge5x": 0.0823,
+    "touch_ge10x": 0.0195,
+    "terminal_ge5x": 0.0509,
+    "terminal_ge3x": 0.1862,
+    "median_terminal_multiple": 1.817
+   },
+   "start_cap_150M_5B": {
+    "n": 1040,
+    "touch_ge5x": 0.0519,
+    "touch_ge10x": 0.0048,
+    "terminal_ge5x": 0.026,
+    "terminal_ge3x": 0.1587,
+    "median_terminal_multiple": 1.804
+   },
+   "start_cap_150M_1B": {
+    "n": 661,
+    "touch_ge5x": 0.062,
+    "touch_ge10x": 0.0045,
+    "terminal_ge5x": 0.0333,
+    "terminal_ge3x": 0.2012,
+    "median_terminal_multiple": 1.962
+   }
+  },
+  "2013-12->2018-12": {
+   "all_start_caps": {
+    "n": 1582,
+    "touch_ge5x": 0.0322,
+    "touch_ge10x": 0.0107,
+    "terminal_ge5x": 0.0145,
+    "terminal_ge3x": 0.0461,
+    "median_terminal_multiple": 1.233
+   },
+   "start_cap_150M_5B": {
+    "n": 1183,
+    "touch_ge5x": 0.0279,
+    "touch_ge10x": 0.0068,
+    "terminal_ge5x": 0.0093,
+    "terminal_ge3x": 0.0414,
+    "median_terminal_multiple": 1.237
+   },
+   "start_cap_150M_1B": {
+    "n": 626,
+    "touch_ge5x": 0.0367,
+    "touch_ge10x": 0.0096,
+    "terminal_ge5x": 0.0128,
+    "terminal_ge3x": 0.0575,
+    "median_terminal_multiple": 1.282
+   }
+  },
+  "2015-12->2020-12": {
+   "all_start_caps": {
+    "n": 1760,
+    "touch_ge5x": 0.0898,
+    "touch_ge10x": 0.0312,
+    "terminal_ge5x": 0.0676,
+    "terminal_ge3x": 0.1358,
+    "median_terminal_multiple": 1.473
+   },
+   "start_cap_150M_5B": {
+    "n": 1351,
+    "touch_ge5x": 0.0792,
+    "touch_ge10x": 0.0237,
+    "terminal_ge5x": 0.0585,
+    "terminal_ge3x": 0.1318,
+    "median_terminal_multiple": 1.493
+   },
+   "start_cap_150M_1B": {
+    "n": 726,
+    "touch_ge5x": 0.0992,
+    "touch_ge10x": 0.0303,
+    "terminal_ge5x": 0.0744,
+    "terminal_ge3x": 0.1515,
+    "median_terminal_multiple": 1.552
+   }
+  },
+  "2017-12->2022-12": {
+   "all_start_caps": {
+    "n": 1937,
+    "touch_ge5x": 0.0718,
+    "touch_ge10x": 0.0201,
+    "terminal_ge5x": 0.0196,
+    "terminal_ge3x": 0.0558,
+    "median_terminal_multiple": 1.118
+   },
+   "start_cap_150M_5B": {
+    "n": 1547,
+    "touch_ge5x": 0.0679,
+    "touch_ge10x": 0.0187,
+    "terminal_ge5x": 0.0162,
+    "terminal_ge3x": 0.0511,
+    "median_terminal_multiple": 1.145
+   },
+   "start_cap_150M_1B": {
+    "n": 761,
+    "touch_ge5x": 0.0933,
+    "touch_ge10x": 0.0315,
+    "terminal_ge5x": 0.0276,
+    "terminal_ge3x": 0.0723,
+    "median_terminal_multiple": 1.193
+   }
+  },
+  "2019-12->2024-12": {
+   "all_start_caps": {
+    "n": 2188,
+    "touch_ge5x": 0.0868,
+    "touch_ge10x": 0.0247,
+    "terminal_ge5x": 0.0329,
+    "terminal_ge3x": 0.0937,
+    "median_terminal_multiple": 1.219
+   },
+   "start_cap_150M_5B": {
+    "n": 1725,
+    "touch_ge5x": 0.0754,
+    "touch_ge10x": 0.0151,
+    "terminal_ge5x": 0.022,
+    "terminal_ge3x": 0.0846,
+    "median_terminal_multiple": 1.241
+   },
+   "start_cap_150M_1B": {
+    "n": 825,
+    "touch_ge5x": 0.1127,
+    "touch_ge10x": 0.0267,
+    "terminal_ge5x": 0.04,
+    "terminal_ge3x": 0.1079,
+    "median_terminal_multiple": 1.312
+   }
+  },
+  "2020-12->2025-12": {
+   "all_start_caps": {
+    "n": 2344,
+    "touch_ge5x": 0.0636,
+    "touch_ge10x": 0.0175,
+    "terminal_ge5x": 0.0354,
+    "terminal_ge3x": 0.1037,
+    "median_terminal_multiple": 1.228
+   },
+   "start_cap_150M_5B": {
+    "n": 1749,
+    "touch_ge5x": 0.0583,
+    "touch_ge10x": 0.0103,
+    "terminal_ge5x": 0.0309,
+    "terminal_ge3x": 0.1058,
+    "median_terminal_multiple": 1.319
+   },
+   "start_cap_150M_1B": {
+    "n": 820,
+    "touch_ge5x": 0.1012,
+    "touch_ge10x": 0.022,
+    "terminal_ge5x": 0.0598,
+    "terminal_ge3x": 0.1512,
+    "median_terminal_multiple": 1.441
+   }
+  },
+  "2021-06->2026-06": {
+   "all_start_caps": {
+    "n": 2490,
+    "touch_ge5x": 0.051,
+    "touch_ge10x": 0.0088,
+    "terminal_ge5x": 0.0345,
+    "terminal_ge3x": 0.0916,
+    "median_terminal_multiple": 1.124
+   },
+   "start_cap_150M_5B": {
+    "n": 1864,
+    "touch_ge5x": 0.0558,
+    "touch_ge10x": 0.0086,
+    "terminal_ge5x": 0.037,
+    "terminal_ge3x": 0.1052,
+    "median_terminal_multiple": 1.24
+   },
+   "start_cap_150M_1B": {
+    "n": 815,
+    "touch_ge5x": 0.0859,
+    "touch_ge10x": 0.0184,
+    "terminal_ge5x": 0.0663,
+    "terminal_ge3x": 0.1387,
+    "median_terminal_multiple": 1.396
+   }
+  }
+ }
+}
