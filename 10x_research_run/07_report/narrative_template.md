@@ -60,7 +60,7 @@ The bar is 50%.
   - MBUU: 7-9x EBITDA, against the 4.0-4.6x it was paid at peak margins;
   - TWI: above every prior peak market cap;
   - CAL: the all-time high;
-  - GCO: 1.3x its post-2021 peak cap;
+  - GCO: 1.3x its highest market cap since it sold Lids in 2021;
   - OMDA: 2.3x its all-time-high close.
 - **Dilution or claims ahead of the common stock:**
   - ANGX: growth funded by dilution;
@@ -78,7 +78,7 @@ The bar is 50%.
 In no case did the checks uncover value the market was missing. Section 3 lists each disputed point with the ruling and the evidence.
 
 **If you want to act on this research, the bar has to change.** These are options, not recommendations.
-- *A lower multiple.* Even a 2x base case is rare on this list ({{N_BASE_GE2}} of {{N_DEEP}}). A ">50% chance of 2x" bar would also fail here as it stands.
+- *A lower multiple.* Only {{N_BASE_GE2}} of {{N_DEEP}} names have a reconciled base case of 2x or more. A ">50% chance of 2x" bar would also fail on this list as it stands.
 - *A basket instead of a single name.*
   - With independent names each at the list's average probability ({{P5_MEAN}}), you would need about {{N_BASKET}} names for a 50% chance that at least one touches 5x.
   - Real names are correlated, so you would need more.
@@ -97,6 +97,8 @@ In no case did the checks uncover value the market was missing. Section 3 lists 
 **10x Feasibility Score (1-10).** A log scale of P10_touch, using the reconciled value where there is one: 0.1% maps to 1 and 50% (the bar) maps to 10. A score of about 5 corresponds to about a 2% chance of touching 10x.
 
 **Base-case multiple.** The Year-5 (about Dec-2031) price as a multiple of P0, net of projected dilution. The column shows the bull analyst's figure, then the red-team's correction, then the reconciled figure.
+
+**P0 and market cap** are from the bull dossier. Each analyst fetched their own IBKR last price at different times on 2026-12-09, and each multiple is relative to that analyst's own P0. The intraday differences are a few percent; each file logs its P0 timestamp.
 
 {{EXEC_TABLE}}
 

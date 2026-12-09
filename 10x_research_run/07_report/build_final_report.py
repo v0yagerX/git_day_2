@@ -22,7 +22,7 @@ def wf_result(path):
 
 def first_sentences(text, n=2, cap=420):
     text = re.sub(r"\s+", " ", (text or "").strip())
-    parts = re.split(r"(?<=[.!?])(?<!vs\.)(?<!approx\.)(?<!adj\.)(?<!e\.g\.)(?<!i\.e\.)\s+(?=[A-Z$(])", text)
+    parts = re.split(r"(?<=[.!?])(?<!vs\.)(?<!\bv\.)(?<!approx\.)(?<!adj\.)(?<!e\.g\.)(?<!i\.e\.)(?<!U\.S\.)(?<!Inc\.)(?<!Co\.)(?<!No\.)(?<!Corp\.)(?<!Ltd\.)(?<!St\.)(?<!Dr\.)(?<!Mr\.)(?<!Ms\.)\s+(?=[A-Z$(])", text)
     s = " ".join(parts[:n])
     return s if len(s) <= cap else s[:cap].rsplit(" ", 1)[0] + " ..."
 
@@ -31,7 +31,7 @@ def feas(p10):
     """10x Feasibility Score: log scale anchored at P10_touch 0.1% -> 1 and 50% (the CIO bar) -> 10."""
     if p10 is None:
         return None
-    return round(min(10, max(1, 1 + 9 * math.log(max(p10, 1e-3) / 1e-3) / math.log(500))), 1)
+    return f"{min(10, max(1, 1 + 9 * math.log(max(p10, 1e-3) / 1e-3) / math.log(500))):.1f}"
 
 
 def pct(x, d=1):
