@@ -1,0 +1,194 @@
+{
+ "method": "Is a >50% P(touch >=5x within 60 months) achievable for ANY ex-ante observable group of US small/mid caps?\n\nUses the same cached Yahoo monthly adjusted closes as base_rates.py (px_monthly.pkl; 3,285 tickers listed today at\n$150M-$10B). Rolling start dates every 3 months from 2011-12 to 2021-09 (forward window 60 months, >=55 obs required).\nFor each (ticker, start) we compute features known AT the start date, then search over single features and\npairwise/triple combinations of feature buckets for the highest forward 5x-touch rate (cells with n >= MIN_N).\n\nBiases (all push the measured maximum UP, so the result is an upper bound on what a real investor could achieve):\n  * survivorship: only names still listed today at $150M-$10B are in the sample (failures and acquired-cheap names absent);\n  * data snooping: the best of hundreds of cells is reported in-sample;\n  * overlapping windows: rolling starts are autocorrelated, so effective n is smaller than shown.\nStart market cap ~= current market cap x (start price / current price) (ignores share-count change, as in base_rates.py).",
+ "min_cell_n": 100,
+ "overall": {
+  "n_obs": 46187,
+  "n_tickers": 2048,
+  "n_starts": 32,
+  "p_touch5": 0.0676,
+  "p_touch10": 0.017,
+  "p_term5": 0.0313
+ },
+ "n_cells_tested": 800,
+ "max_cell_p_touch5": {
+  "cell": "cap=150-300M & dd=dd>80% & px=<$5",
+  "n": 262,
+  "unique_tickers": 108,
+  "p_touch5": 0.5534,
+  "p_touch10": 0.271,
+  "p_term5": 0.2557
+ },
+ "top_20_cells": [
+  {
+   "cell": "cap=150-300M & dd=dd>80% & px=<$5",
+   "n": 262,
+   "unique_tickers": 108,
+   "p_touch5": 0.5534,
+   "p_touch10": 0.271,
+   "p_term5": 0.2557
+  },
+  {
+   "cell": "vol=volQ5 & dd=dd>80% & px=<$5",
+   "n": 620,
+   "unique_tickers": 181,
+   "p_touch5": 0.4935,
+   "p_touch10": 0.2339,
+   "p_term5": 0.2081
+  },
+  {
+   "cell": "mom=momQ1 & dd=dd>80% & px=<$5",
+   "n": 583,
+   "unique_tickers": 193,
+   "p_touch5": 0.4871,
+   "p_touch10": 0.2316,
+   "p_term5": 0.211
+  },
+  {
+   "cell": "cap=150-300M & vol=volQ5 & dd=dd>80%",
+   "n": 324,
+   "unique_tickers": 134,
+   "p_touch5": 0.4784,
+   "p_touch10": 0.25,
+   "p_term5": 0.2099
+  },
+  {
+   "cell": "cap=150-300M & mom=momQ1 & dd=dd>80%",
+   "n": 300,
+   "unique_tickers": 138,
+   "p_touch5": 0.4767,
+   "p_touch10": 0.2467,
+   "p_term5": 0.2267
+  },
+  {
+   "cell": "dd=dd>80% & px=<$5",
+   "n": 696,
+   "unique_tickers": 197,
+   "p_touch5": 0.4756,
+   "p_touch10": 0.2227,
+   "p_term5": 0.1983
+  },
+  {
+   "cell": "cap=150-300M & dd=dd>80%",
+   "n": 360,
+   "unique_tickers": 143,
+   "p_touch5": 0.4667,
+   "p_touch10": 0.2333,
+   "p_term5": 0.2083
+  },
+  {
+   "cell": "cap=300M-1B & dd=dd>80% & px=<$5",
+   "n": 345,
+   "unique_tickers": 126,
+   "p_touch5": 0.4493,
+   "p_touch10": 0.1855,
+   "p_term5": 0.1826
+  },
+  {
+   "cell": "cap=150-300M & vol=volQ5 & px=<$5",
+   "n": 774,
+   "unique_tickers": 219,
+   "p_touch5": 0.4109,
+   "p_touch10": 0.1822,
+   "p_term5": 0.1912
+  },
+  {
+   "cell": "cap=300M-1B & mom=momQ1 & dd=dd>80%",
+   "n": 522,
+   "unique_tickers": 200,
+   "p_touch5": 0.387,
+   "p_touch10": 0.1379,
+   "p_term5": 0.1533
+  },
+  {
+   "cell": "cap=150-300M & mom=momQ1 & px=<$5",
+   "n": 698,
+   "unique_tickers": 243,
+   "p_touch5": 0.3782,
+   "p_touch10": 0.1648,
+   "p_term5": 0.1819
+  },
+  {
+   "cell": "cap=150-300M & vol=volQ5 & mom=momQ1",
+   "n": 730,
+   "unique_tickers": 307,
+   "p_touch5": 0.3726,
+   "p_touch10": 0.1562,
+   "p_term5": 0.1849
+  },
+  {
+   "cell": "cap=300M-1B & vol=volQ5 & dd=dd>80%",
+   "n": 593,
+   "unique_tickers": 191,
+   "p_touch5": 0.3693,
+   "p_touch10": 0.1383,
+   "p_term5": 0.145
+  },
+  {
+   "cell": "vol=volQ5 & mom=momQ1 & px=<$5",
+   "n": 1233,
+   "unique_tickers": 349,
+   "p_touch5": 0.3642,
+   "p_touch10": 0.1509,
+   "p_term5": 0.1687
+  },
+  {
+   "cell": "vol=volQ5 & mom=momQ1 & dd=dd>80%",
+   "n": 1079,
+   "unique_tickers": 292,
+   "p_touch5": 0.3605,
+   "p_touch10": 0.1548,
+   "p_term5": 0.1455
+  },
+  {
+   "cell": "cap=300M-1B & dd=dd>80%",
+   "n": 664,
+   "unique_tickers": 208,
+   "p_touch5": 0.3584,
+   "p_touch10": 0.131,
+   "p_term5": 0.137
+  },
+  {
+   "cell": "mom=momQ1 & dd=dd>80%",
+   "n": 1203,
+   "unique_tickers": 312,
+   "p_touch5": 0.3483,
+   "p_touch10": 0.1446,
+   "p_term5": 0.138
+  },
+  {
+   "cell": "cap=150-300M & dd=dd60-80% & px=<$5",
+   "n": 342,
+   "unique_tickers": 122,
+   "p_touch5": 0.345,
+   "p_touch10": 0.0965,
+   "p_term5": 0.1316
+  },
+  {
+   "cell": "vol=volQ5 & mom=momQ2 & px=<$5",
+   "n": 198,
+   "unique_tickers": 123,
+   "p_touch5": 0.3434,
+   "p_touch10": 0.096,
+   "p_term5": 0.1667
+  },
+  {
+   "cell": "vol=volQ5 & dd=dd>80%",
+   "n": 1348,
+   "unique_tickers": 295,
+   "p_touch5": 0.3323,
+   "p_touch10": 0.1402,
+   "p_term5": 0.1261
+  }
+ ],
+ "cells_above_50pct": [
+  {
+   "cell": "cap=150-300M & dd=dd>80% & px=<$5",
+   "n": 262,
+   "unique_tickers": 108,
+   "p_touch5": 0.5534,
+   "p_touch10": 0.271,
+   "p_term5": 0.2557
+  }
+ ],
+ "cells_above_25pct": 45
+}

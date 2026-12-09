@@ -1,0 +1,2669 @@
+{
+  "summary": "Multi-lens discovery of new 5-10x candidates beyond the Stage-1 screen, then one skeptic quick-screen per promising candidate",
+  "agentCount": 26,
+  "logs": [
+    "Discovery lenses returned: quant_leftovers=6, special_situations=1, microcap_inflection=2, power_grid_nuclear=5, ai_infra_semis=5, defense_space=5, healthcare_launch=5, insider_founder=5, international_sec=3, fallen_growth_ipos=5",
+    "Unique new candidates: 40; skeptic-screening top 16; not screened (lower quick P5): ADV(0.08), ELMT(0.08), BKSY(0.08), SNDX(0.08), CTEV(0.08), STUB(0.08), TROX(0.08), HIMS(0.08), ATLC(0.07), SMR(0.07), ICHR(0.07), AXTI(0.07), ABEO(0.07), GAU(0.07), ODD(0.07), LIME(0.07), SEDG(0.06), LEU(0.06), POET(0.06), YSS(0.06), DCTH(0.06), MNTN(0.06), SATL(0.05), GILT(0.05)",
+    "[skeptic:FUN] failed: You've hit your 5-hour limit · resets 9:10pm (UTC)",
+    "[skeptic:UCTT] failed: You've hit your 5-hour limit · resets 9:10pm (UTC)",
+    "[skeptic:OSS] failed: You've hit your 5-hour limit · resets 9:10pm (UTC)",
+    "[skeptic:BW] failed: You've hit your 5-hour limit · resets 9:10pm (UTC)",
+    "[skeptic:PGEN] failed: You've hit your 5-hour limit · resets 9:10pm (UTC)",
+    "[skeptic:RH] failed: You've hit your 5-hour limit · resets 9:10pm (UTC)",
+    "[skeptic:FLNC] failed: You've hit your 5-hour limit · resets 9:10pm (UTC)",
+    "Skeptic results: AAOI reject p=0.12 | UPST reject p=0.11 | MRAM reject p=0.1 | GLXY reject p=0.1 | INOD reject p=0.1 | APPS reject p=0.09 | NNE reject p=0.09 | QVCG reject p=0.08 | URGN reject p=0.07"
+  ],
+  "result": {
+    "lenses": [
+      {
+        "lens": "quant_leftovers",
+        "n": 6,
+        "rejected": [
+          {
+            "ticker": "ENVA",
+            "reason": "Lender metrics: P5 ~5%. Q3-26 adj EPS $4.48 (+33%), receivables +30% to $5.9B, NCO 8.1%, P/B ~2.6x, P/TBV ~3.2x, ROE ~27%. The Grasshopper bank deal was withdrawn 2026-09-14. 5x needs a ~$20B mkt cap: ~31%/yr EPS growth for 5 more years plus a re-rating."
+          },
+          {
+            "ticker": "EZPW",
+            "reason": "Lender metrics: P5 ~3%. FY26 EPS $2.07 (P/E ~12x), P/B 1.28x, ROE ~15%, pawn loans +31%. 5x needs a $7.6B mkt cap: ~35%/yr EPS growth plus a re-rating."
+          },
+          {
+            "ticker": "WHR",
+            "reason": "P5 ~4%. Dividend suspended and 2026 EPS guide halved (May 2026); TTM FCF -$92M; net debt ~$5.75B; shares +16% after an equity raise. The $115 target needs ~$1.9B EBITDA at 7x vs ~$810M TTM."
+          },
+          {
+            "ticker": "COLL",
+            "reason": "P5 ~5%. EV ~$1.7B, ~3.7x 2026 adj EBITDA guide ($445-470M), but the pain portfolio is eroding and 5x needs ~10x EBITDA on a declining opioid-heavy base."
+          },
+          {
+            "ticker": "LOVE",
+            "reason": "P5 ~5%. H1-FY27 adj EBITDA -$11.8M, comps -1.9%, flat revenue; net cash but no growth engine."
+          },
+          {
+            "ticker": "MXL",
+            "reason": "P5 ~4%. Already 4.3x off its 24m low; 5x is a $19.5B mkt cap vs $661M TTM revenue."
+          },
+          {
+            "ticker": "IESC",
+            "reason": "P5 ~2%. $7.3B cap would need $36.7B; already +415% in 3 years."
+          },
+          {
+            "ticker": "CLMT",
+            "reason": "P5 ~3%. Negative equity, $2.36B debt, negative TTM op margin; 5x is a $13B mkt cap."
+          },
+          {
+            "ticker": "OLN",
+            "reason": "P5 ~3%. Trough chlor-alkali; the $81 target is above the 10y high of $59.8; $3.4B debt."
+          },
+          {
+            "ticker": "ALK",
+            "reason": "P5 ~2%. 5x is a $19.6B mkt cap; op margin -0.8%."
+          },
+          {
+            "ticker": "DNOW",
+            "reason": "P5 ~1%. Revenue doubled via merger (share CAGR +19%); 1.6% op margin; 5x is a $12.4B mkt cap."
+          },
+          {
+            "ticker": "HLIT",
+            "reason": "P5 ~2%. 5x is a $5.7B mkt cap (~11x sales); 10y high $18.4 vs a $53 target."
+          },
+          {
+            "ticker": "JILL",
+            "reason": "P5 ~3%. Flat revenue; the $72 target is above the 10y high of $57."
+          },
+          {
+            "ticker": "ASTH",
+            "reason": "P5 ~2%. The $146 target is above the ATH of $119."
+          },
+          {
+            "ticker": "DXC",
+            "reason": "P5 ~2%. Revenue -4%/yr; 5x is an $11.7B mkt cap."
+          },
+          {
+            "ticker": "WU",
+            "reason": "P5 <1%. The $31 target is far above the 10y high of $17.2; revenue declining."
+          },
+          {
+            "ticker": "RES",
+            "reason": "P5 ~1%. The $28.5 target is above the 10y high of $23."
+          },
+          {
+            "ticker": "WGO",
+            "reason": "P5 ~1%. Latest-quarter revenue -17%; the $141 target is above the ATH of $76."
+          },
+          {
+            "ticker": "SLVM",
+            "reason": "P5 ~1%. The $184 target is above the high of $88.5; low vol."
+          },
+          {
+            "ticker": "NX",
+            "reason": "P5 ~1%. The $90 target is above the ATH of $37."
+          },
+          {
+            "ticker": "ABG",
+            "reason": "P5 <1%. The $1,005 target is an $18B mkt cap; revenue -8%."
+          },
+          {
+            "ticker": "LEGH",
+            "reason": "P5 ~1%. Near its ATH; a 5x mkt cap of $3.4B vs $209M revenue."
+          }
+        ]
+      },
+      {
+        "lens": "special_situations",
+        "n": 1,
+        "rejected": [
+          {
+            "ticker": "WOLF",
+            "reason": "Post-reorg (Sep-2025), cap ~$1.01B; gross profit negative every quarter (-$34M on $155M revenue Q1 FY27), revenue -21% YoY, op cash flow -$84M/qtr, cash $411M vs LTD $1.68B; P5 about base rate (~6%)"
+          },
+          {
+            "ticker": "ANGI",
+            "reason": "IAC spin Mar-2025, cap $199M; revenue -8.9%, Q2-26 impairment op loss -$234M, cash down from $416M to $203M; AI-search disruption of lead-gen"
+          },
+          {
+            "ticker": "ADIG",
+            "reason": "Resideo spin Aug-2026, cap $701M; Q3-26 op loss -$634M (impairment), op margin ~2-3% pre-impairment, debt $1.245B; 5x needs ~16x EBITDA"
+          },
+          {
+            "ticker": "NVRI",
+            "reason": "New Enviri (post Clean Earth sale), cap $693M; 2026 guidance HE adj. EBITDA $180-184M, Rail negative; EV ~6x, capital intensive; 2-3x at best"
+          },
+          {
+            "ticker": "STRZ",
+            "reason": "Lionsgate separation May-2025, cap $430M; debt $808M, flat revenue, op margin -9%"
+          },
+          {
+            "ticker": "ABUS",
+            "reason": "Dutch tender after Moderna settlement (Arbutus got ~$178M of the $950M upfront); cap $650M vs cash $337M; residual value is a Pfizer/BioNTech litigation binary"
+          },
+          {
+            "ticker": "RHLD",
+            "reason": "CompoSecure spin; $1.31B cap for a management-fee/control platform already richly valued"
+          },
+          {
+            "ticker": "MFP",
+            "reason": "Middleby spin Jul-2026, cap $2.06B, fairly valued grower; 5x means a $10B cap"
+          },
+          {
+            "ticker": "VSNT",
+            "reason": "Comcast cable-network spin, cap $4.84B, revenue -4%; at the size ceiling"
+          },
+          {
+            "ticker": "GLIBA",
+            "reason": "GCI Liberty spin, $1.06B telecom holdco; discount-closing upside only"
+          },
+          {
+            "ticker": "THRM",
+            "reason": "Modine PT RMT Oct-2026, $1.43B auto supplier, op margin 7%"
+          },
+          {
+            "ticker": "SCHL",
+            "reason": "Dutch tender Apr-2026; revenue -3.9%, op margin 3%; capital return, not a 5x"
+          },
+          {
+            "ticker": "YEXT",
+            "reason": "Dutch tender Feb-2026; flat revenue, $798M cap"
+          },
+          {
+            "ticker": "HCKT",
+            "reason": "Dutch tender Dec-2025; revenue -4.5%"
+          },
+          {
+            "ticker": "EXFY",
+            "reason": "Dutch tender May-2026; revenue -5.8%, negative margin"
+          },
+          {
+            "ticker": "UTMD",
+            "reason": "Tender Oct-2026; revenue -12%, $198M cap"
+          },
+          {
+            "ticker": "SEER",
+            "reason": "Dutch tender Nov-2026, activist lost proxy fight; cap $112M < cash $156M but revenue $14M, op margin -470%"
+          },
+          {
+            "ticker": "GDEV",
+            "reason": "Cyprus-domiciled; revenue -22%"
+          },
+          {
+            "ticker": "MAGN",
+            "reason": "Spin Nov-2024 (outside 24-month window); highly levered, gross margin 12%"
+          },
+          {
+            "ticker": "SEG",
+            "reason": "Spin Jul-2024 (outside window); op margin -70%"
+          },
+          {
+            "ticker": "OCTV",
+            "reason": "Hexagon spin; cap $5.86B above range"
+          },
+          {
+            "ticker": "MBGL",
+            "reason": "S&P Global spin; cap $7.28B above range"
+          },
+          {
+            "ticker": "CON",
+            "reason": "Cap $5.56B above range"
+          },
+          {
+            "ticker": "TRAX",
+            "reason": "Pre-revenue biotech spin (hard exclusion)"
+          },
+          {
+            "ticker": "RNA",
+            "reason": "Biotech spin, binary pipeline (hard exclusion)"
+          },
+          {
+            "ticker": "WW",
+            "reason": "Post-reorg but cap $78M below $100M floor"
+          },
+          {
+            "ticker": "VRM",
+            "reason": "Post-reorg, cap $26M below floor"
+          },
+          {
+            "ticker": "XBP",
+            "reason": "Post-reorg, cap $35M below floor"
+          },
+          {
+            "ticker": "NINE",
+            "reason": "Post-reorg, cap $87M below floor"
+          },
+          {
+            "ticker": "GETY",
+            "reason": "In Chapter 11, equity ~$0.002"
+          },
+          {
+            "ticker": "TZIC",
+            "reason": "Pending spin (Form 10/A Nov-2026), no quote yet"
+          }
+        ]
+      },
+      {
+        "lens": "microcap_inflection",
+        "n": 2,
+        "rejected": [
+          {
+            "ticker": "ACOG",
+            "reason": "Approved-drug ramp is real (Q3-26 rev $7.78M, +174%) but Q3 op loss -$6.4M, cash $37.8M, ATM in place, diluted shares about 6.0M (Q2-24) to 22.0M; 5x needs about $300M sales in a generic-heavy AD market. P5 about 6%"
+          },
+          {
+            "ticker": "CXDO",
+            "reason": "+44% Q3 growth is acquisition-driven (ESI $26.2M cash + $7.4M stock); Software Solutions +2%; share CAGR 8.6%. P5 about 4%"
+          },
+          {
+            "ticker": "INTT",
+            "reason": "Q3 revenue about +34% (below 40%); cyclical semi test equipment; no 5x driver; S-3 filed 2026-11-09. P5 about 5%"
+          },
+          {
+            "ticker": "GUNN",
+            "reason": "Copper revenue nets against the Nuton-funded Stage 2 program (excess repaid to Nuton); Nuton has a 49% JV right; shares 361M to 515M (pre-30:1 consolidation) in 9M-26; going-concern financing assumption; NYSE American only since 2026-10-26"
+          },
+          {
+            "ticker": "TRX",
+            "reason": "Gold-price-driven growth; FY25 profit attributable to owners only $0.69M vs $6.57M total (large NCI); sub-$1 price; Tanzania"
+          },
+          {
+            "ticker": "VOXR",
+            "reason": "Market cap about $305M (above the cap); shares 50.0M to 69.5M in 3 years (about 11.6%/yr); gold-linked royalty growth"
+          },
+          {
+            "ticker": "AISP",
+            "reason": "Share CAGR about 16%/yr (22.85M Mar-24 to 34.44M); lumpy revenue; op losses; NI distorted by warrant marks"
+          },
+          {
+            "ticker": "AIRO",
+            "reason": "9M-26 OCF -$27.1M vs $37.8M cash (runway < 24 months); S-3 filed; very lumpy revenue"
+          },
+          {
+            "ticker": "SVCO",
+            "reason": "Q3-26 revenue -13% YoY; 9M OCF -$17.3M; repeated 424B5 raises"
+          },
+          {
+            "ticker": "DUOT",
+            "reason": "Shares 7.24M (2023) to 34.28M (2026); GM about 38%"
+          },
+          {
+            "ticker": "QUIK",
+            "reason": "GM about 37%, persistent op losses, share CAGR about 10.6%"
+          },
+          {
+            "ticker": "CPIX",
+            "reason": "Sold commercial brands to Apotex ($100M, closed 2026-07-01); now a single-asset pre-revenue NDA story (ifetroban): hard exclusion"
+          },
+          {
+            "ticker": "VTSI",
+            "reason": "Market cap $47M, below the $50M floor; volatile revenue"
+          },
+          {
+            "ticker": "SILC",
+            "reason": "GM about 30% (below the 40% requirement); op margin -10%"
+          },
+          {
+            "ticker": "KVHI",
+            "reason": "GM about 28%"
+          },
+          {
+            "ticker": "ESP",
+            "reason": "GM about 34%; backlog-driven defense power supplies, no 5x path"
+          },
+          {
+            "ticker": "CLPT",
+            "reason": "Op margin about -67%, not near breakeven"
+          },
+          {
+            "ticker": "PROF",
+            "reason": "Op margin about -145%"
+          },
+          {
+            "ticker": "GUER",
+            "reason": "3-month ADV about $0.29M, below the $0.5M minimum"
+          },
+          {
+            "ticker": "PAYS",
+            "reason": "Fits fundamentally (+43%, 20% op margin) but market cap $775M is above the lens cap"
+          },
+          {
+            "ticker": "FEIM",
+            "reason": "+70% growth but market cap $652M, above the cap"
+          },
+          {
+            "ticker": "LPTH",
+            "reason": "Market cap $419M, above the cap"
+          },
+          {
+            "ticker": "ISSC",
+            "reason": "Market cap $444M, above the cap"
+          },
+          {
+            "ticker": "BWAY",
+            "reason": "Market cap $381M, above the cap; Israel-based"
+          },
+          {
+            "ticker": "BRUN",
+            "reason": "Debt $594M vs $306M market cap"
+          },
+          {
+            "ticker": "FWDI",
+            "reason": "Crypto-treasury vehicle, not an operating inflection (same for SDEV, TONX, HSDT, DFDV)"
+          },
+          {
+            "ticker": "IMPP",
+            "reason": "Shipping; growth driven by commodity rates, outside the lens"
+          },
+          {
+            "ticker": "NNNN",
+            "reason": "3-month ADV about $0.40M; tiny recent-IPO float"
+          }
+        ]
+      },
+      {
+        "lens": "power_grid_nuclear",
+        "n": 5,
+        "rejected": [
+          {
+            "ticker": "PSIX",
+            "reason": "Cap $832M; TTM rev $674M (Q3 flat YoY), TTM operating income $100M, ~7x Q3-annualised NI, but 5x ($180) is 1.7x the 52-week high ($106.50); Weichai-controlled, CFO resigned Nov-2026, class action. P5 ~5% (base rate)"
+          },
+          {
+            "ticker": "AMSC",
+            "reason": "Cap $1.21B; TTM rev $349M (+43% Q3), operating margin ~5%; 5x = $125 vs 52-week high $60.18; needs ~3x revenue at 15% OM. P5 ~4%"
+          },
+          {
+            "ticker": "ACCV",
+            "reason": "Broken IPO (Oct-2026 at $18, now $11.10); 225M shares = $2.50B cap plus $665M term debt; 5x needs $12.5B equity. P5 ~4%"
+          },
+          {
+            "ticker": "LTBR",
+            "reason": "Below $150M floor (cap $125.6M). Notable: trades at 0.54x net cash ($6.01/sh vs $3.24), burn ~$18M/yr, 5x target below 52-week high; no forcing event or insider buying. Would be ~9% P5 if size were waived"
+          },
+          {
+            "ticker": "OKLO",
+            "reason": "Cap $3.83B, pre-revenue; 5x needs ~$19B. P5 ~5%"
+          },
+          {
+            "ticker": "XE",
+            "reason": "X-Energy cap $3.10B; 9M revenue $164M with operating loss -$280M; 5x needs $15.5B. P5 ~4%"
+          },
+          {
+            "ticker": "EOSE",
+            "reason": "Debt $687M vs cash $271M, GM -72%, FCF -$371M, share CAGR 32%; survival risk dominates"
+          },
+          {
+            "ticker": "FRMI",
+            "reason": "Fermi: pre-revenue power campus with ~$1.0B debt; 5x needs ~$7B. Below base"
+          },
+          {
+            "ticker": "IMSR",
+            "reason": "Cap $288M at ~1.0x cash; pre-revenue IMSR developer; rising burn. P5 ~6%"
+          },
+          {
+            "ticker": "FCEL",
+            "reason": "Cap $712M vs cash $658M; revenue -29%, GM -32%; history of reverse splits. P5 ~4%"
+          },
+          {
+            "ticker": "MTRX",
+            "reason": "EV ~$40M (cash $182M) on $881M revenue, but only one positive operating quarter; 5x ($39.65) is above its 2014 peak. P5 ~4%"
+          },
+          {
+            "ticker": "HNRG",
+            "reason": "Merchant coal plant; debt jumped to $526M (9/26), operating losses in 2026; capacity deal pending IURC. P5 ~4%"
+          },
+          {
+            "ticker": "ASPI",
+            "reason": "Share CAGR 47%, operating margin -351%; 5x needs $2.2B. P5 ~5%"
+          },
+          {
+            "ticker": "UUUU",
+            "reason": "Uranium/rare-earth miner (upstream of lens), cap $1.49B; 5x needs $7.5B. P5 ~4% (UEC, DNN similar)"
+          },
+          {
+            "ticker": "NWCL",
+            "reason": "newcleo (UK) pre-commercial lead-cooled SMR, operating margin -375%; FISN/GFUZ/NKLR similar pre-revenue (NKLR below floor)"
+          },
+          {
+            "ticker": "AGX",
+            "reason": "$4.3B cap; 5x needs $21.5B despite +64% growth. P5 ~2% (MYRG, CECO, AZZ, ENS, MIR similar at $3.2-4.9B)"
+          },
+          {
+            "ticker": "GHM",
+            "reason": "Profitable, low growth (+5.7%), forward P/E 34. P5 ~2% (PLPC, WLDN, LMB, ESOA, ULBI, KE similar)"
+          },
+          {
+            "ticker": "POWL",
+            "reason": "Cap $6.03B, above $5B lens cap (also VICR $6.19B, IESC $7.35B, SEI ~$6.7B, BE $57B)"
+          },
+          {
+            "ticker": "ATKR",
+            "reason": "Last trade 2026-10-16 at $94.96; apparently delisted after acquisition (THR also returns no price data)"
+          },
+          {
+            "ticker": "HMDPF",
+            "reason": "Hammond Power trades OTC Pink in the US, so excluded"
+          },
+          {
+            "ticker": "FOIL",
+            "reason": "China-domiciled issuer, so excluded"
+          },
+          {
+            "ticker": "FRVO",
+            "reason": "Fervo: $3.7B pre-revenue geothermal; 5x needs $18.5B"
+          }
+        ]
+      },
+      {
+        "lens": "ai_infra_semis",
+        "n": 5,
+        "rejected": [
+          {
+            "ticker": "MXL",
+            "reason": "$3.92B cap; 5x=$19.6B needs ~5x TTM revenue ($660M); TTM OM -0.9%; P~5%"
+          },
+          {
+            "ticker": "UCTT",
+            "reason": "$1.68B; 5x=$175 is above the 2026 high; GM 16%, debt $635M; P~5%"
+          },
+          {
+            "ticker": "AEHR",
+            "reason": "$1.47B cap on $72M TTM revenue; 5x=$7.4B needs ~$600M+ revenue; P~5%"
+          },
+          {
+            "ticker": "NVTS",
+            "reason": "$1.91B cap on ~$40M TTM revenue, TTM OI -$131M; 800V story already priced; P~4%"
+          },
+          {
+            "ticker": "COHU",
+            "reason": "$1.92B, TTM OM -2.4%; 5x=$9.6B implausible; P~4%"
+          },
+          {
+            "ticker": "PSIX",
+            "reason": "Cheap (~8x EV/EBIT) but revenue flat; 5x=$180 far above the all-time high ($115); Weichai-controlled; P~5%"
+          },
+          {
+            "ticker": "PENG",
+            "reason": "$2.42B; 5x=$12B needs hyperscale-size business; P~4%"
+          },
+          {
+            "ticker": "AOSL",
+            "reason": "Revenue flat ~$170-180M/q, op losses 5 straight quarters; P~4%"
+          },
+          {
+            "ticker": "WOLF",
+            "reason": "Post-reorg equity; revenue -21%, GM -26%; P~5%"
+          },
+          {
+            "ticker": "POWI/DIOD/VSH/BELFB/ALNT/CTS/KN/ROG",
+            "reason": "$1.4-3.7B caps, low-moderate growth, vol 60-75%; 5x math fails; P<=3%"
+          },
+          {
+            "ticker": "CAMT/ACLS/VECO",
+            "reason": "$2.3-4.0B caps; 5x math fails; P<=3%"
+          },
+          {
+            "ticker": "ACMR",
+            "reason": "Main operations in mainland China (ACM Shanghai); fails the China screen in spirit"
+          },
+          {
+            "ticker": "ASYS",
+            "reason": "$202M; revenue ~$22M/q (+14%), thin OI; P~4%"
+          },
+          {
+            "ticker": "INTT",
+            "reason": "$149M (band edge); revenue $35M/q, thin margin; P~4%"
+          },
+          {
+            "ticker": "AIP",
+            "reason": "$906M; TTM OI -$43M; 5x=$4.5B; P~4%"
+          },
+          {
+            "ticker": "SILC",
+            "reason": "$249M Israeli 20-F filer, OM -10%; P~4%"
+          },
+          {
+            "ticker": "QUIK/OPTX/GSIT",
+            "reason": "Sub-$300M, tiny revenue ($5-9M/q), losses or breakeven; P~3-4%"
+          },
+          {
+            "ticker": "CLFD",
+            "reason": "Revenue -4%; P~2%"
+          },
+          {
+            "ticker": "LPTH",
+            "reason": "Mostly defense IR optics, not AI-DC (out of lens); P~5%"
+          },
+          {
+            "ticker": "MEI",
+            "reason": "Auto decline, $310M debt, OI ~0; DC power only a sub-segment; P~4%"
+          },
+          {
+            "ticker": "AMSC/LMB/CECO/AGX/PLPC",
+            "reason": "Grid/MEP/construction; 5x math fails; P<=3%"
+          },
+          {
+            "ticker": "PLAB",
+            "reason": "Net cash ~$673M vs $1.15B cap but revenue flat; P~2%"
+          },
+          {
+            "ticker": "SKYT",
+            "reason": "Acquired by IonQ (closed 2026-07-31); no longer trades"
+          },
+          {
+            "ticker": "TSSI/ALMU/SODI",
+            "reason": "Below the $150M band ($132M/$103M/$72M)"
+          },
+          {
+            "ticker": "LWLG",
+            "reason": "Pre-revenue (hard exclusion)"
+          },
+          {
+            "ticker": "APLD/WULF/CIFR/IREN",
+            "reason": "AI-DC developers outside the supply-chain lens; heavy leverage (APLD ~$6.5B debt, CIFR LT debt $5.45B, WULF $3.06B); deeply negative OI; P~6-8%"
+          },
+          {
+            "ticker": "SMCI/VICR/AAON/FORM/TTMI/AMKR/SITM/SMTC/LITE/COHR/CIEN/CRDO/ALAB/FN/MOD/POWL/IESC/VIAV",
+            "reason": "Above the $5B cap band on 2026-12-09"
+          },
+          {
+            "ticker": "FOIL/DQ/SIMO",
+            "reason": "China/HK-domiciled per yfinance: hard exclusion"
+          }
+        ]
+      },
+      {
+        "lens": "defense_space",
+        "n": 5,
+        "rejected": [
+          {
+            "ticker": "AVEX",
+            "reason": "Best drone operator (FY26 guide $820-840M revenue, $128-132M adj. EBITDA), but the full Up-C count is 69.2M Class A + 57.6M Class B, so cap is $2.10B (yfinance shows $1.15B). That is ~17x EV/EBITDA; 5x needs $10.5B. P5 ~4%"
+          },
+          {
+            "ticker": "RCAT",
+            "reason": "Q3 GP $0.07M on $11.8M revenue; operating loss -$43M per quarter; 9M OCF -$157M vs $243M cash; FY guidance withdrawn; lost Gauntlet II. Dilution near-certain; P5 ~5%"
+          },
+          {
+            "ticker": "UMAC",
+            "reason": "$577M cap on ~$55M run-rate revenue with operating losses; shares 16.8M to 51.9M since Mar-25"
+          },
+          {
+            "ticker": "ONDS",
+            "reason": "Shares 77M to 571M in under 2 years; Q3 operating loss -$190M; $2.3B cap"
+          },
+          {
+            "ticker": "SPIR",
+            "reason": "Operating loss ~-$20M per quarter on ~$18M revenue; shrinking revenue base; insider 144 sales"
+          },
+          {
+            "ticker": "LUNR",
+            "reason": "$1.8B cap; 5x = $9B; ongoing operating losses and $337M debt"
+          },
+          {
+            "ticker": "RDW",
+            "reason": "Shares 75.6M to 250.2M since Mar-25; $1.7B cap; persistent losses"
+          },
+          {
+            "ticker": "PL",
+            "reason": "$4.1B cap; 5x = $20B+"
+          },
+          {
+            "ticker": "FLY",
+            "reason": "$3.6B cap; operating loss ~-$100M per quarter"
+          },
+          {
+            "ticker": "VOYG",
+            "reason": "$1.3B cap; $841M converts; operating loss -$62M per quarter"
+          },
+          {
+            "ticker": "HAWK",
+            "reason": "$1.9B cap; 5x = $9.5B on ~$195M revenue"
+          },
+          {
+            "ticker": "KRMN",
+            "reason": "$4.5B cap with ~$1.0B debt; 5x = $22.6B"
+          },
+          {
+            "ticker": "LYNX",
+            "reason": "2026 PE roll-up IPO, $1.64B cap with leverage; 5x = $8.2B"
+          },
+          {
+            "ticker": "AADX",
+            "reason": "$1.53B cap, ~$400M debt, Q2 operating loss -$96M; 5x = $7.7B"
+          },
+          {
+            "ticker": "BETA",
+            "reason": "eVTOL, $4.3B cap, operating loss ~10x revenue; outside lens"
+          },
+          {
+            "ticker": "XTND",
+            "reason": "Q3 operating loss -$35M on $15M revenue; $782M cap"
+          },
+          {
+            "ticker": "PUSA",
+            "reason": "Golf-course company merged into drones; shares 27M to 171M in Nov-26; quasi-shell"
+          },
+          {
+            "ticker": "QSPC",
+            "reason": "Pre-revenue (excluded)"
+          },
+          {
+            "ticker": "ELRY",
+            "reason": "Pre-revenue (excluded)"
+          },
+          {
+            "ticker": "SPCE",
+            "reason": "~$0.4M quarterly revenue, -$60M per quarter operating loss, 4x share count since Feb-25, $216M debt"
+          },
+          {
+            "ticker": "AMRO",
+            "reason": "Cash $5M vs debt $23M, negative gross margin; distress"
+          },
+          {
+            "ticker": "TSAT",
+            "reason": "$4.1B debt vs $2.4B cap; levered option on Lightspeed"
+          },
+          {
+            "ticker": "NPK",
+            "reason": "Munitions compounder, $1.1B cap; 5x needs $5.6B; P5 <=2%"
+          },
+          {
+            "ticker": "MPTI",
+            "reason": "Small defense-electronics compounder; no plausible 5x path"
+          },
+          {
+            "ticker": "FEIM",
+            "reason": "Defense-electronics compounder at $662M; 5x implausible"
+          },
+          {
+            "ticker": "KOPN",
+            "reason": "$524M cap on ~$50M revenue with losses"
+          },
+          {
+            "ticker": "KTOS",
+            "reason": "$6.0B cap, above the $5B lens ceiling"
+          },
+          {
+            "ticker": "AVAV",
+            "reason": "$7.0B cap, above the ceiling"
+          },
+          {
+            "ticker": "ASTS",
+            "reason": "$10.5B cap, above the ceiling"
+          },
+          {
+            "ticker": "MRCY",
+            "reason": "$5.4B cap, above the ceiling"
+          },
+          {
+            "ticker": "DPC",
+            "reason": "UK aero-engine castings, $5.0B cap; outside lens and ceiling"
+          },
+          {
+            "ticker": "SWMR",
+            "reason": "$128M cap, below the $150M floor; ~$0.3M revenue"
+          },
+          {
+            "ticker": "FBDT",
+            "reason": "$47M cap, below the floor; negative gross margin"
+          },
+          {
+            "ticker": "CMTL",
+            "reason": "$29M cap; selling its satcom unit to Gilat; distressed"
+          },
+          {
+            "ticker": "BBAI",
+            "reason": "Q3 operating loss -$100M; shares 289M to 481M"
+          },
+          {
+            "ticker": "SIDU",
+            "reason": "$97M cap, below the floor"
+          },
+          {
+            "ticker": "AIRO",
+            "reason": "$107M cap, below the floor"
+          },
+          {
+            "ticker": "DPRO",
+            "reason": "$96M cap, below the floor"
+          }
+        ]
+      },
+      {
+        "lens": "healthcare_launch",
+        "n": 5,
+        "rejected": [
+          {
+            "ticker": "ZVRA",
+            "reason": "Profitable, EV about $360M, but MIPLYFFA enrollments slowing (13 in Q3), EU MAA negative/re-exam, celiprolol Phase 3 has only 4 events; P5 ~4%"
+          },
+          {
+            "ticker": "AGIO",
+            "reason": "5x needs about $9.8B; Q3 op loss -$77M; SCD PDUFA 2027-02-01 is binary-ish; P5 ~5%"
+          },
+          {
+            "ticker": "ETON",
+            "reason": "Rare-disease roll-up rather than a launch; already +282% in 12 months; 5x needs about $9B"
+          },
+          {
+            "ticker": "IOVA",
+            "reason": "Cap $3.2B, so 5x needs $16B; 21.9%/yr share CAGR"
+          },
+          {
+            "ticker": "NUVB",
+            "reason": "IBTROZI only $27.5M in Q3 (ROS1 niche); 5x needs about $9.2B"
+          },
+          {
+            "ticker": "GERN",
+            "reason": "IMpactMF Phase 3 discontinued 2026-10-28; RYTELO growth +5% QoQ"
+          },
+          {
+            "ticker": "ARDX",
+            "reason": "Outside launch window; IBSRELA guide cut Aug-26, XPHOZAH Medicare loss, 20% RIF 2026-12-01"
+          },
+          {
+            "ticker": "VSTM",
+            "reason": "Shares 87.8M to 126.0M in 2026; Q3 revenue fell to $24.0M from $40.1M; op loss -$75M"
+          },
+          {
+            "ticker": "KURA",
+            "reason": "KOMZIFTI only $13.9M in Q3; heavy burn; frontline readout years away"
+          },
+          {
+            "ticker": "OMER",
+            "reason": "YARTEMLEA $35.9M in Q3, EU negative; 5x needs $5.6B for the TA-TMA niche"
+          },
+          {
+            "ticker": "AUTL",
+            "reason": "Q3 revenue fell QoQ ($45.7M to $41.2M); op loss -$43.5M/qtr; runway < 2 years"
+          },
+          {
+            "ticker": "VERA",
+            "reason": "Launch just begun ($10.3M Q3) with -$96M/qtr op loss; needs financing; cap $2.2B"
+          },
+          {
+            "ticker": "SPRY",
+            "reason": "neffy ramp vs -$34M/qtr op loss; $138M cash vs $122M debt; runway < 24 months"
+          },
+          {
+            "ticker": "SENS",
+            "reason": "-$32M/qtr op loss vs $126M cash and $54M debt; runway about 1 year"
+          },
+          {
+            "ticker": "PROF",
+            "reason": "Reimbursement story but $33M cash vs -$8M/qtr op loss; runway < 24 months"
+          },
+          {
+            "ticker": "ACOG",
+            "reason": "Cash $37.8M vs -$6-8M/qtr burn; runway about 18 months"
+          },
+          {
+            "ticker": "RCEL",
+            "reason": "Cash $10.5M vs $45.5M debt; already +430% off its 52w low"
+          },
+          {
+            "ticker": "FENC",
+            "reason": "Single product with about an $80M run-rate; 5x needs $2.7B; at 52w high"
+          },
+          {
+            "ticker": "TARS",
+            "reason": "Cap $3.9B, so 5x needs about $19.5B; Q3 one-off -$662M op loss and share jump"
+          },
+          {
+            "ticker": "XERS",
+            "reason": "Cap $3.4B, so 5x needs $17B"
+          },
+          {
+            "ticker": "ARQT",
+            "reason": "Cap $4.0B, so 5x needs $20B"
+          },
+          {
+            "ticker": "LQDA",
+            "reason": "Cap $5.9B, above the $5B lens ceiling"
+          },
+          {
+            "ticker": "KALV",
+            "reason": "Taken private 2026-06-11; no longer trades"
+          },
+          {
+            "ticker": "MESO",
+            "reason": "Cash $47M vs $127M debt (Jun-26); runway concern"
+          },
+          {
+            "ticker": "FRNM",
+            "reason": "Q3-26 profit spike is largely one-off, not a launch ramp"
+          },
+          {
+            "ticker": "MOBI",
+            "reason": "Medtech launch at about -130% op margin; recent IPO; 5x needs 10x+ revenue"
+          },
+          {
+            "ticker": "VVVV",
+            "reason": "Op margin -69%, cash $29M vs debt $86M; recent IPO"
+          },
+          {
+            "ticker": "CARL",
+            "reason": "Op margin -59%; 5x math needs 10x+ revenue"
+          },
+          {
+            "ticker": "KMTS",
+            "reason": "Op margin -134%; cap $1.7B"
+          },
+          {
+            "ticker": "CBLL",
+            "reason": "Op margin -70%; cap $1.15B at 52w high"
+          },
+          {
+            "ticker": "BBNX",
+            "reason": "Op margin -73%; growth slowing to 30%"
+          },
+          {
+            "ticker": "INSP",
+            "reason": "Revenue -8% YoY; no positive coverage inflection"
+          },
+          {
+            "ticker": "NVCR",
+            "reason": "5x needs $7.2B; growth 16%, losses"
+          },
+          {
+            "ticker": "TNXP",
+            "reason": "Cap $56M, below $150M floor; burn -$55M/qtr"
+          },
+          {
+            "ticker": "LENZ",
+            "reason": "Cap $83M, below floor after launch collapse"
+          },
+          {
+            "ticker": "MIST",
+            "reason": "Cap $46M, below floor"
+          },
+          {
+            "ticker": "CVRX",
+            "reason": "Cap $16M after collapse, below floor"
+          },
+          {
+            "ticker": "NYXH",
+            "reason": "Cap $80M after collapse, below floor"
+          },
+          {
+            "ticker": "AQST",
+            "reason": "Revenue -41% YoY; no verified launch ramp"
+          }
+        ]
+      },
+      {
+        "lens": "insider_founder",
+        "n": 5,
+        "rejected": [
+          {
+            "ticker": "VISN",
+            "reason": "Cheap (EV/EBITDA ~2.7x after the $1.50 distribution; 4 insiders bought $1.25M), but not depressed on an adjusted basis (already ~9x off its Apr-2025 low). 5x needs ~20x FY26 EBITDA guide; Aurora revenue -5.4%. P5 ~5%"
+          },
+          {
+            "ticker": "OPTU",
+            "reason": "10% holder Subin bought ~$6M at $0.51-0.85, but $27B debt vs $2.8B EBITDA; equity stub with restructuring/LME risk. P5 ~7%"
+          },
+          {
+            "ticker": "TROX",
+            "reason": "Insider buys tiny ($0.32M); creditor groups hired restructuring advisers (WSJ 2026-11-17); 10.5x net leverage. P5 ~6%"
+          },
+          {
+            "ticker": "BORR",
+            "reason": "Troim bought >$100M, but 5x = $21.35 vs 24m high $6.61; debt $2.49B; revenue -5%. P5 ~4%"
+          },
+          {
+            "ticker": "COUR",
+            "reason": "Pale Fire bought $42.8M; EV ~0.2x sales after the Udemy merger, but revenue flat pro forma and operating losses; 5x needs ~2.8x EV/sales. P5 ~5%"
+          },
+          {
+            "ticker": "ATEC",
+            "reason": "CEO bought $1.01M plus 3 insiders; 5x = $34.9 above the 24m high $22.68; operating margin -3%, debt $594M. P5 ~5%"
+          },
+          {
+            "ticker": "GLOO",
+            "reason": "4 insiders bought above the current price; operating margin -47%, cash $17.5M; dilution/survival risk. P5 ~5%"
+          },
+          {
+            "ticker": "BLND",
+            "reason": "2 insiders bought $3.5M at $1.44-1.74; now $0.757; revenue flat, operating margin -9%. P5 ~6%"
+          },
+          {
+            "ticker": "LUMN",
+            "reason": "CEO cluster ~$1.5M but 5x = $22.85 vs 24m high $11.83; debt $13.5B. P5 ~2%"
+          },
+          {
+            "ticker": "PLBY",
+            "reason": "Docler bought ~$10.3M; 5x = $6.60 far above the 24m high $2.71; debt $188M on $128M revenue. P5 ~3%"
+          },
+          {
+            "ticker": "PAMT",
+            "reason": "Moroun $31.2M single buy; trucking with operating margin -12%. P5 ~2%"
+          },
+          {
+            "ticker": "FTK",
+            "reason": "Wilks $34.3M block-like buy; 5x = $4.7B cap. P5 ~3%"
+          },
+          {
+            "ticker": "KNOP",
+            "reason": "Seglem purchases priced above the common price ($12.50-20.88 vs $10.10); not verified as open-market common buys"
+          },
+          {
+            "ticker": "LILA",
+            "reason": "Malone cluster ~$56M but telecom with $9.0B debt; 5x = $51 vs 24m high $10.30. P5 ~2%"
+          },
+          {
+            "ticker": "GSHD",
+            "reason": "Founder buying $18.5M, but 5x = $8.5B cap. P5 ~3%"
+          },
+          {
+            "ticker": "ALM",
+            "reason": "Founder-screen tungsten name, no insider buying found; already -70% from high; 5x = $10.7B. P5 ~5%"
+          },
+          {
+            "ticker": "JOBY",
+            "reason": "Founder-led eVTOL, certification-binary, near-pre-revenue exclusion"
+          },
+          {
+            "ticker": "FRMI",
+            "reason": "Pre-revenue AI power REIT (hard-exclusion spirit) despite a $6.4M insider buy"
+          },
+          {
+            "ticker": "TMC",
+            "reason": "Pre-revenue deep-sea mining"
+          },
+          {
+            "ticker": "PCT",
+            "reason": "Near-zero revenue ($13.7M), operating margin -1200%"
+          },
+          {
+            "ticker": "KDK",
+            "reason": "Revenue $9M, heavy burn"
+          },
+          {
+            "ticker": "QVCG",
+            "reason": "GoldenTree cluster; already covered by the special-situations lens (P5 0.10)"
+          },
+          {
+            "ticker": "ASPE/BRVE/ATTO/ADRX/KARD/BBTX",
+            "reason": "Code-P rows are IPO/placement allocations in single-asset biotech, not open-market buys"
+          },
+          {
+            "ticker": "WLFC",
+            "reason": "Founder owns ~53% but engine leasing with $2.55B debt; 5x = $4.65B cap. P5 ~4%"
+          },
+          {
+            "ticker": "PAYS",
+            "reason": "Founder-led and +43% growth but near its 52w high; 5x needs sustained 30%+ growth plus a premium multiple. P5 ~6%"
+          }
+        ]
+      },
+      {
+        "lens": "international_sec",
+        "n": 3,
+        "rejected": [
+          {
+            "ticker": "CNCK",
+            "reason": "Japan/Coincheck: IBKR 90d avg USD volume ~$47K, fails the $2M ADV gate; Monex ~71% holder; Q2 FY27 revenue -43%, net loss ¥4.1B. P5 would be ~9% but the stock is untradeable"
+          },
+          {
+            "ticker": "ADCT",
+            "reason": "3y share CAGR ~16% (penalty); Oct-2026 PIPE at $1.42 with 48.1M pre-funded warrants; S-4 registers up to 246.9M shares; TTM OI -$83M. P5 ~4%"
+          },
+          {
+            "ticker": "LAC",
+            "reason": "Shares 161.8M (2023) to 377.3M, ~34%/yr dilution (gate exclusion); pre-revenue; capex raised to $3.83B"
+          },
+          {
+            "ticker": "BTDR",
+            "reason": "Shares ~112M to ~276M since 2023, ~35%/yr dilution (gate exclusion); $4.7B Tydal lease; heavy ATM use; China-founder governance"
+          },
+          {
+            "ticker": "KEEL",
+            "reason": "Ex-Bitfarms redomiciled to the US 2026-04-01, outside this lens; AI-DC thesis covered by the AI lens"
+          },
+          {
+            "ticker": "BUR",
+            "reason": "Burford: financial/litigation-finance company; YPF judgment reversed 2026-03-27"
+          },
+          {
+            "ticker": "TSAT",
+            "reason": "Already rerated ~1.9x from its low to ~$2.36B; Lightspeed launches slipping to 2027; 5x needs ~$12B equity"
+          },
+          {
+            "ticker": "JMIA",
+            "reason": "Q4 guidance cut and breakeven target dropped"
+          },
+          {
+            "ticker": "SGML",
+            "reason": "Mine operations paused in Q3; at ~17% of high; operational/governance risk"
+          },
+          {
+            "ticker": "MIST",
+            "reason": "Cardamyst revenue only $1.0M in Q3; single-product launch, healthcare-lens territory"
+          },
+          {
+            "ticker": "URGN",
+            "reason": "Covered by the healthcare-launch lens"
+          },
+          {
+            "ticker": "MESO",
+            "reason": "Covered by the healthcare-launch lens"
+          },
+          {
+            "ticker": "ESTA",
+            "reason": "Covered by the healthcare-launch lens"
+          },
+          {
+            "ticker": "VVVV",
+            "reason": "Covered by the healthcare-launch lens"
+          },
+          {
+            "ticker": "TBLA",
+            "reason": "Revenue -6.9%, FCF margin 4.4%, AI-driven decline in impressions. P5 ~4%"
+          },
+          {
+            "ticker": "FVRR",
+            "reason": "Revenue -15.8%; cash $316M vs cap $273M. Value floor, not a 5x engine. P5 ~4%"
+          },
+          {
+            "ticker": "NNDM",
+            "reason": "Cash $397M vs cap $200M but burning cash; strategic review; 2x plausible, 5x not. P5 ~2%"
+          },
+          {
+            "ticker": "CDLR",
+            "reason": "Cadeler: €2.4B backlog but already ~10x EV/EBITDA; 5x math fails. P5 ~3%"
+          },
+          {
+            "ticker": "NOA",
+            "reason": "Levered; 5x would be well above its all-time high. P5 ~4%"
+          },
+          {
+            "ticker": "GLOB",
+            "reason": "5x math fails at plausible 2031 revenue x margin x multiple. P5 ~3-4%"
+          },
+          {
+            "ticker": "DLO",
+            "reason": "5x math fails at plausible 2031 revenue x margin x multiple. P5 ~3-4%"
+          },
+          {
+            "ticker": "NYAX",
+            "reason": "5x math fails. P5 ~3-4%"
+          },
+          {
+            "ticker": "KARO",
+            "reason": "5x math fails. P5 ~3-4%"
+          },
+          {
+            "ticker": "GENI",
+            "reason": "5x math fails. P5 ~3-4%"
+          },
+          {
+            "ticker": "TATT",
+            "reason": "5x math fails. P5 ~3-4%"
+          },
+          {
+            "ticker": "BWAY",
+            "reason": "5x math fails. P5 ~3-4%"
+          },
+          {
+            "ticker": "SIFY",
+            "reason": "5x math fails. P5 ~3-4%"
+          },
+          {
+            "ticker": "TGB",
+            "reason": "5x math fails; copper-price dependent. P5 ~3-4%"
+          },
+          {
+            "ticker": "BHC",
+            "reason": "5x math fails given leverage. P5 ~3-4%"
+          },
+          {
+            "ticker": "IMAX",
+            "reason": "5x math fails. P5 ~3%"
+          },
+          {
+            "ticker": "CLBT",
+            "reason": "5x math fails. P5 ~3-4%"
+          },
+          {
+            "ticker": "PICS",
+            "reason": "PicPay is a bank (hard exclusion)"
+          },
+          {
+            "ticker": "PSFE",
+            "reason": "Market cap ~$140M, below the $150M floor"
+          },
+          {
+            "ticker": "OEC",
+            "reason": "Market cap ~$146M, below the $150M floor"
+          },
+          {
+            "ticker": "DAVA",
+            "reason": "Market cap ~$72M in the data feed, below the floor"
+          },
+          {
+            "ticker": "ARQQ",
+            "reason": "Pre-revenue / token revenue"
+          },
+          {
+            "ticker": "XNDU",
+            "reason": "Pre-revenue"
+          },
+          {
+            "ticker": "CRML",
+            "reason": "Pre-revenue"
+          },
+          {
+            "ticker": "NWCL",
+            "reason": "Pre-revenue"
+          },
+          {
+            "ticker": "IQMX",
+            "reason": "Pre-revenue / token revenue"
+          },
+          {
+            "ticker": "PSQL",
+            "reason": "Pre-revenue / token revenue"
+          },
+          {
+            "ticker": "TMC",
+            "reason": "Pre-revenue"
+          },
+          {
+            "ticker": "NAK",
+            "reason": "Pre-revenue"
+          },
+          {
+            "ticker": "GRRR",
+            "reason": "Taiwan HQ governance concerns; OM -27%"
+          },
+          {
+            "ticker": "PSNY",
+            "reason": "Controlled by Chinese parent Geely (China exclusion)"
+          },
+          {
+            "ticker": "MBLY",
+            "reason": "Intel-controlled; 5x math fails at its actual size"
+          },
+          {
+            "ticker": "SCZM",
+            "reason": "Silver-price dependent. P5 ~6%, no idiosyncratic edge"
+          },
+          {
+            "ticker": "USAS",
+            "reason": "Silver-price dependent. P5 ~6%, no idiosyncratic edge"
+          },
+          {
+            "ticker": "SNDL",
+            "reason": "Cannabis; same thesis as the cannabis name already analysed"
+          },
+          {
+            "ticker": "CGC",
+            "reason": "Cannabis; same thesis as the cannabis name already analysed"
+          },
+          {
+            "ticker": "ACB",
+            "reason": "Cannabis; same thesis as the cannabis name already analysed"
+          },
+          {
+            "ticker": "HITI",
+            "reason": "Cannabis; same thesis as the cannabis name already analysed"
+          },
+          {
+            "ticker": "RZLV",
+            "reason": "Heavy losses relative to revenue"
+          },
+          {
+            "ticker": "OCS",
+            "reason": "Binary single-asset biotech (hard exclusion)"
+          },
+          {
+            "ticker": "DBVT",
+            "reason": "Binary single-asset biotech (hard exclusion)"
+          }
+        ]
+      },
+      {
+        "lens": "fallen_growth_ipos",
+        "n": 5,
+        "rejected": [
+          {
+            "ticker": "ACMR",
+            "reason": "Main operations in mainland China (fails the China screen in spirit). Look-through stake in ACM Shanghai (CNY 129.9B cap, ~$19.5B) vs ACMR's $2.7B cap is a persistent discount with no forcing event"
+          },
+          {
+            "ticker": "COUR",
+            "reason": "Net cash $775M (80% of cap), but +44% growth is from the Udemy merger, op margin -16%, share CAGR 20.6%; P5 ~4%"
+          },
+          {
+            "ticker": "OFRM",
+            "reason": "Below its $18 IPO price with +35% Q3 growth, but GM fell 600bp to 36.1%, adjusted EBITDA is negative, and the Tractor Wheels recall cut the FY26 guide to $290-300M; margins worsening"
+          },
+          {
+            "ticker": "SOUN",
+            "reason": "Revenue +48%, but a stock-funded acquisition closed 2026-09, an item 2.05 restructuring followed, SBC is 36% of revenue and OCF -$118M; fails low dilution"
+          },
+          {
+            "ticker": "RSI",
+            "reason": "Good fundamentals (+39%, 10.9% op margin, net cash), but down only 62%, share CAGR 20%, and 5x needs ~$15B"
+          },
+          {
+            "ticker": "BLLN",
+            "reason": "Trades above IPO-month levels; $4.8B cap means 5x = $24B"
+          },
+          {
+            "ticker": "VIA",
+            "reason": "Near its IPO-month price, op margin -17% flat, $3.5B cap"
+          },
+          {
+            "ticker": "LIF",
+            "reason": "Down only 63%, $3.2B cap, op margin 1.4%"
+          },
+          {
+            "ticker": "PRCT",
+            "reason": "Down 72%, but growth 18% and op margin -34%"
+          },
+          {
+            "ticker": "AMPX",
+            "reason": "+83% growth, but GM 25%, op margin -32%, share CAGR 19%/yr"
+          },
+          {
+            "ticker": "NMAX",
+            "reason": "Q3 +52% helped by midterm political ads; TTM +23%; share-count CAGR 77% (Reg A); covered by the insider lens"
+          },
+          {
+            "ticker": "IBTA",
+            "reason": "TTM revenue growth 1.6%, op margin -2.7%"
+          },
+          {
+            "ticker": "BRCB",
+            "reason": "Busted 2025 IPO but growth 26%, GM 30%, FCF -$30M, net debt; IPO price UNVERIFIED"
+          },
+          {
+            "ticker": "WYFI",
+            "reason": "Op margin -39%, $330M convertible/short-term debt, share CAGR 24%"
+          },
+          {
+            "ticker": "EQPT",
+            "reason": "2026 IPO with ~$3.9B net debt vs $4.5B cap"
+          },
+          {
+            "ticker": "ITG",
+            "reason": "2026 IPO, levered (net debt), low margins"
+          },
+          {
+            "ticker": "RMIX",
+            "reason": "De-SPAC ready-mix roll-up with net debt ~$211M"
+          },
+          {
+            "ticker": "EROC",
+            "reason": "2026 IPO, lumpy data-center bridge-power revenue (Q2 -42%, Q3 +311%); belongs to the power lens"
+          },
+          {
+            "ticker": "UMAC",
+            "reason": "GM 35%, op margin -76%, SBC 49% of revenue, repeated 424B5s"
+          },
+          {
+            "ticker": "MBLY",
+            "reason": "Down 90% with $1.35B net cash, but revenue +3%, Intel-controlled, 5x = $18B"
+          },
+          {
+            "ticker": "AI",
+            "reason": "Down 85% with large net cash, but revenue -29%"
+          },
+          {
+            "ticker": "FVRR",
+            "reason": "Net cash 87% of cap, but revenue -16%"
+          },
+          {
+            "ticker": "UPWK",
+            "reason": "Revenue -8%; not intact growth"
+          },
+          {
+            "ticker": "RXST",
+            "reason": "Down 88%, net cash 80% of cap, but revenue -19% and op margin -50%"
+          },
+          {
+            "ticker": "AIP",
+            "reason": "Op margin -46%, share CAGR 11%; covered by the ai_infra lens"
+          },
+          {
+            "ticker": "ALHC",
+            "reason": "Medicare Advantage insurer: excluded by rule"
+          },
+          {
+            "ticker": "PICS",
+            "reason": "Brazilian digital bank: bank exclusion"
+          },
+          {
+            "ticker": "BULL",
+            "reason": "Retail broker: capital-markets exclusion"
+          },
+          {
+            "ticker": "CHA",
+            "reason": "China-domiciled: hard exclusion (also PONY, WRD, ZKH, HSAI, GIBO, ZJYL)"
+          },
+          {
+            "ticker": "KDK",
+            "reason": "Pre-scale autonomous trucking with deep losses (also SERV, XNDU, GLOO, PSQL)"
+          }
+        ]
+      }
+    ],
+    "screened": [
+      {
+        "candidate": {
+          "ticker": "AAOI",
+          "name": "Applied Optoelectronics, Inc.",
+          "exchange": "NASDAQ",
+          "country": "US (Delaware; HQ Sugar Land TX)",
+          "archetype_or_situation": "Hyper-growth 800G/1.6T transceiver supplier, 84% below its May-2026 high after the Nov-2026 AI-hardware crash",
+          "price": 36.16,
+          "price_source_ts": "IBKR conid 135423662 last 36.16 (bid 36.11/ask 36.18), 2026-12-09 18:42:25 UTC",
+          "market_cap_musd": 3282,
+          "ttm_revenue_musd": 747.2,
+          "rev_growth_yoy": 0.772,
+          "gross_margin": 0.288,
+          "op_margin": -0.068,
+          "net_cash_musd": 380,
+          "share_cagr_3y": 0.368,
+          "catalyst": "Q4-26 guide: revenue $385-420M (+187-213% YoY), non-GAAP EPS $0.48-0.63 on ~96M shares. Report expected ~late Feb 2027 (date UNVERIFIED). Capacity >500k 800G/1.6T units/mo by YE-2026 and >1M/mo by YE-2027. Multi-year Tier-1 hyperscaler agreement. Amazon warrant vests with $4B of purchases.",
+          "catalyst_date": "Q4-26 results ~late Feb 2027 (UNVERIFIED date); capacity milestones YE-2026 / YE-2027",
+          "five_x_math": "5x = $180.80. Diluted shares ~120M by 2030-31 (90.8M + ~13-15M from the $550M ATM + 7.9M Amazon warrant + 2.9M converts + SBC), so 5x market cap ~$21.7B. At 25x P/E that needs ~$870M NI. At the Q4-guide ~13% non-GAAP net margin, that is ~$6.7B revenue, about 4x the Q4-26 annualized run-rate of $1.54-1.68B. The planned capacity doubling gets about halfway; a further doubling plus stable pricing is needed. Alternative path is a renewed AI-optics mania: the market paid ~$16-17B in May-2026 on a ~$600M revenue run-rate. Plausibility: revenue low-moderate, margin plausible, multiple moderate, dilution near-certain.",
+          "p5_touch_quick": 0.15,
+          "evidence_vs_base_rate": "Base 6% -> survivor-biased bucket (cap>$1B, vol>100%, <30% of 12m high) 20.8% x0.6 haircut = 12.5% -> x1.4 for verified fundamental momentum (Q4 guide nearly triples revenue YoY, GAAP profitable Q3, ~16x run-rate non-GAAP EPS, 5x target below the price paid 7 months ago) = 17.5% -> x0.85 for the $550M ATM, 37%/yr dilution, ~29% GM vs Chinese scale competitors, delayed US build-out, post-midterm AI-capex risk = ~15%. Cross-check: GBM touch at 6% drift and 80-100% average vol = 17-19% (upper bound). P10 ~5%. Nowhere near 50%.",
+          "red_flags": [
+            "$550M ATM filed 2026-11-17 (~15% of market cap); 3y share CAGR +36.8%/yr",
+            "Amazon warrant 7.95M sh @ $23.70 and $124.9M converts @ $43.31 add dilution",
+            "Thin ~28-31% gross margin in a commodity-like transceiver market vs scaled Chinese competitors",
+            "Customer concentration (hyperscalers; Digicomm 56.7% of A/R)",
+            "China/Taiwan manufacturing and bank lines; 2027 US expansion delayed by power/construction",
+            "Precedent: -92% in 2017-19 after losing a hyperscaler; B. Riley Sell downgrade Nov-2026"
+          ],
+          "sources": [
+            "IBKR snapshot conid 135423662, 2026-12-09 18:42:25 UTC",
+            "SEC 8-K Ex.99.1 2026-11-05 (acc 0001683168-26-008351): Q3-26 results, Q4-26 guide, capacity",
+            "SEC 10-Q 2026-11-05 (acc 0001437749-26-035282): cash $605.4M, debt, converts, Amazon warrant, Digicomm concentration",
+            "SEC 424B5 2026-11-17 (acc 0001104659-26-129051): $550M ATM, NTBV $24.89/sh",
+            "SEC 8-K 2026-11-12 (acc 0001683168-26-008616): Houston campus purchase $102.25M",
+            "SEC XBRL companyfacts CIK 1158114 (quarterly revenue/GP/OI; dei shares 2023-11-06 35.54M -> 2026-11-02 90.77M)",
+            "yfinance history 2026-12-09 (52w high $223.10)",
+            "https://www.trefis.com/articles/626131/how-far-could-applied-optoelectronics-stock-fall/2026-11-18",
+            "https://seekingalpha.com/news/4518317-applied-optoelectronics-stock-tanks-amid-soft-datacenter-revenue-weak-q4-outlook"
+          ],
+          "lenses": [
+            "ai_infra_semis"
+          ]
+        },
+        "skeptic": {
+          "ticker": "AAOI",
+          "file_written": "/home/user/git_day_2/10x_research_run/06_search/skeptic_AAOI.md",
+          "verdict": "reject",
+          "p5_touch_skeptic": 0.12,
+          "verified_numbers": "- **Price:** $35.89 last (bid 35.80 / ask 35.97); 30d HV 154%, IV 115%; 52w intraday high $233.67. Source: IBKR conid 135423662, 2026-12-09.\n- **Price path:** closing high $223.10 on 2026-05-13; Jan-26 month-end close $43.61; now 16% of the closing high; 1y realized vol 143%. Source: yfinance, 2026-12-09.\n- **Shares:** 90,771,506 outstanding at 2026-11-16 (424B5, 2026-11-17, acc 0001104659-26-129051).\n- **Dilutive claims:** RSU 0.924M; PSU 0.592M; 2030 converts 2.884M sh at $43.31 (convertible in Q4-26); Amazon warrant 7.945M sh at $23.6956 (1.324M vested). Fully diluted before the new ATM is 103.1M sh, or $3.70B. Basic market cap is $3.26B.\n- **New ATM:** $550M, filed 2026-11-17. That is about 15.3M sh at today's price (+17%).\n- **2026 ATMs:** three raises totaling about $1.67B net at $101-$197/sh. 9M financing proceeds were $1,590.6M.\n- **Share growth:** 3y CAGR +36.7% (dei: 35.54M on 2023-11-06 to 90.77M on 2026-11-02).\n- **Revenue:** TTM $747.2M, +77.2% YoY (XBRL). Q3-26 $269.9M (+127.5%): datacenter $155.6M, CATV $110.9M.\n- **Margins:** TTM GM 28.8%, TTM OM -6.8%. Q3 GAAP operating loss was -$1.4M; the +$6.3M GAAP NI came from $8.2M other income and $3.1M interest income.\n- **SBC:** TTM $17.8M.\n- **Balance sheet (9/30/26):** cash $605.4M plus restricted $16.0M. Bank debt $96.6M, convert principal $124.9M, bank acceptances $51.5M. Net cash $348M ($384M excluding acceptances).\n- **Cash burn (9M-26):** OCF -$76.7M, capex $702.1M, prepayments $406.9M, so FCF -$1.19B.\n- **Commitments:** $928.8M of open capex purchase commitments; Houston purchase $102.25M paid 11/6; Phase II purchase option $146.6M; new $200M East West Bank secured facility.\n- **Concentration:** top-3 customers 41/28/23% of Q3 revenue; top-10 99%; Digicomm 56.7% of A/R.\n- **LTA:** conditional 10% of certain 1.6T products, Jun-26 to May-29, with maximum price caps.\n- **Q4-26 guide:** revenue $385-420M, non-GAAP EPS $0.48-0.63 on ~96M sh. This implies datacenter +76-99% QoQ (8-K Ex.99.1, 2026-11-05).\n- **Going concern:** no language found in the 10-Q.\n- **Consensus (yfinance, context only):** FY27 revenue $2.38B, EPS $3.36 (10.7x). Short interest 22%. Earnings estimated 2027-02-25.\n- **Peer forward P/E:** COHR 15.1x, LITE 14.2x, FN 13.7x, CIEN 22.0x.\n- **May-2026 peak market cap:** about $17.9B.\n- **5x math:** 5x = $179.45. On 115-126M diluted shares that is a $20.6-22.6B market cap.",
+          "fatal_flaws": [],
+          "discrepancies_vs_discovery": [
+            "Price is now $35.89 (IBKR), not $36.16, so 5x = $179.45. The 52w intraday high is $233.67; $223.10 is the closing high.",
+            "'GAAP profitable Q3' is low quality. The GAAP operating line was -$1.4M; net income of +$6.3M came from $8.2M other income and $3.1M interest income.",
+            "Discovery's ~$380M net cash leaves out $928.8M of open capex purchase commitments, the $102.25M Houston purchase paid 11/6, the $146.6M Phase II purchase option and up to $40M of raw-material prepayments. 9M-26 FCF was -$1.19B, so the $550M ATM is effectively required.",
+            "The 'multi-year Tier-1 hyperscaler agreement' is a conditional obligation to buy 10% of certain 1.6T products (Jun-26 to May-29). It includes maximum price caps, and AAOI must fund the capacity.",
+            "Customer concentration is understated. Top-3 customers were 41/28/23% of Q3 revenue and top-10 were 99%; discovery cited only Digicomm A/R.",
+            "The Q4 guide implies datacenter revenue of $274-309M, +76-99% QoQ, if CATV stays flat. Discovery did not flag this execution risk.",
+            "'5x target below the price paid 7 months ago' holds per share only. After dilution, 5x is a $20.6-22.6B market cap, about 1.15-1.26x the May-2026 bubble peak of ~$17.9B.",
+            "A Nov-2026 raw-material supply agreement (up to $194.4M/yr) depends on Chinese export approvals, which adds China supply-chain exposure beyond the China/Taiwan manufacturing.",
+            "2026 equity raised was about $1.67B net across three ATMs at $101-$197/sh; this was not quantified in discovery."
+          ],
+          "reasoning": "AAOI's revenue hypergrowth is real and verified in SEC filings: TTM $747M, Q4 guide $385-420M (+187-213% YoY). Consensus FY27 EPS of $3.36 puts the stock at about 10.7x, against optical peers at 14-22x. The stock also showed in early 2026 that it can move 5x in 4 months. But it does not come close to the CIO's >50% bar, and it falls short of the 0.15 deep-dive gate.\n\nThe problems the discovery analyst understated:\n- **Funding.** 9M-26 FCF was -$1.19B, and $928.8M of capex is committed against $605M of cash. More equity issuance near the lows is likely, on top of the new $550M ATM (about +17% shares at today's price).\n- **Earnings quality.** The \"GAAP profit\" came from below the operating line.\n- **The LTA.** It is a conditional 10% share with price caps.\n- **Concentration.** Three customers are 92% of revenue.\n- **Execution.** The Q4 guide needs datacenter revenue to roughly double QoQ.\n- **The 5x math.** After dilution, 5x is a $20.6-22.6B market cap, above the May-2026 bubble peak (~$17.9B). That requires either a renewed AI-optics mania or about $8B of revenue at 25x P/E (roughly $13B at peer-like 15x). Consensus FY27 revenue is $2.38B.\n\nAdjustment chain:\n- Base rate 6%.\n- Vol/drawdown bucket 20.8% raw, halved for survivorship: 10.4%.\n- ×1.35 for verified momentum: 14%.\n- ×0.85 for dilution, funding, margin, concentration and regime overhangs: about 12%.\n\nGBM (19-21%) and the martingale bound (≤27%) are upper-bound cross-checks. There is no fatal flaw (no going-concern language, ample cash access), but at P5 of about 12% the verdict is reject.\n\nLimitations: the run's web-search budget was used up, so news after 2026-11-24 (ATM usage, analyst actions, a confirmed earnings date) was not checked. Unit ASPs are unverified and excluded from the math."
+        }
+      },
+      {
+        "candidate": {
+          "ticker": "UPST",
+          "name": "Upstart Holdings, Inc.",
+          "exchange": "NASDAQ",
+          "country": "US",
+          "price": 17.12,
+          "price_source_ts": "IBKR snapshot conid 460492620, 2026-12-09 19:08 UTC",
+          "market_cap_musd": 1693,
+          "ttm_revenue_musd": 1339.5,
+          "rev_growth_yoy": 0.34,
+          "op_margin": 0.046,
+          "net_cash_musd": -1565.8,
+          "share_cagr_3y": 0.052,
+          "archetype_or_situation": "Founders (CEO Paul Gu x4, co-founder Dave Girouard) buying after an 80% drawdown; growing AI lending marketplace",
+          "catalyst": "FY26 results and 2027 guide (~Feb 2027, date UNVERIFIED); credit and funding conditions; secured products turned contribution-positive in Q3-26. Guidance was cut 2026-11-03",
+          "catalyst_date": "2027-02 (UNVERIFIED)",
+          "five_x_math": "Target $85.60, about $9.4-10.7B of equity on 110-125M diluted shares. Originations +25%/yr gives 2030-31 revenue of about $3.3B; at a 25% adj. EBITDA margin (24% in Q3-26) that is about $825M; at 12-13x EV is about $10-10.7B, about $85-95/share. The target is essentially the Feb-2025 high ($88.77).",
+          "p5_touch_quick": 0.14,
+          "evidence_vs_base_rate": "Unconditional anchor ~6%. Conditional anchor (computed here from px_monthly.pkl): price <=30% of 24m high and vol >=60% touched 5x 29% of the time among survivors (n=256); x0.45 survivorship haircut gives ~13%. Then x1.10 founder cluster ($4.12M CEO + $0.95M co-founder, verified Form 4), x1.10 for +34% growth while GAAP-profitable, x0.90 for credit/funding cyclicality and convert dilution, giving ~14%. Far below 50%.",
+          "red_flags": [
+            "Guidance cut 2026-11-03 on defaults and rates",
+            "$2.03B borrowings; $941M of loans on balance sheet",
+            "Convertible dilution (125M diluted vs 98.9M basic)",
+            "Founder buys are small relative to their holdings (Girouard ~9%, below the 15% test)"
+          ],
+          "sources": [
+            "Form 4 XML 0001832812-26-000010/-012/-014/-016, 0001832805-26-000011",
+            "https://www.sec.gov/Archives/edgar/data/1647639/000164763926000083/upst991prq32026.htm",
+            "XBRL companyfacts CIK0001647639",
+            "IBKR snapshot 2026-12-09",
+            "https://247wallst.com/investing/2026/11/24/upstarts-ceo-keeps-buying-the-stock-and-now-its-co-founder-is-too/"
+          ],
+          "lenses": [
+            "insider_founder"
+          ]
+        },
+        "skeptic": {
+          "ticker": "UPST",
+          "file_written": "/home/user/git_day_2/10x_research_run/06_search/skeptic_UPST.md",
+          "verdict": "reject",
+          "p5_touch_skeptic": 0.11,
+          "verified_numbers": "- Price: $17.04 (IBKR conid 460492620, 2026-12-09 19:34 UTC; prior close $17.38; 52w high/low $52.10/$15.54). The 5x target is $85.20. Post-2024 high was $96.43 intraday (2025-02-13, yfinance).\n- Shares and market cap: 98,908,658 shares (10-Q cover, 2026-10-27), giving a market cap of $1,685M. Q3-26 weighted diluted shares (if-converted) were 125.4M.\n- Share count growth: 3-year CAGR of +5.2% (85.06M on 2023-11-01 to 98.91M), net of a $100.1M buyback at $31.31 in Feb-2026.\n- Revenue: TTM $1,339.5M. Q3-26 grew +33.7% YoY ($370.5M vs $277.1M).\n- Profitability: TTM GAAP operating income $62.0M (4.6%), TTM net income $65.1M, TTM SBC $151.7M (2.4x operating income).\n- Balance sheet (9/30/26): cash $461.5M and restricted cash $667.0M. Borrowings total $2,027.3M carrying: converts $1,621.25M principal, warehouse $327.6M, risk-retention facility $105.3M. Recourse net debt is about $1.16B. Loans held at fair value $940.7M. Equity $887.4M.\n- Converts: 2029 notes at $45.66 (capped call to $70.24), 2030 notes at $91.99, 2032 notes at $82.50 (capped call to $126.92).\n- Shelf: $500M ATM, unused.\n- Guidance cut on 2026-11-03: FY26 total revenue $1.40B to $1.35B; adjusted EBITDA $294M to $260M. This implies Q4-26 revenue of about $306.6M (-17% QoQ, +3.5% YoY) and adjusted EBITDA of about $53M (17% margin).\n- Macro index (UMI): 1.50 at 9/30, rising to 1.53 after quarter-end.\n- Insider buying (Form 4): CEO Gu bought 5 x 50k shares, about $5.49M. Girouard bought $0.95M (Nov) plus $5.0M (May) and holds 9.04M shares (about 9.1%).\n- Insider selling (Form 4): President Datta sold about 266k shares in Sep-Nov 2026. The CFO, CLO and CAO made repeated small sales.\n- Volatility: realized 64% (1y) and 81% (3y).\n- Conditional base rate (computed here): price at or below 30% of its 24-month high, vol at least 60%, start cap at least $1B, excluding 2020 starts. 5x touch rate 15.0% among survivors (n=428).",
+          "fatal_flaws": [],
+          "discrepancies_vs_discovery": [
+            "CEO Gu bought 5 times (not 4), about $5.49M in total. Discovery's $4.12M figure omits the 2026-05-13 buy. Girouard's ~$5.0M buy in May 2026 was also omitted.",
+            "Discovery left out substantial insider selling: President Datta sold about 266k shares in Sep-Nov 2026 (after exercising options at $1.35), and the CFO, CLO and CAO sold repeatedly. The net insider signal is weak, not a strong founder cluster.",
+            "Discovery's net cash of -$1,566M lumps in non-recourse warehouse debt. Recourse net debt is about $1.16B (converts $1.62B minus $461M cash).",
+            "The 24% adjusted EBITDA margin is the Q3 figure only. The FY26 guide implies 19% for the year and about 17% in Q4. The guide was cut from $294M to $260M, and revenue from $1.40B to $1.35B.",
+            "The implied Q4-26 revenue of about $307M is -17% QoQ and only +3.5% YoY. That undercuts the +34% growth premise and the +25%/yr originations assumption.",
+            "The 5x math is built on adjusted EBITDA, which excludes about $152M of TTM SBC (2.4x GAAP operating income). On GAAP net income, the conservative case is about 2x, and 5x needs roughly 25% revenue CAGR, an 18% net margin and a 22x P/E together.",
+            "Discovery did not mention the $500M ATM (unused), the CAO resignation (8-K 2026-11-09), the pending Upstart Bank FDIC/Fed approvals (OCC conditional approval received), or the UMI rising to 1.53.",
+            "Price and market cap match within noise ($17.04 vs $17.12; $1,685M vs $1,693M)."
+          ],
+          "reasoning": "Verdict: reject. My P5_touch is 0.11, below the 0.15 bar for a deep dive and far below the 50% the user asked for. No single fatal flaw.\n\nWhat checks out:\n- The company is solvent. There is no going-concern language, and the converts mature in 2029, 2030 and 2032. The only near-term debt is $74M in 2028.\n- The founders are buying. Since May 2026 CEO Gu has bought about $5.5M and Executive Chairman Girouard about $6M.\n\nWhat weighs against it:\n- The founder purchases are small relative to their holdings and pay, and other executives (the President, CFO, CLO and CAO) were selling over the same period.\n- The 2026-11-03 guidance cut implies Q4 revenue falling 17% from Q3, only 3.5% above a year earlier, with the adjusted EBITDA margin dropping to about 17%.\n- Upstart's own macro credit-risk index rose after quarter-end, from 1.50 to 1.53.\n- Recourse net debt is about $1.16B and an unused $500M at-the-market share program is in place.\n- There is no forcing catalyst. FY26 results are due around Feb-2027 but not dated. The bank-charter approvals (FDIC deposit insurance, Fed holding-company status) are pending and undated.\n\nValuation: 5x means about $10-11B of equity on 120-130M diluted shares. On GAAP earnings that needs roughly 25% revenue growth a year to 2030, an 18% net margin (today about 5%) and a 22x P/E all at once. The conservative case is about 2x.\n\nThe one real point in its favour is the stock's own history. It went 6.0x from the Dec-2022 low to Aug-2023 and 4.7x from Aug-2024 to Feb-2025, with 64-81% volatility and about 30% of the float sold short. So a sentiment-driven touch of 5x is plausible, just not likely.\n\nAdjustment chain:\n- Conditional base rate computed from the calibration price data: stocks at or below 30% of their 24-month high, with volatility of at least 60% and a starting value of at least $1B, touched 5x 15% of the time among survivors.\n- x0.65 for survivorship bias, giving about 9.8%.\n- x1.25 for the stock's history of sharp rebounds and heavy short interest.\n- x1.05 for net founder buying.\n- x0.85 for the deceleration, the debt and the possible share issuance.\n- Result: about 11%.\n\nAs a cross-check, a random-walk model at 65-80% volatility gives 10-14% over 5 years.\n\nThe web search budget was used up for this turn, so I could not check news after 2026-11-03. All figures come from SEC filings, IBKR and yfinance."
+        }
+      },
+      {
+        "candidate": {
+          "ticker": "MRAM",
+          "name": "Everspin Technologies, Inc.",
+          "exchange": "NASDAQ",
+          "country": "US",
+          "price": 11.44,
+          "price_source_ts": "IBKR last, conid 251176725, 2026-12-09 18:25:47 UTC (yfinance close 11.43, 2026-12-09)",
+          "market_cap_musd": 280.7,
+          "ttm_revenue_musd": 69.06,
+          "rev_growth_yoy": 0.47,
+          "gross_margin": 0.522,
+          "op_margin": -0.233,
+          "net_cash_musd": 43,
+          "share_cagr_3y": 0.051,
+          "archetype_or_situation": "Micro-cap growth inflection with a reflexive AI-memory narrative. Q3-26 revenue +47% YoY (a record), Q4 guided to +45-52%, non-GAAP profitable, net cash, low dilution. Stock already ran 6.4x in about 2 months in 2026 (low $8, May high $51.50) and has since round-tripped to $11.44.",
+          "catalyst": "Q4-26 results (about late Feb/early Mar 2027; guide $21.5-22.5M). ITC 337-TA-1487 (Avalanche, STT-MRAM patents), target date 2027-08-16 (binary, cuts both ways). BIS export self-disclosure resolution (date UNVERIFIED). Recognition of $41.4M of engineering-services agreements over time.",
+          "catalyst_date": "2027-02/03 (Q4 results, estimated from the FY25 10-K filing date of 2026-03-04); 2027-08-16 (ITC target date)",
+          "five_x_math": "Target $57.20. With about 27M diluted shares in 2031, required equity is about $1.54B; with about $80M net cash, required EV is about $1.46B. Path A (fundamental): about $250M revenue at a 25% non-GAAP EBIT margin, x about 23 = $1.44B. That needs 25-30% CAGR from the Q4-26 run-rate of about $88M for 4-5 years, vs FY24-25 growth of only +9.5% ($50.4M to $55.2M), and part of the 2026 growth is lumpy licensing/engineering revenue. Plausibility low-moderate. Path B (narrative spike): May-2026 peak equity was about $1.2B, so a touch needs a repeat mania about 11% above the prior high. Plausibility moderate but uncertain; the prior peak drew a Kerrisdale short ($14 target) and round-tripped about 78%.",
+          "p5_touch_quick": 0.12,
+          "evidence_vs_base_rate": "Chain: pooled $150M-$1B base 8.4% (px_monthly, 7 windows) -> 19.4% raw for the 80-120% trailing-vol bucket -> about 50% survivorship haircut gives about 10% -> +3 pts for verified fundamentals (+47% growth, non-GAAP NI +$3.1M in Q3, $43M net cash = 15% of cap, 5.1%/yr dilution, $41.4M engineering contracts, 2x leveraged single-stock ETF MRAX shows a speculative bid) -> -1 pt for the ITC exclusion binary, BIS matter, and a target above the prior spike high = about 12% (about 2x base, nowhere near 50%).",
+          "red_flags": [
+            "ITC Section 337 case by Avalanche Technology on STT-MRAM, possible exclusion order (target 2027-08-16)",
+            "BIS export-control voluntary self-disclosure; $2.7M provision taken in Q3-26",
+            "GAAP operating loss -$7.9M in Q3-26 driven by $6.0M litigation cost",
+            "Kerrisdale Capital short report (2026-05-19, $14 target) per news coverage",
+            "$100M universal shelf effective (base prospectus 2026-11-20)",
+            "FY24-25 growth only +9.5%; 2026 acceleration partly from lumpy licensing/engineering revenue",
+            "Extreme volatility (30d HV 114%); 5x target is above the 52w high of $51.50"
+          ],
+          "sources": [
+            "IBKR snapshot conid 251176725, 2026-12-09 18:25:47 UTC",
+            "SEC 8-K Ex-99.1 2026-10-28: https://www.sec.gov/Archives/edgar/data/1438423/000162828026067890/mram-20260930xexx991.htm",
+            "SEC 10-Q 2026-11-13: https://www.sec.gov/Archives/edgar/data/1438423/000162828026073823/mram-20260930.htm",
+            "SEC 424B5 2026-11-20: https://www.sec.gov/Archives/edgar/data/1438423/000162828026075274/a424b5prospectusnov2026.htm",
+            "SEC XBRL companyfacts CIK0001438423 (FY25 10-K 2026-03-04; dei shares 2023-10-31 21.023M to 2026-11-11 24.534M)",
+            "USITC 337-TA-1487 notices: https://www.usitc.gov/sites/default/files/secretary/fed_reg_notices/337/337_1487_notice08262026sgl.pdf ; https://www.usitc.gov/sites/default/files/secretary/fed_reg_notices/337/337_1487_notice12012026sgl.pdf",
+            "News on May-2026 spike / Kerrisdale: https://invezz.com/en-ae/news/2026/05/11/q1-beat-dollar40m-contract-are-old-news-why-is-mram-stock-soaring-today-then/",
+            "yfinance 1y history (ADV3m $10.3M, 52w H/L), 2026-12-09",
+            "px_monthly.pkl vol-conditioned base rates computed in this run"
+          ],
+          "lenses": [
+            "microcap_inflection"
+          ]
+        },
+        "skeptic": {
+          "ticker": "MRAM",
+          "file_written": "/home/user/git_day_2/10x_research_run/06_search/skeptic_MRAM.md",
+          "verdict": "reject",
+          "p5_touch_skeptic": 0.1,
+          "verified_numbers": "Price: IBKR last $11.51 (conid 251176725, 2026-12-09 19:37:59 UTC; bid 11.53 / ask 11.58). 30d HV 114%, IV 91%. 52w H/L $51.50 / $8.00 intraday. yfinance closing high $44.01 on 2026-05-12; closing low $8.16 on 2026-03-30.\n\nShares and market cap: 24.534M basic (10-Q cover, 2026-11-11), plus 0.514M options (WAEP $5.98) and 1.710M RSUs, giving 26.76M fully diluted. Basic cap $282M; FD cap $308M. 3y share CAGR 5.2%/yr. An extra 1.8M plan shares were approved 2026-05-21.\n\nRevenue: TTM $69.06M (XBRL). Q3-26 total +46.9%, but product only +33.5% ($16.95M vs $12.69M). Q4 guide $21.5-22.5M, so FY26E is about $76M. Revenue CAGR FY2018-25 was 1.6% ($49.4M to $55.2M).\n\nProfitability: TTM GM 52.2%. TTM GAAP operating margin -23.3% (-$16.1M). TTM SBC $5.6M (8.1% of revenue). 9M-26 OCF +$1.6M only after +$8.2M A/P and +$6.0M accrued liabilities; FCF about -$7.0M.\n\nBalance sheet: cash $43.0M, no funded debt, leases $2.5M (10-Q, 9/30/26).\n\nConcentration: Customer D is 23% of Q3 revenue and 40% of A/R.\n\nContracts and commitments:\n- Engineering contracts total $41.4M, with $34.6M remaining through FY27-28. The main one is the Amentum/NSWC Crane $40M fixed-price subcontract, 2026-04-20 to 2028-11-21 (8-K filed 2026-04-29).\n- Microchip foundry agreement (8-K filed 2026-04-10): about $13.95M reimbursement plus minimum wafer take-or-pay.\n\nLegal and regulatory:\n- BIS proposed a penalty of about $11.2M. Only $2.7M is accrued (the company's counteroffer).\n- ITC 337-TA-1487: the 10-Q states an ALJ target date of 2027-07-06.\n\nOther: $100M S-3 shelf effective 2026-11-20 (base prospectus only, no ATM found). Insider Form 144s in May 2026 total about $15.6M. Short interest 13.6% of float. Next earnings about 2027-03-03 (yfinance estimate).\n\n5x math: target $57.55, which is 1.31x the closing high and 1.12x the intraday high. Required equity is $1.64-1.73B on 28.5-30M shares in 2031.",
+          "fatal_flaws": [],
+          "discrepancies_vs_discovery": [
+            "Price: $11.51 now vs $11.44, so the 5x target is $57.55, not $57.20.",
+            "The 52w high of $51.50 is intraday. The closing high was $44.01 (2026-05-12), about $1.05B of market cap. The 5x is 31% above the closing high, not about 11% above the prior peak. The closing run was 5.4x, not 6.4x.",
+            "BIS: the agency is asserting a civil penalty of about $11.2M (proposed charging letter 2026-08-06). The $2.7M provision is only Everspin's counteroffer accrual; discovery cited only the $2.7M.",
+            "Growth quality: Q3 product revenue grew +33.5%, not 47%. The rest is mostly a $40M non-recurring Amentum/NSWC Crane engineering subcontract that ends Nov-2028. Discovery did not identify the contract or its end date.",
+            "ITC target date: the 10-Q (2026-11-13) says 2027-07-06. Discovery's 2027-08-16 could not be verified (usitc.gov returned 403; web-search budget used up).",
+            "Dilution: FD is already 26.76M (0.51M options, 1.71M RSUs), and 1.8M plan shares were added in May-2026. 2031 shares are likely 28.5-30M, not about 27M.",
+            "Omitted: insiders (CEO, CFO, 4 directors) filed Form 144s for about $15.6M of sales during the May-2026 spike.",
+            "Omitted: Microchip foundry agreement with about $13.95M reimbursement and minimum wafer purchase commitments with cash shortfall penalties. Discovery's 2031 net cash of about $80M is too high.",
+            "'Non-GAAP profitable' excludes litigation (about $6M/qtr) and Microchip NRE. 9M-26 FCF was about -$7M, and OCF was positive only because of an $8.2M payables build.",
+            "Omitted: Customer D is 23% of Q3 revenue and 40% of A/R. Short interest is 13.6% of float.",
+            "Long-run context omitted: revenue CAGR FY2018-25 was 1.6%, and best-ever GAAP operating income was $6.2M (FY22). Discovery cited only FY24-25."
+          ],
+          "reasoning": "MRAM is a real operating company:\n- Product growth is +33% and Q4 is guided at +45-52%.\n- Net cash is $43M with no debt.\n- There is no going-concern language and it is not in an excluded category.\n\nSo there is no fatal flaw. The 5x case, though, rests on weak name-specific evidence.\n\nFundamental path: about $1.6B of EV needs about $255M of revenue at a 25% margin (never achieved) by 2030-31. That is about 27% CAGR for 5 years from a business that grew 1.6%/yr in 2018-25. Its main new contract ($40M) is non-recurring engineering that ends in 2028. Probability about 3-5%.\n\nNarrative path: the market cap would need to reach about 1.6x the May-2026 closing peak. That peak was met by heavy insider selling, and the company now has a $100M shelf it can sell into. Probability about 5-7%.\n\nAcquisition at about 21x sales is implausible.\n\nOverhangs:\n- The ITC exclusion risk falls on the STT (AI/data-center) line, with a decision in mid-2027.\n- BIS is asking for $11.2M.\n- Microchip take-or-pay commitments.\n- Litigation costs of about $6M a quarter.\n\nAdjustment chain:\n1. Anchor 6% ($150M-$5B), or 9.1% for $150M-$1B quarterly starts.\n2. MRAM-matched bucket (vol 70-120%, drawdown 35-55% from the 12m high, run-up 2.5-4x): 28.6% raw, heavily survivor-biased.\n3. Survivorship odds correction of 2.5-3x and a regime haircut: about 12%.\n4. x1.15 for verified growth, net cash and the speculative bid.\n5. x0.72 for the overhangs, the flat history, the non-recurring revenue and insider selling.\n6. Result: about 10%.\n\nCross-checks:\n- GBM touch at fair pricing with sigma 58-80%: 12-19%, an upper bound.\n- Path decomposition: about 9-11%.\n\nP5 = 0.10 is below the 0.15 gate and nowhere near the CIO's 50% bar, so: reject.\n\nLimits: the web-search budget was exhausted and usitc.gov returned 403, so the 2027-08-16 ITC date, the Kerrisdale report and news after 2026-11-20 could not be verified."
+        }
+      },
+      {
+        "candidate": {
+          "ticker": "GLXY",
+          "name": "Galaxy Digital Inc.",
+          "exchange": "NASDAQ",
+          "country": "US",
+          "price": 10.48,
+          "price_source_ts": "IBKR snapshot conid 784233662, 2026-12-09 19:09 UTC",
+          "market_cap_musd": 4042,
+          "rev_growth_yoy": -0.72,
+          "net_cash_musd": -5423.6,
+          "archetype_or_situation": "Founder-CEO Novogratz bought $21.7M in 5 weeks (plus CFO and 2 directors) after a 75% drawdown; contracted CoreWeave lease at the Helios AI data centre",
+          "catalyst": "Helios Phase II data halls start delivering Q2-2027; Phase I leasing at ~$80M/quarter (CEO on Q3 call); crypto cycle; $200M buyback",
+          "catalyst_date": "2027-Q2",
+          "five_x_math": "Target $52.40, about $20.2B equity on 385.7M A+B shares. Helios at ~526 MW IT (UNVERIFIED) x ~$2.4M/MW-yr (derived from Phase I) = ~$1.26B rent; 85% NOI at 16x less project debt gives ~$9-11B equity. Crypto, trading and asset management ~$4-8B in a bull market. Bull sum ~$13-19B, 3.3-4.7x. 5x needs full build-out, extra capacity and a crypto bull market together; 146% vol is the main touch driver.",
+          "p5_touch_quick": 0.12,
+          "evidence_vs_base_rate": "Drawdown/high-vol anchor ~13% (see UPST). x1.10 for large repeated founder buys (verified Form 4), x1.10 for contracted rent already flowing, x0.80 because the target is above the 24m high ($42.86), notes payable $6.75B, $3.16B of construction commitments and single-tenant exposure. ~12.6%.",
+          "red_flags": [
+            "Notes payable rose to $6.75B from $2.43B",
+            "$3.16B Helios construction commitments",
+            "CoreWeave tenant concentration",
+            "Revenue is gross crypto sales (-72% YoY); earnings are crypto-dependent",
+            "Founder's total economic stake not verified (Class B)"
+          ],
+          "sources": [
+            "Form 4 XML 0001380615-26-000013/-016/-018/-022/-025, 0002052994-26-000005",
+            "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000112/glxy-20260930.htm",
+            "https://www.webull.com/news/15820525528731648",
+            "https://finviz.com/news/408923/galaxy-digital-reports-323-million-q3-net-income-as-data-center-operations-expand",
+            "IBKR snapshot 2026-12-09"
+          ],
+          "lenses": [
+            "insider_founder"
+          ]
+        },
+        "skeptic": {
+          "ticker": "GLXY",
+          "file_written": "/home/user/git_day_2/10x_research_run/06_search/skeptic_GLXY.md",
+          "verdict": "reject",
+          "p5_touch_skeptic": 0.1,
+          "verified_numbers": "Price and market:\n- Price $10.45 (IBKR conid 784233662, 2026-12-09); 52w range $9.54-$36.10.\n- All-time Nasdaq-era closing high $42.86 on 2025-10-21 (yfinance).\n- Volatility: 30d realized 146%, IV 109%, 1y realized 99%.\n\nShares and market cap:\n- Class A 189,140,238 + Class B 196,596,698 = 385.74M shares (10-Q cover, 2026-11-06); market cap $4,031M.\n- About 415M diluted at the 5x price: 2029 exchangeables convert at $23.81 (+16.9M shares); 2031 exchangeables at $55.76.\n- 3-year share CAGR +5.8%/yr.\n\nP&L (TTM):\n- GAAP revenue $37.0B, which is gross crypto sales (Q3 -72% YoY).\n- Net income -$460.5M; SBC $66M.\n\nQ3-26 results:\n- Net income $322.8M, driven by Treasury & Corporate adj. EBITDA of $395M.\n- Digital Assets segment adj. EBITDA -$9M; Data Centers adj. EBITDA $69M.\n- Data center lease revenue $79.1M.\n\nBalance sheet (9/30):\n- Cash $1.325B, plus stablecoins $0.81B and Treasuries $2.76B = $4.89B, partly earmarked for construction and debt service.\n- Notes payable carrying $6.75B, principal $6.94B: 2026 $445M, 2028 $1.28B, 2029 $496M, 2030 $140M, 2031 $4.57B.\n- The 2031 maturities include the $3.5B 9.875% Helios II secured notes; the Deutsche Bank Helios I loan is $1.3B.\n- Helios construction commitments $3.16B; total equity $2.99B.\n\nHelios (10-Q and Q3 deck):\n- 526 MW of CoreWeave IT load is verified: 133 MW Phase I delivered at $315M/yr; Phase II 260 MW at $675M/yr, $4.0B cost, rent from Q2-2027, fully financed; Phase III 133 MW in 2028.\n- Combined revenue is \">$1B average annual\" at 90%+ lease-level margins.\n\nOther:\n- $500M ATM since May-2026, unused through 9/30. New $200M buyback authorized 2026-10-26.\n- Novogratz bought 1.87M shares for $21.71M between 2026-11-05 and 12-08 (Form 4). That is about 1.1% of the value of GGI's 192.1M units; his personal economic share of GGI is UNVERIFIED.\n- CoreWeave has $47.5B of debt with $11.0B due 2027, and no going-concern language.\n- Moves since 9/30: GLXY -54%, BTC -41%, CRWV -47%, IREN -67%.",
+          "fatal_flaws": [],
+          "discrepancies_vs_discovery": [
+            "Price is $10.45, not $10.48; market cap is $4,031M, not $4,042M (immaterial).",
+            "The 526 MW figure is VERIFIED from the 10-Q and deck (133 MW + 393 MW), not UNVERIFIED. The company states >$1B average annual revenue (Phase I $315M, Phase II $675M).",
+            "Discovery omitted that the Digital Assets operating segment is loss-making (adj. EBITDA -$9M in Q3-26, -$11M in Q2-26). Q3 net income came from Treasury marks, which are reversing with BTC/ETH/SOL down 41-48% since 9/30.",
+            "Discovery omitted: the $500M ATM (May-2026), the $445M of 2026 exchangeable notes due this year, the unlimited parent completion guarantees on the Helios I/II financings, the $120M LUNA payable (2027-28), and the Ontario class-action certification (Aug-2026).",
+            "Discovery omitted insider selling: director Daffey sold ~500k shares at ~$29 (May-2026), CAO sales, and director Adams-Medina sold 12k shares at $16.45 (2026-10-30).",
+            "Notes payable did not rise 'from $2.43B'; that was the non-current line only. Total notes went from $2.86B to $6.75B carrying ($6.94B principal).",
+            "The drawdown since 9/30 is sector-wide (CRWV -47%, APLD -48%, CIFR -56%, IREN -67%, COIN -43%), not specific to Galaxy.",
+            "Base-rate anchor: for a $4.0B start cap the implied $1B-5B bucket is ~3.3% (range 1.8-5.6%), not the ~6% for the full $150M-5B bucket."
+          ],
+          "reasoning": "There is no fatal flaw:\n- No going-concern language.\n- Phases I and II are fully funded, and the company says Phase III equity is in hand.\n- The 75% drawdown matches the sector-wide crypto and AI-infra selloff.\n- The founder buying ($21.7M) is real.\n- The Phase II catalyst is real and dated: 260 MW, $675M/yr base rent, Q2-2027 commencement, financed by the $3.5B notes.\n\nThe 5x target ($52.25) needs about $21.7B of diluted equity and an EV of about $27-28B. That is 22% above the all-time closing high, which was set during a simultaneous crypto and AI-datacenter mania, and the balance sheet now carries $6.94B of notes and $3.16B of construction commitments.\n\nConservative SOTP gives about $14/share (1.4x):\n- 526 MW of data center EBITDA (~$0.9B) at 11x, less about $6.4B of project debt.\n- Digital Assets business $1.5B and Treasury investments $1.1B.\n\nThe bull case without new leases reaches only about 4.6x. 5x needs a second ~550 MW lease on the uncontracted 830 MW, a crypto bull market with the Digital Assets segment worth $5-6B, and 16x data-center multiples, all at once. The main structural risk is single-tenant CoreWeave, which has $47.5B of debt and $11B due in 2027.\n\nAdjustment chain, starting from the 3.3% anchor (implied $1B-5B bucket):\n- x3.0 for 99-146% volatility and crypto-cycle beta; every name in the 2022-23 crypto-equity cohort did ≥5x from its trough, though that precedent is biased.\n- x1.25 for contracted, financed growth.\n- x1.05 for the founder buying.\n- x0.85 because the target is above the prior mania peak.\n- x0.85 for CoreWeave concentration.\n- x0.95 for leverage and dilution.\n\nThat gives about 9-10%, which I take as 10%. A driftless volatility touch model gives 9-16%. The estimate is below the 0.15 advance bar and far from the CIO's 50% requirement, so I reject.\n\nThe web-search budget was exhausted before any query ran, so post-10-27 news and the call transcript were not checked. All figures come from SEC filings, IBKR and yfinance."
+        }
+      },
+      {
+        "candidate": {
+          "ticker": "INOD",
+          "name": "Innodata Inc.",
+          "exchange": "NASDAQ",
+          "country": "US",
+          "archetype_or_situation": "(b) Fallen AI training-data growth leader: down 75% from a $121.50 close on 2026-06-04, still growing above 40%, GAAP profitable, net cash",
+          "price": 31.1,
+          "price_source_ts": "IBKR conid 4813508 last, 2026-12-09T19:24:38Z (yfinance close 30.99)",
+          "market_cap_musd": 1070,
+          "ttm_revenue_musd": 350.2,
+          "rev_growth_yoy": 0.469,
+          "gross_margin": 0.415,
+          "op_margin": 0.149,
+          "net_cash_musd": 153,
+          "share_cagr_3y": 0.062,
+          "catalyst": "Q4-26/FY26 results 2027-02-25 (FY26 guide growth of about 42% or more). Management cites an ~$18M Q4 program with the new largest customer, a forecast of >$20M of 2027 revenue from a hyperscaler, and a $5M/yr x5 federal contract expected to sign by YE-26. Robotics/physical-AI pilots. New CEO since Q3-26.",
+          "catalyst_date": "2027-02-25",
+          "five_x_math": "Target $155.50. About 40M diluted shares in 2031 means about $6.2B equity; less about $0.5B net cash, about $5.7B EV. Path A: 2031 revenue about $1.4B (31% CAGR from FY26 >= $357M) x 15% EBIT = $210M x 27x = $5.7B; low-moderate plausibility (73% two-customer concentration, GM falling 41%->37%). Path B: the June-2026 mania valued the company at about 10x EV/sales on a ~$360M run-rate; the same multiple on ~$600M of 2028 revenue clears the target, which is only 1.24x the 2026 peak. Moderate-low plausibility, and the $300M ATM would supply stock into any spike.",
+          "p5_touch_quick": 0.12,
+          "evidence_vs_base_rate": "Prior for a deeply fallen ~$1B, ~100%-vol name is ~10% (survivor-haircut conditioned table: raw 26.4% for down>=70%, 12.5% for $1-5B; GBM check 12-16% at sigma 0.6-0.7). +3 for verified +53% Q3 growth, GAAP profit, net cash 14% of cap, 6%/yr dilution, and a recent peak only 1.24x below the target. -1 for 73% two-customer concentration, adjusted EBITDA margin compression (27.5% -> 18.5%) and ATM supply. About 12% (10x about 3%). Far below 50%.",
+          "red_flags": [
+            "Two customers = 73% of 9M-26 revenue (41% + 32%); one ended a sizable program",
+            "Q3-26 GAAP op margin 9.1% vs 18.8% a year ago; GM 37% vs 41%",
+            "$300M ATM (28% of cap) effective since 2026-08-06, unused as of 9/30",
+            "Project-based, at-will contracts; AI-lab insourcing or synthetic-data risk",
+            "CEO transition in Q3-26"
+          ],
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/903651/000110465926123324/tm2628333d1_ex99-1.htm",
+            "https://www.sec.gov/Archives/edgar/data/903651/000110465926123437/inod-20260930x10q.htm",
+            "https://www.sec.gov/Archives/edgar/data/903651/000110465926092131/tm2622086-4_424b5.htm",
+            "https://www.zacks.com/stock/news/3026547/inod-drops-15-5-in-a-week-as-program-loss-and-margin-risks-resurface",
+            "https://www.benzinga.com/quote/INOD/charts",
+            "SEC XBRL companyfacts CIK0000903651 (dei shares 2023-10-27 28.71M -> 2026-10-30 34.41M)",
+            "IBKR snapshot conid 4813508 2026-12-09"
+          ],
+          "lenses": [
+            "fallen_growth_ipos"
+          ]
+        },
+        "skeptic": {
+          "ticker": "INOD",
+          "file_written": "/home/user/git_day_2/10x_research_run/06_search/skeptic_INOD.md",
+          "verdict": "reject",
+          "p5_touch_skeptic": 0.1,
+          "verified_numbers": "Price: IBKR last $30.76 at 2026-12-09 19:36 UTC, bid/ask 31.20/31.32; reference mid $31.25, so the 5x target is $156.3. Basic shares 34,412,692 (10-Q cover 2026-10-30), giving a $1,075M market cap. Fully diluted shares 36.74M (adds 0.83M options at $1.63, 0.34M options at $26.92, 0.49M RSUs, 0.67M PSUs), giving about $1,148M. Cash $164.0M, or $153.7M net of customer prepayments. The $50M revolver is undrawn. Other obligations $11.3M plus $3.5M of leases; no converts or warrants. EV about $1.0B. TTM revenue $350.2M (+46.9%). Q1/Q2/Q3-26 revenue $90.1M/$92.1M/$95.6M (Q3 +52.9% YoY). The FY26 guide of 42% or more implies Q4-26 of at least $79.5M (-17% QoQ, +9.8% YoY). yfinance consensus: Q4 $80.1M, Q1-27 $92.5M (+2.6%), FY27 $452.5M (+26%). Q4 EPS estimate cut from $0.357 to $0.1475 in 30 days. GAAP GM 41.5% TTM; Q3 37.2% vs 40.8% a year earlier. Adjusted GM 49% in Q2 then 40% in Q3. Adjusted EBITDA margin 27.5% then 18.5%. GAAP op margin 14.9% TTM; Q3 9.1% vs 18.8%. SBC $19.9M in 9M-26 (7.2% of revenue). 9M OCF $80.5M, capex $7.7M. 3-year share CAGR 6.2% (28.71M to 34.41M). Two customers were 74% of Q3 revenue (43% + 31%) and 73% of 9M. $300M ATM dated 2026-08-06, unused through 9/30. No going-concern language. Realized vol 108-117%. High close $121.50 on 2026-06-04. Director bought 10k shares at $32.09 on 2026-11-19. FY26 results 2027-02-25 (yfinance calendar).",
+          "fatal_flaws": [],
+          "discrepancies_vs_discovery": [
+            "'Still growing above 40%' looks backward. Management's raised FY26 guide implies Q4-26 revenue of about $79.5-80M: -17% QoQ and only about +10% YoY. Consensus Q1-27 is +2.6% YoY and FY27 is +26%. The exit run-rate (~$320M) is below TTM.",
+            "Q4-26 EPS consensus was cut 59% ($0.357 to $0.1475) and FY27 EPS 10% in the last 30 days. Discovery cited only a 2026 EPS cut.",
+            "Margin compression is steeper than framed: adjusted GM fell from 49% in Q2 to 40% in Q3 and adjusted EBITDA margin from 27.5% to 18.5% in one quarter. The guided Q4 revenue drop adds further deleverage.",
+            "Fully diluted shares are 36.7M, not 34.4M, so fully diluted market cap is about $1.15B.",
+            "The 5x target at today's $31.25 mid is about $156, which is 1.29x the all-time-high close ($121.50), not 1.24x.",
+            "The federal $5M/yr x5 award is a 'verbal win' and its signing is unverified. The $18M Q4 program and hyperscaler >$20M 2027 are already inside a guide that implies a Q4 decline.",
+            "The web-search budget ran out, so the Zacks and Benzinga items were not re-read. The earnings date 2027-02-25 was confirmed through the yfinance calendar instead."
+          ],
+          "reasoning": "I re-checked INOD against primary sources: SEC XBRL, the Q2 and Q3 press releases, the 10-Q, the 8-Ks and a Form 4, plus IBKR and yfinance. The backward-looking numbers hold up: TTM revenue $350M (+47%), Q3 +53%, GAAP profitable, about $150M net cash, no debt, and nothing that triggers an exclusion.\n\nThe forward picture is worse than discovery described. Management's FY26 guide implies Q4 revenue of about $80M, down 17% from Q3 and up only about 10% YoY. Consensus Q1-27 is +2.6% YoY and FY27 is +26%. Q4 EPS estimates were cut 59% in 30 days. Adjusted GM fell 9 points and adjusted EBITDA margin 9 points in one quarter. Two customers are 74% of revenue on at-will, project-based work. A $300M ATM (28% of market cap) is in place, and the CEO and CFO both changed in 2026.\n\nThe conservative 5x math: target $156, 2031 shares about 41M, so about $6.4B of equity and about $5.9B of EV. That needs about $236M of EBIT at 25x. At a 15% margin that is $1.57B of revenue, a 34% CAGR for 5 years. The alternative is a re-run of the June-2026 mania at 8-10x NTM sales on $590-740M of revenue, which would also need a new all-time high 29% above the last one.\n\nThe probability chain runs from the 6% anchor to about 18% raw for fallen $0.5-2B names in the conditional table (my replication, excluding 2020 starts), then to about 12% after a light survivorship haircut. The GBM check with vol decay gives 12-17%, and a zero-drift path tops out near 20%. Name-specific adjustments come to +2.5 for profitability, cheap forward multiples and reflexivity, and -4.5 for the forward growth collapse, concentration, margins, the ATM and management turnover. The result is about 10% for a 5x touch and about 3% for 10x. That is below the 0.15 gate and far from the 50% CIO bar, so the verdict is reject."
+        }
+      },
+      {
+        "candidate": {
+          "ticker": "APPS",
+          "name": "Digital Turbine, Inc.",
+          "exchange": "NASDAQ",
+          "country": "US",
+          "price": 7.37,
+          "price_source_ts": "IBKR last 2026-12-09T18:11:53Z (yfinance 7.36)",
+          "market_cap_musd": 898,
+          "ttm_revenue_musd": 638.6,
+          "rev_growth_yoy": 0.216,
+          "gross_margin": 0.56,
+          "op_margin": 0.115,
+          "net_cash_musd": -302.2,
+          "share_cagr_3y": 0.0635,
+          "archetype_or_situation": "High-vol ad-tech turnaround: growth re-accelerating, operating leverage",
+          "catalyst": "FY27 guide raised on 2026-11-09 to revenue $670-690M and adj EBITDA $145-155M; Q2 FY27 revenue +27%, adj EBITDA +46%. Next report ~early Feb 2027 (date UNVERIFIED).",
+          "catalyst_date": "2026-11-09 (raised guide); ~2027-02 next report (UNVERIFIED)",
+          "five_x_math": "Target $36.85. ~135M diluted shares by 2031 gives ~$5.0B mkt cap; EV ~$5.1B with net debt ~$0.1B. At 15x EV/EBITDA that needs ~$340M adj EBITDA, 2.3x the FY27 guide of $150M. One route: ~$1.25B revenue (16% CAGR from $680M) at a 27% EBITDA margin. Prior peak revenue was $747.6M in FY22 (SEC). The revenue path is plausible for ~2 years and uncertain after; the margin is plausible; 15x needs a good ad-tech tape. Joint fundamental path ~10-15%.",
+          "p5_touch_quick": 0.1,
+          "evidence_vs_base_rate": "Base rate 6%. Conditional anchor (12m vol 1.34, px/5y-high 0.12, px/24m-low 4.4) gives p_vdr 15.1% (n=93) and p_vdrc 21.7% (n=46), blended ~18%. Survivorship haircut x0.6 gives 11%. Fundamentals mixed: growth and a raised guide help; dilution, exec turnover, ad-tech competition and ~33x current EBITDA needed at 5x hurt. x0.9 gives ~10%. Well below the 50% bar.",
+          "red_flags": [
+            "Share count +6.4%/yr basic (+8.7% diluted) from ATM, lender warrants and SBC",
+            "Interim CFO for months (new CFO 2026-11-02); Chief Business Officer resigned 2026-09-23",
+            "$385.5M secured term loan at SOFR plus margin, maturing 2029-08-29",
+            "Stock already rebounded ~6x from its 2024 low"
+          ],
+          "sources": [
+            "IBKR get_price_snapshot conid 180352934, 2026-12-09",
+            "SEC 8-K EX-99.1 2026-11-09 (form8-kxexhibit991q2fy2027.htm)",
+            "SEC 10-Q 2026-11-09 (apps-20260930.htm)",
+            "SEC dei shares (companyfacts CIK 317788)",
+            "SEC 8-Ks 2026-09-23, 2026-11-05; 424B7 2026-10-01",
+            "01_screen/data/enriched/APPS.json (SEC XBRL TTM)"
+          ],
+          "lenses": [
+            "quant_leftovers"
+          ]
+        },
+        "skeptic": {
+          "ticker": "APPS",
+          "file_written": "/home/user/git_day_2/10x_research_run/06_search/skeptic_APPS.md",
+          "verdict": "reject",
+          "p5_touch_skeptic": 0.09,
+          "verified_numbers": "Price: $7.40 last (IBKR conid 180352934, 2026-12-09 19:50 UTC; bid 7.39/ask 7.43; prior close $7.53). 52w range $2.74-$15.335; 30-day HV 132%. Realized vol (yfinance): 103% 1y, 117% 3y.\n\nShares and market cap:\n- Basic shares 121,895,264 (10-Q cover, 2026-11-04). Market cap $902M.\n- Fully diluted 134.9M gross: RSU/RSA 4.89M, PSU 1.62M, options 5.28M at WAEP $9.51, warrants 1.22M at $4.84. About 133.4M at a $37 price under the treasury method.\n- 3-year basic share CAGR +6.4%/yr (101.31M on 2023-11-03 to 121.90M); diluted +8.7%/yr.\n\nRevenue and margins:\n- TTM revenue $638.6M (XBRL), +21.6% TTM. Q2 FY27 +27.3% (ODS +19.8%, AGP +42.0%). FY22 peak was $747.6M.\n- Non-GAAP gross margin 43% in Q2 FY27, vs 49% in Q1 and 47% a year earlier.\n- GAAP operating income TTM $73.6M (11.5%). GAAP net income TTM about -$5M.\n\nAdj. EBITDA:\n- TTM $150.5M. H1 FY27 $80.3M (Q1 $42.5M, Q2 $39.8M). FY26 $122.5M; H2 FY26 $70.1M.\n- FY27 guide on 2026-11-09: revenue $670-690M (up from $650-670M); adj. EBITDA $145-155M, unchanged since 2026-08-04.\n- Implied H2 FY27: adj. EBITDA $64.7-74.7M (-8% to +7% YoY); revenue +11% to +17% YoY.\n\nCash flow and SBC: SBC TTM $9.1M. OCF TTM $55.3M, capex $30.8M, FCF $24.5M.\n\nBalance sheet:\n- Cash $51.4M.\n- Blue Torch term loan: principal $385.5M (carrying $353.6M), SOFR +7.5-8%. FY30 balloon of $362M.\n- Net debt $334M on principal. EV about $1.24B, 8.2x adj. EBITDA.\n- Liquidity covenant cut to $15M (Apr 2026), reverting to $20M on 2027-01-01. $5M duration fee if a tranche is unpaid by 2026-12-31. 50% excess-cash-flow sweep. S-3ASR filed 2026-10-01.\n\nPrice reaction: the stock fell 36% on 2026-11-10 ($11.30 to $7.25, 20.4M shares traded).\n\nInsiders: zero open-market buys in the last 12 months.\n\n5x math: a $37 target needs EV of about $5.3-6.0B. That means FY31 adj. EBITDA of $355-499M, or 2.4-3.3x the FY27 guide. The conservative scenario gives about 2x; only the bull scenario (20% revenue CAGR, 28% margin, 15x) gives 5.6x.\n\nConditional anchor (px_monthly): stocks at ≤20% of their 5-year high, vol ≥80%, ≥2x off the 24-month low, cap ≥$500M, excluding 2020 starts. 5x-touch rate 8.6% (n=151). Without the cap filter, 13.8% (n=224).",
+          "fatal_flaws": [],
+          "discrepancies_vs_discovery": [
+            "The catalyst is misstated. The 2026-11-09 guide raise was revenue only ($650-670M to $670-690M). The adj. EBITDA guide of $145-155M was unchanged and implies H2 FY27 EBITDA roughly flat YoY (-8% to +7%), against +54% in H1. That is deceleration, not 'operating leverage'.",
+            "Discovery omitted the -36% one-day drop on 2026-11-10 ($11.30 to $7.25 on 20.4M shares), the day after the 'raised guide'.",
+            "Discovery omitted the non-GAAP gross margin compression: 43% in Q2 FY27 vs 49% in Q1 and 47% a year earlier. ODS segment profit grew only +9.6% on +19.8% revenue.",
+            "Discovery omitted the revenue-share accounting error correction: partner payouts were understated ($3.5M revised into Q1 FY27), on revenue from app delivery to devices that no longer get updates and from retry installs. There was also a separate Q1 ASC 805 liability correction.",
+            "Net debt is $334M on a principal basis ($385.5M including exit and duration fees), not $302M. The 5x math's assumption of ~$0.1B net debt by 2031 needs about $230M of paydown from roughly $25M/yr of FCF.",
+            "Discovery's '~135M diluted shares by 2031' is actually today's gross fully diluted count (134.9M). Allowing for SBC normalising and a possible refinancing raise, the 2031 count is more like 145-155M.",
+            "Discovery omitted the April 2026 covenant relief ($5M fee), the reversion to a $20M liquidity floor on 2027-01-01, the $5M duration fee if a tranche is unpaid by 2026-12-31, the 50% cash-flow sweep, and the 10-Q language that the company may raise equity.",
+            "Zero insider open-market purchases in the last 12 months; discovery did not mention this.",
+            "TTM FCF is $24.5M, not $55.3M. The enriched data file records capex as zero; actual TTM capex is $30.8M.",
+            "Price/24-month low is 5.2x on daily closes ($1.42 on 2024-12-12), not 4.4x. The new CFO's start and grant date is 2026-11-30, not 2026-11-02 (that is the agreement date). Price and market cap ($7.40 / $902M) differ from discovery only by noise."
+          ],
+          "reasoning": "My estimate for APPS is about 9%. That is below the 0.15 bar for a deep dive and far below the 50% the CIO wants, so the verdict is reject. I found no fatal solvency flaw.\n\nSolvency:\n- The Q2 FY27 10-Q contains no going-concern language.\n- The company is in covenant compliance and the debt matures in 2029.\n\nThe case for the stock rests on a catalyst that the filings contradict:\n- The 2026-11-09 'raise' was revenue only.\n- The adj. EBITDA guide was unchanged, which implies H2 FY27 EBITDA flat YoY after +54% in H1.\n- The stock fell 36% the next day.\n- Non-GAAP gross margin compressed from 49% to 43% in one quarter.\n- The company corrected an under-accrual of revenue share owed to partners.\n\nThe 5x math does not work on conservative inputs:\n- A $37 target needs EV of about $5.3-6.0B, or $355-499M of FY31 adj. EBITDA. That is 2.4-3.3x the guide, a 25-35% CAGR.\n- My conservative scenario (10% revenue CAGR, 24% margin, 10x) gives about 2x.\n- Only the bull case on every axis together (20% revenue CAGR, 28% margin, 15x, little dilution) reaches 5.6x.\n\nThe balance sheet adds dilution and refinancing risk:\n- Secured debt at SOFR +7.5-8%, with principal net debt of $334M against TTM FCF of $24.5M.\n- Covenant relief was needed in 2026.\n- The 10-Q says the company may raise equity, and an S-3ASR shelf is active.\n- There has been no insider buying, and management has turned over.\n\nThe one real offset is reflexivity. The stock rose about 5.3x within 2026, has 100%+ realized volatility and trades at 12% of its 5-year high. A sentiment-driven touch of $37 is therefore possible without the fundamentals actually arriving.\n\nHow I got to 9%:\n- Base rate about 6.5%.\n- Conditional anchor computed from the price history: 8.6% to 13.8%, blended to about 11%.\n- Survivorship haircut x0.70.\n- Reflexivity x1.30.\n- Fundamentals x0.90.\n- Capital structure x0.95.\n- Insiders and management x0.97.\n- Result about 8.3%, rounded to 0.09.\n\nA driftless GBM cross-check gives 12-16% at 70-100% volatility, which I treat as an upper-side check. Discovery's 0.10 is directionally right, but its catalyst framing was too optimistic.\n\nWeb search budget was exhausted, so the earnings-call commentary, analyst notes and any litigation after the drop were not checked."
+        }
+      },
+      {
+        "candidate": {
+          "ticker": "NNE",
+          "name": "Nano Nuclear Energy Inc.",
+          "exchange": "NASDAQ",
+          "country": "US",
+          "archetype_or_situation": "Pre-revenue microreactor developer (KRONOS MMR) trading at ~0.76x net cash after a 79% one-year decline; sentiment option with a long runway",
+          "price": 7.77,
+          "price_source_ts": "IBKR snapshot conid 701518202, 2026-12-09 18:32:50 UTC",
+          "market_cap_musd": 419.4,
+          "ttm_revenue_musd": 1.2,
+          "net_cash_musd": 563.3,
+          "share_cagr_3y": 0.3,
+          "catalyst": "NRC review of the KRONOS MMR construction permit application at UIUC (submitted 2026-04-02, accepted 2026-05-18; decision date unverified); any renewed nuclear/AI-power sentiment cycle",
+          "catalyst_date": "NRC CPA decision: date UNVERIFIED (review ongoing since 2026-05-18)",
+          "five_x_math": "Target $38.85 needs ~$2.1B market cap (more if NNE issues stock into a rally). No revenue path supports that by 2031; it is purely a sentiment re-rating. The stock traded at $39.87 within the last 52 weeks and ran ~10x in the 2024-25 nuclear wave. Downside is cushioned by net cash of ~$10.19/share (cash $406.6M + STI $156.7M less $13.3M liabilities) and a burn of ~$45M/yr partly offset by $20M of interest income.",
+          "p5_touch_quick": 0.1,
+          "evidence_vs_base_rate": "Crashed, ~110%-vol anchor ~13%. x1.2 net cash above market cap with ~10-year runway (low ruin and forced-dilution risk) -> 15.6%. x0.7 pre-revenue; 5x needs a new mania (~35% chance within 5 years by my estimate, ~35-40% conditional chance of reaching 5x) -> 11%. x0.9 habitual equity issuance (30% share CAGR) -> ~10%. About 1.7x the generic base rate; far below 50%.",
+          "red_flags": [
+            "Pre-revenue; borderline against the pre-revenue exclusion (not a shell: has operating assets and an NRC docket)",
+            "30%/yr share-count growth since IPO",
+            "Crowded microreactor field; licensing timelines long and uncertain",
+            "Cash could be deployed into low-return projects"
+          ],
+          "sources": [
+            "SEC 10-K FY2026 0001493152-26-054644 (cash, liabilities, KRONOS CPA dates, shares)",
+            "SEC XBRL companyfacts CIK 1923891 (STI $156.7M, revenue, operating loss, OCF)",
+            "SEC dei cover shares (53.98M at 2026-11-23; 28.57M at 2024-06-18)",
+            "IBKR snapshot 2026-12-09 18:32:50 UTC",
+            "https://www.tikr.com/blog/oklo-sinks-14-in-a-week-nuscale-down-19-as-the-ai-selloff-hits-nuclear-stocks-time-to-buy"
+          ],
+          "lenses": [
+            "power_grid_nuclear"
+          ]
+        },
+        "skeptic": {
+          "ticker": "NNE",
+          "file_written": "/home/user/git_day_2/10x_research_run/06_search/skeptic_NNE.md",
+          "verdict": "reject",
+          "p5_touch_skeptic": 0.09,
+          "verified_numbers": "Price $7.58 (IBKR conid 701518202, 2026-12-09, realtime; 30-day HV 110.9%, IV 93.8%; 52-week range $7.16-$39.87). 5x target $37.90. Basic shares 53,981,209 (10-K cover 2026-11-23). FD about 59.0M: investor warrants 2.99M at $24.73, underwriter warrants up to 0.36M, options 0.961M at $25.12, RSUs 0.70M. Market cap $409M basic / $447M FD. 3-year share CAGR +29.9%/yr (28.57M at 2024-06-18 to 53.98M; XBRL dei). FY26 (Sep) consolidated revenue $1.20M, all STS after the 2026-05-22 acquisition; STS stand-alone FY revenue about $7.6M unaudited (8-K Ex-99.1, 2026-11-30). Four customers = 84% of revenue. Operating loss -$60.7M; net loss -$39.2M after about $20M interest income; SBC $9.1M; OCF -$33.1M; capex -$11.7M (XBRL). Cash $406.6M + short-term investments $156.7M; liabilities $13.3M; no debt. Net cash about $550M = $10.19/share, so price is 0.74x net cash (10-K acc 0001493152-26-054644). The 10-K estimates UIUC prototype capex at $300-350M and says losses will increase. $400M ATM with about $373M unused. Tillman framework is non-binding and includes up to $100M of milestone warrants. DUF6 asset purchase: $9.5M cash + $4M stock, pending. NRC final safety evaluation expected Sep-2027 (company statement in the 10-K); construction 2H-2027; OL application 2028; fueling 2029-30. Short interest 36.5% of float (yfinance). Closing ATH $56.63 (2025-10-07); 12-month closing high $38.86 (2025-12-11).",
+          "fatal_flaws": [],
+          "discrepancies_vs_discovery": [
+            "Price is now $7.58 vs $7.77, so the 5x target is $37.90 and the stock is down 23% since a $9.87 director sale on 2026-12-03.",
+            "Discovery's '~10-year runway' and net-cash cushion are wrong. The 10-K estimates $300-350M of UIUC prototype capex and says operating losses will increase. Five-year cash needs (about $650-800M) exceed net cash of about $550M, so the cash is a development budget, not a floor, and nothing forces its distribution.",
+            "Dilution was understated. Besides the 30% share CAGR there are about 4.0-4.3M warrants and options struck near $25 (FD 59.0M), an unused ATM of about $373M, and up to $100M of Tillman milestone warrants. A realistic 5x needs about $2.35-2.65B of equity, roughly the market cap at the October 2025 mania top.",
+            "The catalyst is more dated than discovery found: the company expects the NRC final safety evaluation in Sep-2027, with construction in 2H-2027. It is still a university research reactor that produces no commercial revenue inside the window.",
+            "The 52-week high of $39.87 overstates the reference point. The 12-month closing high was $38.86 on 2025-12-11, the tail of the prior mania, and the stock has declined almost every month since.",
+            "Discovery left out: 36.5% short interest, the CTO terminated in June 2026, 84% customer concentration at STS, the non-binding status of the Tillman framework, and the pending DUF6 asset purchase that expands scope and spending."
+          ],
+          "reasoning": "I recommend REJECT at P5_touch_skeptic = 0.09 (range 0.06-0.13), below the 0.15 gate and far below the CIO's >50% bar.\n\nThere is no hard fatal flaw: no going-concern doubt, no debt, US-domiciled, and it is not a shell (it has STS revenue and a live NRC docket).\n\nThe thesis is a pure sentiment option. There is no route through revenue or asset value: no commercial KRONOS revenue before the early 2030s on the company's own timeline, and STS brings in about $7.6M a year.\n\nThe trading-below-net-cash angle is weaker than discovery said. The about $550M of net cash is earmarked for a $300-350M first-of-its-kind research reactor plus rising opex, nothing forces a distribution, and a $373M ATM lets management sell stock into any rally.\n\nA 5x to $37.90 needs about $2.35-2.65B of equity once that dilution is counted, about the market cap at the top of the 2025 nuclear mania, during a sector bust.\n\nAdjustment chain:\n- anchor 13% (crashed and high-vol: survivor-haircut conditional rate, cross-checked with a driftless GBM giving 12-17%);\n- x1.00 net cash, earmarked and offset by the ATM;\n- x0.75 pure sentiment route needing mania-top valuation;\n- x1.10 for 36.5% short interest;\n- x1.05 for dated narrative catalysts (Part 57 rule 1Q27, final safety evaluation Sep-27);\n- x0.85 for habitual dilution;\n- x0.95 for first-of-a-kind cost risk and CTO turnover.\nResult: about 9%.\n\nThe decomposition cross-check gives the same range: P(new mania) 35-45% x P(NNE reaches about $2.4-2.6B in it) 25-30% = 9-14%. On the Doob bound, P > 50% would need an expected 5-year multiple above 2.5x, which nothing here supports.\n\nWeb search was unavailable (the shared budget was used up), so the NRC's own review schedule is not independently checked; the Sep-2027 date is the company's statement as reported in the 10-K."
+        }
+      },
+      {
+        "candidate": {
+          "ticker": "QVCG",
+          "name": "QVC Group, Inc. (post-Chapter 11 reorganized equity)",
+          "exchange": "NASDAQ",
+          "country": "US",
+          "archetype_or_situation": "Post-reorganization orphan equity (emerged 2026-08-06), trading at 32% of the plan's own equity value and about 1.9x EV/TTM Adj. OIBDA; 25.4% holder buying in the open market",
+          "price": 8.47,
+          "price_source_ts": "IBKR snapshot conid 908516508, last 8.47 at 2026-12-09 17:46:59 UTC (REALTIME); yfinance close 8.525 on 2026-12-09",
+          "market_cap_musd": 423.5,
+          "ttm_revenue_musd": 7634,
+          "rev_growth_yoy": -0.22,
+          "gross_margin": 0.35,
+          "op_margin": 0.07,
+          "net_cash_musd": -581,
+          "catalyst": "Prepackaged Ch.11 filed 2026-04-16, confirmed 2026-07-20, effective 2026-08-06. Creditor selling overhang now. First full holiday quarter post-reorg (Q4-26 results, about Feb/Mar 2027). Permanent CEO appointment pending (interim CEO/Chair Mike George). Possible Russell inclusion June 2027 (unverified). Optional monetisation of the 60% QVC-Japan stake or CBI. GoldenTree (25.4%) accumulation and possible control.",
+          "catalyst_date": "2026-08-06 (emergence); next: Q4-26 results about Feb-Mar 2027",
+          "five_x_math": "Target $42.35 x ~53.75M diluted shares (50.0M + assumed 7.5% MIP) = ~$2.28B equity. Bull path: adj. OIBDA stabilises at ~$550M by 2029 (vs ~$672M TTM), FCF cuts net debt to ~$130M, NCI ~$300M, so required EV $2.71B = 4.9x OIBDA (plausible multiple, but stabilisation is doubtful given -26% YoY OIBDA). Base path: continued -12%/yr erosion gives OIBDA ~$420M, so 5x needs 6.7x EV/OIBDA (implausible); likely outcome 1.5-3x, toward plan value $26.68/sh = 3.15x. Current: EV ~$1.26B (cap 423 + debt 1,299 - cash 718 + NCI 258).",
+          "p5_touch_quick": 0.1,
+          "evidence_vs_base_rate": "Base ~6%. x2.5 for orphan post-reorg equity at 1.9x EV/OIBDA, 32% of plan equity value ($1,334M plan equity = $26.68/sh vs $8.47), 101% realised vol, giving 15%. x0.65 for secular decline (Q3-26 ex-CBI revenue -21.9%, 9M OIBDA -26%), giving 10%. x0.9 for 10% takeback coupon, Mitsui leakage, pending MIP, giving 9%. x1.15 for GoldenTree open-market buys (1.352M sh @ $12.35 on 2026-10-09; 250k @ $13.85 on 2026-10-02; now 12.68M sh = 25.4%), giving ~10%. Doob bound with an expected 5-year multiple of ~2x is about 40%, so consistent. Far below the 50% bar.",
+          "red_flags": [
+            "Linear-TV shopping in structural decline; 2026 revenue -20%+ and OIBDA -26% YoY like-for-like",
+            "~10% coupon on ~$1.3B takeback debt; new $600M ABL",
+            "Management incentive plan not yet adopted, so future dilution",
+            "CEO departed; interim CEO is also Chair",
+            "Creditor-owners selling (Oaktree sales); stock down from $20 listing to $8.47",
+            "GoldenTree 25.4% could pursue a take-private that caps the upside",
+            "40% QVC-Japan minority (Mitsui) leaks cash ($44M dividends to Mitsui in FY25)",
+            "TTM revenue excludes undisclosed CBI Q4-25; 3-year share CAGR not meaningful (new equity)"
+          ],
+          "sources": [
+            "SEC 10-Q Q3-2026 QVC Group (acc 0001254699-26-000034, filed 2026-11-16): shares 49,999,897; plan EV $2,040M; equity $1,334M; cash $718M; takeback $1,240M+$59M; segment revenue/OIBDA",
+            "SEC 10-K FY2025 QVC Inc (acc 0001254699-26-000004): adj. OIBDA FY23 $1,071M / FY24 $1,098M / FY25 $810M; revenue $8,293M; QVC-Japan 60/40 with Mitsui",
+            "SEC 8-K 2026-10-30 (acc 0001254699-26-000028) and 8-K 2026-11-09 Ex-99.1 (acc 0001254699-26-000030)",
+            "SEC 13D/A GoldenTree 2026-10-14 (acc 0001493152-26-047052); Form 4s 0001493152-26-047051, -045954, -040835; Oaktree Form 4 0001193125-26-423121",
+            "IBKR get_price_snapshot conid 908516508, 2026-12-09 17:46:59 UTC (last, bid/ask, 52w range 6.80-20.00, HV 101.5%)",
+            "yfinance 1.8 QVCG info/history 2026-12-09",
+            "https://www.davispolk.com/experience/qvc-emerges-chapter-11",
+            "https://news.bgov.com/bankruptcy-law/qvc-issues-1-2-billion-of-10-yield-debt-as-it-exits-bankruptcy",
+            "/home/user/git_day_2/10x_research_run/05_calibration/base_rates.json"
+          ],
+          "lenses": [
+            "special_situations"
+          ]
+        },
+        "skeptic": {
+          "ticker": "QVCG",
+          "file_written": "/home/user/git_day_2/10x_research_run/06_search/skeptic_QVCG.md",
+          "verdict": "reject",
+          "p5_touch_skeptic": 0.08,
+          "verified_numbers": "Price $8.30 (IBKR conid 908516508, last at 2026-12-09 19:51 UTC, REALTIME; bid 8.25 / ask 8.36; HV30 101.5%; 52-week range 6.80-20.00). yfinance close $8.325.\n\nShares and value:\n- Shares 49,999,897 (10-Q cover, 10/31/26). The MIP is not adopted and its size is undisclosed. No warrants, converts or ATM.\n- Market cap $415.0M.\n- Plan equity is $1,334M, or $26.68/share, so the price is 0.31x plan value. Plan EV is $2,040M (range $1,850-2,250M, excluding NCI).\n\nBalance sheet:\n- Debt: 10% Takeback Notes $1,240M plus Takeback Loans $59M, callable at par. The ABL is undrawn, with only $186M of availability.\n- Cash $718M unrestricted, plus $401M restricted.\n- Net debt $581M.\n- NCI $258M (Mitsui's 40% of QVC-Japan).\n- EV $996M attributable, $1,254M consolidated.\n\nOperating results:\n- TTM revenue about $8.32B, excluding CBI Q4-25 (yfinance shows $8.57B).\n- Revenue growth: Q3-26 -12.4% total, -12.8% ex-CBI; 9M -10.1%; FY25 -7.8%; FY24 -4.8%. The decline is accelerating.\n- Adj. OIBDA: FY23 $1,071M, FY24 $1,098M, FY25 $810M. 9M-26 $465M (-24%); Q3-26 $162M (-15%). TTM about $672M.\n- EV/TTM OIBDA 1.87x consolidated.\n- Gross margin (ex D&A) 35.2% for 9M-26. OIBDA margin 8.4% in Q3-26 vs 8.6% a year earlier.\n- GAAP operating margin 6.0% (successor stub).\n- SBC $0 since emergence. 9M-26 FCF about $87M.\n- 3-year share CAGR not meaningful: new equity was issued 2026-08-06.\n- Going-concern doubt removed.\n\nOwnership: SVP 26.2%, GoldenTree 25.4%, Oaktree 14.4%, Silver Point 9.9%, so the top 4 hold about 76%. 37.6M shares (75%) are registered for resale.\n\nSources: SEC 10-Q acc 0001254699-26-000034; 10-K 0001254699-26-000004; 424B3 0001104659-26-112834; 13D/A 0001493152-26-047052; 13G filings 0001193125-26-460604 and 0001140361-26-046861; Form 4s.",
+          "fatal_flaws": [
+            "No path to 5x at conservative inputs. In the base path (revenue -8 to -12% a year, 8% OIBDA margin, about $440M OIBDA in 2030), a 5x needs a 5.6-6.0x EV/OIBDA multiple on a shrinking linear-TV retailer. 5x needs revenue to stabilise, but the decline is accelerating (-4.8% in FY24, -7.8% in FY25, -10 to -13% in 2026).",
+            "Control and cap risk. Two distressed funds (SVP 26.2% and GoldenTree 25.4%) hold 51.6% and have board nomination rights. They are the natural buyers in any take-private, which would likely be priced off the depressed market, not at 5x. 75% of the shares are registered for resale."
+          ],
+          "discrepancies_vs_discovery": [
+            "The price is $8.30, not $8.47, so the market cap is $415M, not $423.5M.",
+            "TTM revenue was wrong: $7,634M stated vs about $8.32B (excluding CBI Q4-25; yfinance shows $8.57B). Discovery subtracted 9M-25 including CBI ($6,553M) from FY25 excluding CBI ($8,293M). Q4-25 ex-CBI revenue is $2,422M, not $1,740M.",
+            "The revenue decline was overstated: discovery's -21.9% compared Q3-26 ex-CBI ($1,728M) with Q3-25 including CBI ($2,213M). True like-for-like is -12.8% ex-CBI and -12.4% total. 9M ex-CBI is -10.4%, not -19.7%.",
+            "GoldenTree's large purchases were negotiated blocks from Silver Point, not open-market accumulation: 720k @ $16.45 on 9/3, 1.6M @ $16.25 on 9/8 and 1.352M @ $12.35 on 10/09 match Silver Point's Form 4 sales. GoldenTree has filed no purchases since 10/09.",
+            "The seller is Silver Point (8.67M down to 4.95M shares), not Oaktree. Oaktree still holds 7,205,667 shares (14.4%; 13G/A event date 2026-12-01) and sold only 5,224 shares.",
+            "Discovery omitted four risks: the 37.6M-share (75%) S-1 resale shelf; the pending appeal of the Confirmation Order by former preferred holders; ABL availability of only $186M; and about 76% of the shares held by four funds.",
+            "The EV conventions were mixed: plan EV of $2,040M excludes NCI, while discovery's $1.26B EV includes NCI. Like-for-like attributable EV is $996M, 49% of plan EV."
+          ],
+          "reasoning": "QVCG is a real operating business, not an excluded type. It is Nasdaq-listed, US-domiciled, has no going-concern doubt, no convertibles, no warrants and no ATM, and it is deeply discounted: 31% of plan equity value and about 1.9x consolidated EV/OIBDA. My base case of mean reversion gives about 3x at a 4x OIBDA multiple by 2030.\n\nThe 5x target is $41.50, which means about $2.08-2.24B of equity. Getting there requires two things:\n1. Revenue in linear-TV shopping stops shrinking. It is shrinking faster each year: -4.8% in FY24, -7.8% in FY25, and -10 to -13% in 2026.\n2. The stock is re-rated to at least 5.6x EV/OIBDA. Without stabilisation, that multiple is implausible for a business shrinking about 10% a year.\n\nA takeover at 5x would value the attributable business about 30% above the plan's own DCF midpoint. The likely acquirers are the controlling funds (SVP and GoldenTree, 51.6% together), and they would buy low. The supposed accumulation signal is weaker than discovery claimed: GoldenTree's big purchases were blocks crossed from Silver Point at $12-16, and it has not bought since the price halved.\n\nThe equity is a leveraged stub with about 100% realised vol, which raises the chance of touching 5x. I accounted for that in the adjustment chain:\n- Base rate: 6%.\n- x1.6 for vol and leverage, giving 9.6%.\n- x1.5 for deep value, giving 14.4%.\n- x0.6 for accelerating secular decline, giving 8.6%.\n- x0.85 for control, overhang and seller behaviour, giving 7.3%.\n- x1.1 net of the remaining items, giving about 8%.\n\nThis is consistent with the Doob bound (30-40%) and with a GBM touch model scaled to the empirical base rate (6-8%).\n\nP5_touch is about 0.08, below the 0.15 advance gate and far from the user's >50% requirement for 5-10x. Reject.\n\nWeb search was unavailable (session budget exhausted), so Russell timing and the FY26 10-K date remain UNVERIFIED. Neither would change the verdict."
+        }
+      },
+      {
+        "candidate": {
+          "ticker": "URGN",
+          "name": "UroGen Pharma Ltd.",
+          "exchange": "Nasdaq",
+          "country": "US (HQ Princeton, NJ)",
+          "archetype_or_situation": "Approved-product launch in year 2 (ZUSDURI, recurrent LG-IR-NMIBC), stock down 43% from 52w high after Q3 deceleration",
+          "price": 28.78,
+          "price_source_ts": "IBKR SMART last, 2026-12-09T18:28:31Z (yfinance close 28.70)",
+          "market_cap_musd": 1411.7,
+          "ttm_revenue_musd": 250.3,
+          "rev_growth_yoy": 1.59,
+          "gross_margin": 0.914,
+          "op_margin": -0.124,
+          "net_cash_musd": -108.1,
+          "share_cagr_3y": 0.169,
+          "catalyst": "ZUSDURI ramp: Q2-26 $50.4M (+73% QoQ), Q3-26 $68.0M (+35% QoQ); company op income turned positive in Q3 (+$8.3M); UGN-103 NDA PDUFA 2027-06-14; method-of-treatment patent to July 2044",
+          "catalyst_date": "2027-06-14",
+          "five_x_math": "5x = $143.90. About 54M diluted shares (option count assumed) give equity of about $7.8B and EV of about $7.9B. Path: 2030-31 revenue of $1.5B (ZUSDURI about $1.3B, roughly 25% of the company's own >$5B TAM claim) x 45% op margin = EBIT about $675M, at 12x EV/EBIT = $8.1B. The binding input is revenue: about 4.8x the Q3 ZUSDURI run-rate ($272M) in about 4 years (48% CAGR) on a decelerating QoQ curve. Margin (GM 91%) and multiple are plausible.",
+          "p5_touch_quick": 0.12,
+          "evidence_vs_base_rate": "Prior 11% (healthcare start-cap $150M-5B, vol>=60%, >=40% below 12m high: 22.2% raw, halved for survivorship) x1.2 (verified steep ramp, company op-profitable, large stated TAM, 2044 IP) x1.05 (nearer catalyst: UGN-103 PDUFA) x0.85 (needs about 48% CAGR on a decelerating curve; $200M debt; JELMYTO eroding) = ~12%. Far below the 50% bar.",
+          "red_flags": [
+            "ZUSDURI QoQ growth decelerating (73% -> 35%)",
+            "JELMYTO revenue declining ($25.7M -> $21.0M YoY)",
+            "$200M debt, net debt ~$108M",
+            "3-yr share CAGR 16.9%",
+            "TAM >$5B is a company estimate"
+          ],
+          "sources": [
+            "IBKR snapshot conid 274950744 2026-12-09",
+            "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034769/ex_1036873.htm",
+            "https://www.sec.gov/Archives/edgar/data/1668243/000143774926025793/ex_995856.htm",
+            "https://www.sec.gov/Archives/edgar/data/1668243/000143774926006234/urgn20251231_10k.htm",
+            "https://data.sec.gov/api/xbrl/companyfacts/CIK0001668243.json",
+            "https://www.earningswhispers.com/article/URGN/r1637"
+          ],
+          "lenses": [
+            "healthcare_launch"
+          ]
+        },
+        "skeptic": {
+          "ticker": "URGN",
+          "file_written": "/home/user/git_day_2/10x_research_run/06_search/skeptic_URGN.md",
+          "verdict": "reject",
+          "p5_touch_skeptic": 0.07,
+          "verified_numbers": "Price and market cap:\n- Price $28.71 (IBKR SMART, conid 274950744, 2026-12-09); bid 28.67 / ask 28.81.\n- 52w high $50.81, 52w low $16.50; 30d HV 98.8%, IV 85%.\n- Closing high $50.29 on 2026-08-19; the stock fell from $34.40 to $24.75 on Q3 results (yfinance).\n\nShares:\n- Basic 49,047,823 (2026-10-28).\n- Pre-funded warrants 1,615,522 at $0.001.\n- Options/RSUs/PSUs 5,229,885.\n- Market cap $1,455M (basic plus PFW); $1,605M fully diluted (55.89M sh).\n\nBalance sheet (10-Q 9/30/26):\n- Cash plus marketable securities $90.5M.\n- Pharmakon loan $200M principal at 8.25% fixed, amortizing from Q2-2030.\n- RTW prepaid forward obligation $125.0M carrying value; up to $240.5M of payments remain, with a first lien on all product IP and receivables.\n- Net debt-like claims $234.5M; EV about $1.69B (6.7x TTM revenue, 3.2x FY27 consensus revenue).\n\nRevenue and margins (XBRL):\n- TTM revenue $250.3M, +159% YoY.\n- ZUSDURI by quarter: Q1-26 $29.2M, Q2 $50.4M, Q3 $68.0M. Dollar adds are shrinking: +21.2M, then +17.6M.\n- JELMYTO Q3 $21.0M vs $25.7M a year earlier; FY26 guide cut to about $90M.\n- TTM GM 91.4%, flattered by pre-approval expensed inventory into early 2027.\n- TTM op margin -12.4%; Q3 op income +$8.3M; Q3 net loss -$1.5M.\n- TTM SBC $19.3M (7.7% of revenue).\n\nDilution: 3-year share CAGR is 16.8% on basic shares and 12.0% including pre-funded warrants.\n\nReceivables and cash flow:\n- A/R went $33.1M, $55.4M, $88.8M, then $117.3M; DSO 98, 111, then 121 days, despite \"short payment terms\".\n- 9M-26 OCF -$93.5M; Q3 OCF about -$15M.\n- Two specialty distributors take about 100% of sales; the largest is 48%.\n\nCapital access and going concern:\n- ATM capacity $42.4M remaining; undrawn $50M loan tranche B available to 2027-06-30.\n- No converts.\n- No going-concern doubt.\n\nIP and exclusivity:\n- ZUSDURI regulatory exclusivity ends June 2028; its 3 composition patents expire 2031; a new method patent runs to July 2044.\n- JELMYTO generic (Teva settlement) from 2030-09-15.\n\nMarket and catalyst:\n- TAM claim: 59k recurrent patients a year, \">$5.0B\".\n- UGN-103 PDUFA 2027-06-14 is real (8-K 2026-11-04).\n- Consensus (yfinance): FY26 $319.6M, FY27 $534.8M, FY27 EPS $2.50; mean target $60.71.\n- Chair sold 20k sh at $30.15 on 2026-12-01.",
+          "fatal_flaws": [],
+          "discrepancies_vs_discovery": [
+            "Net debt is understated. Discovery said $108M but omitted the RTW prepaid forward obligation ($125.0M carrying value; up to $240.5M of payments remain; first-priority lien on all product IP and receivables). True net debt-like claims are $234.5M and EV is about $1.69B, not $1.52B.",
+            "'2044 IP' overstates the moat. ZUSDURI's three issued composition patents expire in 2031 and its regulatory exclusivity ends June 2028. Only one newly issued method-of-treatment patent runs to 2044. JELMYTO already settled with Teva for generic entry on 2030-09-15.",
+            "Discovery missed a receivables and cash-conversion red flag. A/R rose from $33M to $117M in 9 months (DSO 121 days vs disclosed 'short payment terms'). Q3 OCF was about -$15M despite +$8.3M op income. Revenue is booked on sell-in to two distributors.",
+            "Deceleration is worse than the QoQ % suggests. ZUSDURI dollar adds are shrinking (+21.2M, then +17.6M, then about +14M implied by Q4 consensus). Extrapolating that curve gives a plateau of about $0.55-0.75B a year.",
+            "Diluted share count: discovery assumed about 54M (option count UNVERIFIED). Verified is 55.9M (5.23M awards plus 1.62M pre-funded warrants). Price is $28.71, so 5x is $143.55 (discovery used $143.90).",
+            "Cash: $90.5M cash plus marketable securities (discovery $91.9M), plus $1.3M restricted.",
+            "Gross margin of 91% is flattered by ZUSDURI inventory expensed pre-approval, a benefit that runs into early 2027.",
+            "Prior: I reproduced the run's healthcare conditional base rate. The bucket URGN actually sits in (40-60% of 12m high) is 16.5% raw (n=91), not 22.2%, and recent cohorts are far lower (7-11%). The halved prior is about 8%, not 11%."
+          ],
+          "reasoning": "URGN is a real commercial launch, not a fragile one: ZUSDURI went from $29M to $68M a quarter this year, Q3 was op-profitable, management says cash lasts beyond one year, and the stock trades at about 11.5x FY27 consensus EPS. That makes it a plausible 2-3x name. A 5x touch ($143.55, about $8.6B equity on about 60M shares by 2030-31) is much harder.\n\nWhat a 5x needs:\n- About $1.3-1.45B of revenue by 2030 at a 45% op margin and 13-15x EBIT. That is about 45% CAGR from the FY26 consensus of $320M.\n- ZUSDURI would have to reach about 26% of the company's own recurrent-patient estimate, against about 5% today.\n- The market would have to pay a growth multiple in 2028-31, exactly when ZUSDURI loses regulatory exclusivity (June 2028) and its composition patents near expiry (2031), and when JELMYTO goes generic (September 2030).\n\nWhat the data shows instead:\n- Quarterly dollar increments are already shrinking.\n- Receivables are growing faster than revenue, so Q3 burned cash despite op profit.\n- The capital structure carries $325M of debt-like claims, including an RTW lien that discovery omitted.\n\nValuation cases: the conservative case (2030 revenue $1.0B, 40% margin, 13x) gives about 3.2x. Only a bull case with re-acceleration, UGN-103 approval and transition, and survival of Paragraph IV challenges reaches about 6x. M&A at 5x or more needs that same visible momentum.\n\nProbability:\n- The adjustment chain is: 8% prior (reproduced conditional base rate, halved for survivorship) x1.25 (verified launch, profitability, cheap on consensus, M&A appeal) x0.85 (decelerating adds, receivables and cash-flow quality, distributor concentration) x0.85 (patent and exclusivity cliff caps terminal value; JELMYTO shrinking) x0.95 (leverage and dilution history). That gives about 6.9%.\n- A scenario cross-check also gives 7-8%, so P5 is about 7%.\n\nVerdict: below the 0.15 gate and far below the CIO's 50%, so reject. I found no fatal flaw.\n\nCaveat: the shared web-search budget was exhausted, so all figures come from SEC filings, IBKR, yfinance and the run's own calibration data. Earnings-call context and competitor trial status (for example, J&J's intravesical programs in IR-NMIBC) are unverified and were not used in the math."
+        }
+      }
+    ],
+    "not_screened": [
+      {
+        "ticker": "ADV",
+        "lenses": [
+          "quant_leftovers"
+        ],
+        "p5_touch_quick": 0.08,
+        "name": "Advantage Solutions Inc."
+      },
+      {
+        "ticker": "ELMT",
+        "lenses": [
+          "defense_space"
+        ],
+        "p5_touch_quick": 0.08,
+        "name": "The Elmet Group Co."
+      },
+      {
+        "ticker": "BKSY",
+        "lenses": [
+          "defense_space"
+        ],
+        "p5_touch_quick": 0.08,
+        "name": "BlackSky Technology Inc."
+      },
+      {
+        "ticker": "SNDX",
+        "lenses": [
+          "healthcare_launch"
+        ],
+        "p5_touch_quick": 0.08,
+        "name": "Syndax Pharmaceuticals, Inc."
+      },
+      {
+        "ticker": "CTEV",
+        "lenses": [
+          "insider_founder"
+        ],
+        "p5_touch_quick": 0.08,
+        "name": "Claritev Corp"
+      },
+      {
+        "ticker": "STUB",
+        "lenses": [
+          "insider_founder"
+        ],
+        "p5_touch_quick": 0.08,
+        "name": "StubHub Holdings, Inc."
+      },
+      {
+        "ticker": "TROX",
+        "lenses": [
+          "international_sec"
+        ],
+        "p5_touch_quick": 0.08,
+        "name": "Tronox Holdings plc"
+      },
+      {
+        "ticker": "HIMS",
+        "lenses": [
+          "fallen_growth_ipos"
+        ],
+        "p5_touch_quick": 0.08,
+        "name": "Hims & Hers Health, Inc."
+      },
+      {
+        "ticker": "ATLC",
+        "lenses": [
+          "quant_leftovers"
+        ],
+        "p5_touch_quick": 0.07,
+        "name": "Atlanticus Holdings Corp"
+      },
+      {
+        "ticker": "SMR",
+        "lenses": [
+          "power_grid_nuclear"
+        ],
+        "p5_touch_quick": 0.07,
+        "name": "NuScale Power Corporation"
+      },
+      {
+        "ticker": "ICHR",
+        "lenses": [
+          "ai_infra_semis"
+        ],
+        "p5_touch_quick": 0.07,
+        "name": "Ichor Holdings, Ltd."
+      },
+      {
+        "ticker": "AXTI",
+        "lenses": [
+          "ai_infra_semis"
+        ],
+        "p5_touch_quick": 0.07,
+        "name": "AXT Inc"
+      },
+      {
+        "ticker": "ABEO",
+        "lenses": [
+          "healthcare_launch"
+        ],
+        "p5_touch_quick": 0.07,
+        "name": "Abeona Therapeutics Inc."
+      },
+      {
+        "ticker": "GAU",
+        "lenses": [
+          "international_sec"
+        ],
+        "p5_touch_quick": 0.07,
+        "name": "Galiano Gold Inc."
+      },
+      {
+        "ticker": "ODD",
+        "lenses": [
+          "international_sec",
+          "fallen_growth_ipos"
+        ],
+        "p5_touch_quick": 0.07,
+        "name": "ODDITY Tech Ltd."
+      },
+      {
+        "ticker": "LIME",
+        "lenses": [
+          "fallen_growth_ipos"
+        ],
+        "p5_touch_quick": 0.07,
+        "name": "Neutron Holdings, Inc. (Lime)"
+      },
+      {
+        "ticker": "SEDG",
+        "lenses": [
+          "quant_leftovers"
+        ],
+        "p5_touch_quick": 0.06,
+        "name": "SolarEdge Technologies, Inc."
+      },
+      {
+        "ticker": "LEU",
+        "lenses": [
+          "power_grid_nuclear"
+        ],
+        "p5_touch_quick": 0.06,
+        "name": "Centrus Energy Corp."
+      },
+      {
+        "ticker": "POET",
+        "lenses": [
+          "ai_infra_semis"
+        ],
+        "p5_touch_quick": 0.06,
+        "name": "POET Technologies Inc."
+      },
+      {
+        "ticker": "YSS",
+        "lenses": [
+          "defense_space"
+        ],
+        "p5_touch_quick": 0.06,
+        "name": "York Space Systems Inc."
+      },
+      {
+        "ticker": "DCTH",
+        "lenses": [
+          "healthcare_launch"
+        ],
+        "p5_touch_quick": 0.06,
+        "name": "Delcath Systems, Inc."
+      },
+      {
+        "ticker": "MNTN",
+        "lenses": [
+          "fallen_growth_ipos"
+        ],
+        "p5_touch_quick": 0.06,
+        "name": "MNTN, Inc."
+      },
+      {
+        "ticker": "SATL",
+        "lenses": [
+          "defense_space"
+        ],
+        "p5_touch_quick": 0.05,
+        "name": "Satellogic Inc."
+      },
+      {
+        "ticker": "GILT",
+        "lenses": [
+          "defense_space"
+        ],
+        "p5_touch_quick": 0.05,
+        "name": "Gilat Satellite Networks Ltd."
+      }
+    ]
+  },
+  "workflowProgress": [
+    {
+      "type": "workflow_phase",
+      "index": 1,
+      "title": "Discovery"
+    },
+    {
+      "type": "workflow_phase",
+      "index": 2,
+      "title": "Skeptic screen"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 1,
+      "label": "lens:quant_leftovers",
+      "phaseIndex": 1,
+      "phaseTitle": "Discovery",
+      "agentId": "ad7b23461b9f691d4",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796839645906,
+      "queuedAt": 1796839645901,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "quant_leftovers",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. You MAY use general knowledge to generate search ideas (industries, company names to …",
+      "promptFramed": true,
+      "lastProgressAt": 1796840482601,
+      "tokens": 278378,
+      "toolCalls": 77,
+      "durationMs": 836695,
+      "resultPreview": "{\"lens\":\"quant_leftovers\",\"file_written\":\"/home/user/git_day_2/10x_research_run/06_search/quant_leftovers.md\",\"candidates\":[{\"ticker\":\"APPS\",\"name\":\"Digital Turbine, Inc.\",\"exchange\":\"NASDAQ\",\"country\":\"US\",\"price\":7.37,\"price_source_ts\":\"IBKR last 2026-12-09T18:11:53Z (yfinance 7.36)\",\"market_cap_musd\":898,\"ttm_revenue_musd\":638.6,\"rev_growth_yoy\":0.216,\"gross_margin\":0.56,\"op_margin\":0.115,\"net_…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 2,
+      "label": "lens:special_situations",
+      "phaseIndex": 1,
+      "phaseTitle": "Discovery",
+      "agentId": "aaeb90fe27ef17ed9",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796839645906,
+      "queuedAt": 1796839645901,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "special_situations",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. You MAY use general knowledge to generate search ideas (industries, company names to …",
+      "promptFramed": true,
+      "lastProgressAt": 1796840358199,
+      "tokens": 206862,
+      "toolCalls": 52,
+      "durationMs": 711619,
+      "resultPreview": "{\"lens\":\"special_situations\",\"file_written\":\"/home/user/git_day_2/10x_research_run/06_search/special_situations.md\",\"candidates\":[{\"ticker\":\"QVCG\",\"name\":\"QVC Group, Inc. (post-Chapter 11 reorganized equity)\",\"exchange\":\"NASDAQ\",\"country\":\"US\",\"archetype_or_situation\":\"Post-reorganization orphan equity (emerged 2026-08-06), trading at 32% of the plan's own equity value and about 1.9x EV/TTM Adj. O…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 3,
+      "label": "lens:microcap_inflection",
+      "phaseIndex": 1,
+      "phaseTitle": "Discovery",
+      "agentId": "adf4463995b3d112d",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796840358203,
+      "queuedAt": 1796839645901,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "microcap_inflection",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. You MAY use general knowledge to generate search ideas (industries, company names to …",
+      "promptFramed": true,
+      "lastProgressAt": 1796841174891,
+      "tokens": 261685,
+      "toolCalls": 69,
+      "durationMs": 816688,
+      "resultPreview": "{\"lens\":\"microcap_inflection\",\"file_written\":\"/home/user/git_day_2/10x_research_run/06_search/microcap_inflection.md\",\"candidates\":[{\"ticker\":\"MRAM\",\"name\":\"Everspin Technologies, Inc.\",\"exchange\":\"NASDAQ\",\"country\":\"US\",\"price\":11.44,\"price_source_ts\":\"IBKR last, conid 251176725, 2026-12-09 18:25:47 UTC (yfinance close 11.43, 2026-12-09)\",\"market_cap_musd\":280.7,\"ttm_revenue_musd\":69.06,\"rev_grow…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 4,
+      "label": "lens:power_grid_nuclear",
+      "phaseIndex": 1,
+      "phaseTitle": "Discovery",
+      "agentId": "a85d6c1a98523a948",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796840482605,
+      "queuedAt": 1796839645901,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "power_grid_nuclear",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. You MAY use general knowledge to generate search ideas (industries, company names to …",
+      "promptFramed": true,
+      "lastProgressAt": 1796841600026,
+      "tokens": 286632,
+      "toolCalls": 78,
+      "durationMs": 1117421,
+      "resultPreview": "{\"lens\":\"power_grid_nuclear\",\"file_written\":\"/home/user/git_day_2/10x_research_run/06_search/power_grid_nuclear.md\",\"candidates\":[{\"ticker\":\"FLNC\",\"name\":\"Fluence Energy, Inc.\",\"exchange\":\"NASDAQ\",\"country\":\"US\",\"archetype_or_situation\":\"Broken utility-scale storage integrator: execution collapse (negative Q4 GM, interim CEO/CFO) against a record $8.9B backlog; down 84% from its 52-week high\",\"pri…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 5,
+      "label": "lens:ai_infra_semis",
+      "phaseIndex": 1,
+      "phaseTitle": "Discovery",
+      "agentId": "a4cb307db04b452b6",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796841174895,
+      "queuedAt": 1796839645901,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "ai_infra_semis",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. You MAY use general knowledge to generate search ideas (industries, company names to …",
+      "promptFramed": true,
+      "lastProgressAt": 1796842095718,
+      "tokens": 262403,
+      "toolCalls": 60,
+      "durationMs": 920823,
+      "resultPreview": "{\"lens\":\"ai_infra_semis\",\"file_written\":\"/home/user/git_day_2/10x_research_run/06_search/ai_infra_semis.md\",\"candidates\":[{\"ticker\":\"AAOI\",\"name\":\"Applied Optoelectronics, Inc.\",\"exchange\":\"NASDAQ\",\"country\":\"US (Delaware; HQ Sugar Land TX)\",\"archetype_or_situation\":\"Hyper-growth 800G/1.6T transceiver supplier, 84% below its May-2026 high after the Nov-2026 AI-hardware crash\",\"price\":36.16,\"price_…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 6,
+      "label": "lens:defense_space",
+      "phaseIndex": 1,
+      "phaseTitle": "Discovery",
+      "agentId": "a34efb062f74c1d31",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796841600030,
+      "queuedAt": 1796839645902,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "defense_space",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. You MAY use general knowledge to generate search ideas (industries, company names to …",
+      "promptFramed": true,
+      "lastProgressAt": 1796842779786,
+      "tokens": 280167,
+      "toolCalls": 66,
+      "durationMs": 1179756,
+      "resultPreview": "{\"lens\":\"defense_space\",\"file_written\":\"/home/user/git_day_2/10x_research_run/06_search/defense_space.md\",\"candidates\":[{\"ticker\":\"ELMT\",\"name\":\"The Elmet Group Co.\",\"exchange\":\"NASDAQ\",\"country\":\"US\",\"price\":17.9,\"price_source_ts\":\"IBKR conid 876426090, 2026-12-09 18:51:37 UTC\",\"market_cap_musd\":549,\"ttm_revenue_musd\":257,\"rev_growth_yoy\":0.377,\"gross_margin\":0.251,\"op_margin\":0.034,\"net_cash_mus…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 7,
+      "label": "lens:healthcare_launch",
+      "phaseIndex": 1,
+      "phaseTitle": "Discovery",
+      "agentId": "acc483e535f714e7d",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796842095722,
+      "queuedAt": 1796839645902,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "healthcare_launch",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. You MAY use general knowledge to generate search ideas (industries, company names to …",
+      "promptFramed": true,
+      "lastProgressAt": 1796843051614,
+      "tokens": 283586,
+      "toolCalls": 72,
+      "durationMs": 955892,
+      "resultPreview": "{\"lens\":\"healthcare_launch\",\"file_written\":\"/home/user/git_day_2/10x_research_run/06_search/healthcare_launch.md\",\"candidates\":[{\"ticker\":\"URGN\",\"name\":\"UroGen Pharma Ltd.\",\"exchange\":\"Nasdaq\",\"country\":\"US (HQ Princeton, NJ)\",\"archetype_or_situation\":\"Approved-product launch in year 2 (ZUSDURI, recurrent LG-IR-NMIBC), stock down 43% from 52w high after Q3 deceleration\",\"price\":28.78,\"price_source…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 8,
+      "label": "lens:insider_founder",
+      "phaseIndex": 1,
+      "phaseTitle": "Discovery",
+      "agentId": "aa465abfa7df16921",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796842779790,
+      "queuedAt": 1796839645902,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "insider_founder",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. You MAY use general knowledge to generate search ideas (industries, company names to …",
+      "promptFramed": true,
+      "lastProgressAt": 1796843787196,
+      "tokens": 306946,
+      "toolCalls": 78,
+      "durationMs": 1007406,
+      "resultPreview": "{\"lens\":\"insider_founder\",\"file_written\":\"/home/user/git_day_2/10x_research_run/06_search/insider_founder.md\",\"candidates\":[{\"ticker\":\"UPST\",\"name\":\"Upstart Holdings, Inc.\",\"exchange\":\"NASDAQ\",\"country\":\"US\",\"price\":17.12,\"price_source_ts\":\"IBKR snapshot conid 460492620, 2026-12-09 19:08 UTC\",\"market_cap_musd\":1693,\"ttm_revenue_musd\":1339.5,\"rev_growth_yoy\":0.34,\"op_margin\":0.046,\"net_cash_musd\":-…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 9,
+      "label": "lens:international_sec",
+      "phaseIndex": 1,
+      "phaseTitle": "Discovery",
+      "agentId": "a042032165d0697b8",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796843051619,
+      "queuedAt": 1796839645902,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "international_sec",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. You MAY use general knowledge to generate search ideas (industries, company names to …",
+      "promptFramed": true,
+      "lastProgressAt": 1796844663349,
+      "tokens": 92117,
+      "toolCalls": 114,
+      "durationMs": 1611730,
+      "resultPreview": "{\"lens\":\"international_sec\",\"file_written\":\"/home/user/git_day_2/10x_research_run/06_search/international_sec.md\",\"candidates\":[{\"ticker\":\"TROX\",\"name\":\"Tronox Holdings plc\",\"exchange\":\"NYSE\",\"country\":\"United Kingdom\",\"archetype_or_situation\":\"Levered cyclical at trough (TiO2), distressed equity stub, at ~18% of 52w high\",\"price\":1.925,\"price_source_ts\":\"IBKR snapshot conid 357888136, 2026-12-09 …"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 10,
+      "label": "lens:fallen_growth_ipos",
+      "phaseIndex": 1,
+      "phaseTitle": "Discovery",
+      "agentId": "a888a61565b125e70",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796843787199,
+      "queuedAt": 1796839645902,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "fallen_growth_ipos",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. You MAY use general knowledge to generate search ideas (industries, company names to …",
+      "promptFramed": true,
+      "lastProgressAt": 1796844888026,
+      "tokens": 326909,
+      "toolCalls": 91,
+      "durationMs": 1100827,
+      "resultPreview": "{\"lens\":\"fallen_growth_ipos\",\"file_written\":\"/home/user/git_day_2/10x_research_run/06_search/fallen_growth_ipos.md\",\"candidates\":[{\"ticker\":\"INOD\",\"name\":\"Innodata Inc.\",\"exchange\":\"NASDAQ\",\"country\":\"US\",\"archetype_or_situation\":\"(b) Fallen AI training-data growth leader: down 75% from a $121.50 close on 2026-06-04, still growing above 40%, GAAP profitable, net cash\",\"price\":31.1,\"price_source_ts…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 11,
+      "label": "skeptic:AAOI",
+      "phaseIndex": 2,
+      "phaseTitle": "Skeptic screen",
+      "agentId": "a6dd355264647ce9f",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796844888037,
+      "queuedAt": 1796844888033,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "AAOI",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. You MAY use general knowledge to generate search ideas (industries, company names to …",
+      "promptFramed": true,
+      "lastProgressAt": 1796845144851,
+      "tokens": 157154,
+      "toolCalls": 23,
+      "durationMs": 256813,
+      "resultPreview": "{\"ticker\":\"AAOI\",\"file_written\":\"/home/user/git_day_2/10x_research_run/06_search/skeptic_AAOI.md\",\"verdict\":\"reject\",\"p5_touch_skeptic\":0.12,\"verified_numbers\":\"- **Price:** $35.89 last (bid 35.80 / ask 35.97); 30d HV 154%, IV 115%; 52w intraday high $233.67. Source: IBKR conid 135423662, 2026-12-09.\\n- **Price path:** closing high $223.10 on 2026-05-13; Jan-26 month-end close $43.61; now 16% of t…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 12,
+      "label": "skeptic:UPST",
+      "phaseIndex": 2,
+      "phaseTitle": "Skeptic screen",
+      "agentId": "ada8b55de3980174c",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796844888038,
+      "queuedAt": 1796844888033,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "UPST",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. You MAY use general knowledge to generate search ideas (industries, company names to …",
+      "promptFramed": true,
+      "lastProgressAt": 1796845212029,
+      "tokens": 143182,
+      "toolCalls": 38,
+      "durationMs": 323343,
+      "resultPreview": "{\"ticker\":\"UPST\",\"file_written\":\"/home/user/git_day_2/10x_research_run/06_search/skeptic_UPST.md\",\"verdict\":\"reject\",\"p5_touch_skeptic\":0.11,\"verified_numbers\":\"- Price: $17.04 (IBKR conid 460492620, 2026-12-09 19:34 UTC; prior close $17.38; 52w high/low $52.10/$15.54). The 5x target is $85.20. Post-2024 high was $96.43 intraday (2025-02-13, yfinance).\\n- Shares and market cap: 98,908,658 shares (…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 13,
+      "label": "skeptic:MRAM",
+      "phaseIndex": 2,
+      "phaseTitle": "Skeptic screen",
+      "agentId": "a54e451c5bdb51231",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796845144854,
+      "queuedAt": 1796844888033,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "MRAM",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. You MAY use general knowledge to generate search ideas (industries, company names to …",
+      "promptFramed": true,
+      "lastProgressAt": 1796845473871,
+      "tokens": 158517,
+      "toolCalls": 33,
+      "durationMs": 329017,
+      "resultPreview": "{\"ticker\":\"MRAM\",\"file_written\":\"/home/user/git_day_2/10x_research_run/06_search/skeptic_MRAM.md\",\"verdict\":\"reject\",\"p5_touch_skeptic\":0.1,\"verified_numbers\":\"Price: IBKR last $11.51 (conid 251176725, 2026-12-09 19:37:59 UTC; bid 11.53 / ask 11.58). 30d HV 114%, IV 91%. 52w H/L $51.50 / $8.00 intraday. yfinance closing high $44.01 on 2026-05-12; closing low $8.16 on 2026-03-30.\\n\\nShares and mark…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 14,
+      "label": "skeptic:URGN",
+      "phaseIndex": 2,
+      "phaseTitle": "Skeptic screen",
+      "agentId": "a9fc6cbbd79c46eb7",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796845212032,
+      "queuedAt": 1796844888033,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "URGN",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. You MAY use general knowledge to generate search ideas (industries, company names to …",
+      "promptFramed": true,
+      "lastProgressAt": 1796845553682,
+      "tokens": 179642,
+      "toolCalls": 44,
+      "durationMs": 341650,
+      "resultPreview": "{\"ticker\":\"URGN\",\"file_written\":\"/home/user/git_day_2/10x_research_run/06_search/skeptic_URGN.md\",\"verdict\":\"reject\",\"p5_touch_skeptic\":0.07,\"verified_numbers\":\"Price and market cap:\\n- Price $28.71 (IBKR SMART, conid 274950744, 2026-12-09); bid 28.67 / ask 28.81.\\n- 52w high $50.81, 52w low $16.50; 30d HV 98.8%, IV 85%.\\n- Closing high $50.29 on 2026-08-19; the stock fell from $34.40 to $24.75 on…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 15,
+      "label": "skeptic:GLXY",
+      "phaseIndex": 2,
+      "phaseTitle": "Skeptic screen",
+      "agentId": "abe254e4743b3c7b1",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796845473873,
+      "queuedAt": 1796844888033,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "GLXY",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. You MAY use general knowledge to generate search ideas (industries, company names to …",
+      "promptFramed": true,
+      "lastProgressAt": 1796845907877,
+      "tokens": 189499,
+      "toolCalls": 42,
+      "durationMs": 434004,
+      "resultPreview": "{\"ticker\":\"GLXY\",\"file_written\":\"/home/user/git_day_2/10x_research_run/06_search/skeptic_GLXY.md\",\"verdict\":\"reject\",\"p5_touch_skeptic\":0.1,\"verified_numbers\":\"Price and market:\\n- Price $10.45 (IBKR conid 784233662, 2026-12-09); 52w range $9.54-$36.10.\\n- All-time Nasdaq-era closing high $42.86 on 2025-10-21 (yfinance).\\n- Volatility: 30d realized 146%, IV 109%, 1y realized 99%.\\n\\nShares and mar…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 16,
+      "label": "skeptic:INOD",
+      "phaseIndex": 2,
+      "phaseTitle": "Skeptic screen",
+      "agentId": "a982af738f7e3a0ac",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796845553684,
+      "queuedAt": 1796844888033,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "INOD",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. You MAY use general knowledge to generate search ideas (industries, company names to …",
+      "promptFramed": true,
+      "lastProgressAt": 1796845853676,
+      "tokens": 165511,
+      "toolCalls": 30,
+      "durationMs": 299992,
+      "resultPreview": "{\"ticker\":\"INOD\",\"file_written\":\"/home/user/git_day_2/10x_research_run/06_search/skeptic_INOD.md\",\"verdict\":\"reject\",\"p5_touch_skeptic\":0.1,\"verified_numbers\":\"Price: IBKR last $30.76 at 2026-12-09 19:36 UTC, bid/ask 31.20/31.32; reference mid $31.25, so the 5x target is $156.3. Basic shares 34,412,692 (10-Q cover 2026-10-30), giving a $1,075M market cap. Fully diluted shares 36.74M (adds 0.83M op…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 17,
+      "label": "skeptic:APPS",
+      "phaseIndex": 2,
+      "phaseTitle": "Skeptic screen",
+      "agentId": "a1ded3385edaad619",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796845853679,
+      "queuedAt": 1796844888033,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "APPS",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. You MAY use general knowledge to generate search ideas (industries, company names to …",
+      "promptFramed": true,
+      "lastProgressAt": 1796846230235,
+      "tokens": 183527,
+      "toolCalls": 36,
+      "durationMs": 376556,
+      "resultPreview": "{\"ticker\":\"APPS\",\"file_written\":\"/home/user/git_day_2/10x_research_run/06_search/skeptic_APPS.md\",\"verdict\":\"reject\",\"p5_touch_skeptic\":0.09,\"verified_numbers\":\"Price: $7.40 last (IBKR conid 180352934, 2026-12-09 19:50 UTC; bid 7.39/ask 7.43; prior close $7.53). 52w range $2.74-$15.335; 30-day HV 132%. Realized vol (yfinance): 103% 1y, 117% 3y.\\n\\nShares and market cap:\\n- Basic shares 121,895,264…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 18,
+      "label": "skeptic:QVCG",
+      "phaseIndex": 2,
+      "phaseTitle": "Skeptic screen",
+      "agentId": "a3c9e3a108766407a",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796845907879,
+      "queuedAt": 1796844888033,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "QVCG",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. You MAY use general knowledge to generate search ideas (industries, company names to …",
+      "promptFramed": true,
+      "lastProgressAt": 1796846300658,
+      "tokens": 185128,
+      "toolCalls": 33,
+      "durationMs": 392778,
+      "resultPreview": "{\"ticker\":\"QVCG\",\"file_written\":\"/home/user/git_day_2/10x_research_run/06_search/skeptic_QVCG.md\",\"verdict\":\"reject\",\"p5_touch_skeptic\":0.08,\"verified_numbers\":\"Price $8.30 (IBKR conid 908516508, last at 2026-12-09 19:51 UTC, REALTIME; bid 8.25 / ask 8.36; HV30 101.5%; 52-week range 6.80-20.00). yfinance close $8.325.\\n\\nShares and value:\\n- Shares 49,999,897 (10-Q cover, 10/31/26). The MIP is not…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 19,
+      "label": "skeptic:FLNC",
+      "phaseIndex": 2,
+      "phaseTitle": "Skeptic screen",
+      "agentId": "a123e6e43c2378db9",
+      "model": "claude-opus-5-5",
+      "state": "error",
+      "startedAt": 1796846230238,
+      "queuedAt": 1796844888034,
+      "attempt": 1,
+      "lastToolName": "Bash",
+      "lastToolSummary": "cd /tmp/claude-0/s/834364320345/scratchpad/search/; cat > f…",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. You MAY use general knowledge to generate search ideas (industries, company names to …",
+      "promptFramed": true,
+      "lastProgressAt": 1796846538457,
+      "error": "You've hit your 5-hour limit · resets 9:10pm (UTC)",
+      "tokens": 161412,
+      "toolCalls": 39,
+      "durationMs": 308219
+    },
+    {
+      "type": "workflow_agent",
+      "index": 20,
+      "label": "skeptic:NNE",
+      "phaseIndex": 2,
+      "phaseTitle": "Skeptic screen",
+      "agentId": "a9bb7c857e93710e0",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796846300662,
+      "queuedAt": 1796844888034,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "NNE",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. You MAY use general knowledge to generate search ideas (industries, company names to …",
+      "promptFramed": true,
+      "lastProgressAt": 1796846509372,
+      "tokens": 141912,
+      "toolCalls": 26,
+      "durationMs": 208710,
+      "resultPreview": "{\"ticker\":\"NNE\",\"file_written\":\"/home/user/git_day_2/10x_research_run/06_search/skeptic_NNE.md\",\"verdict\":\"reject\",\"p5_touch_skeptic\":0.09,\"verified_numbers\":\"Price $7.58 (IBKR conid 701518202, 2026-12-09, realtime; 30-day HV 110.9%, IV 93.8%; 52-week range $7.16-$39.87). 5x target $37.90. Basic shares 53,981,209 (10-K cover 2026-11-23). FD about 59.0M: investor warrants 2.99M at $24.73, underwrit…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 21,
+      "label": "skeptic:FUN",
+      "phaseIndex": 2,
+      "phaseTitle": "Skeptic screen",
+      "agentId": "a314448aa57f69adb",
+      "model": "claude-opus-5-5",
+      "state": "error",
+      "startedAt": 1796846509376,
+      "queuedAt": 1796844888034,
+      "attempt": 1,
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. You MAY use general knowledge to generate search ideas (industries, company names to …",
+      "promptFramed": true,
+      "lastProgressAt": 1796846509581,
+      "error": "You've hit your 5-hour limit · resets 9:10pm (UTC)",
+      "tokens": 0,
+      "toolCalls": 0,
+      "durationMs": 205
+    },
+    {
+      "type": "workflow_agent",
+      "index": 22,
+      "label": "skeptic:UCTT",
+      "phaseIndex": 2,
+      "phaseTitle": "Skeptic screen",
+      "agentId": "ad6d45d499ccfe5ba",
+      "model": "claude-opus-5-5",
+      "state": "error",
+      "startedAt": 1796846509584,
+      "queuedAt": 1796844888034,
+      "attempt": 1,
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. You MAY use general knowledge to generate search ideas (industries, company names to …",
+      "promptFramed": true,
+      "lastProgressAt": 1796846509776,
+      "error": "You've hit your 5-hour limit · resets 9:10pm (UTC)",
+      "tokens": 0,
+      "toolCalls": 0,
+      "durationMs": 192
+    },
+    {
+      "type": "workflow_agent",
+      "index": 23,
+      "label": "skeptic:OSS",
+      "phaseIndex": 2,
+      "phaseTitle": "Skeptic screen",
+      "agentId": "abbea49570010ba01",
+      "model": "claude-opus-5-5",
+      "state": "error",
+      "startedAt": 1796846509778,
+      "queuedAt": 1796844888034,
+      "attempt": 1,
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. You MAY use general knowledge to generate search ideas (industries, company names to …",
+      "promptFramed": true,
+      "lastProgressAt": 1796846509957,
+      "error": "You've hit your 5-hour limit · resets 9:10pm (UTC)",
+      "tokens": 0,
+      "toolCalls": 0,
+      "durationMs": 179
+    },
+    {
+      "type": "workflow_agent",
+      "index": 24,
+      "label": "skeptic:BW",
+      "phaseIndex": 2,
+      "phaseTitle": "Skeptic screen",
+      "agentId": "af7f6852eb8b57c0d",
+      "model": "claude-opus-5-5",
+      "state": "error",
+      "startedAt": 1796846509960,
+      "queuedAt": 1796844888034,
+      "attempt": 1,
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. You MAY use general knowledge to generate search ideas (industries, company names to …",
+      "promptFramed": true,
+      "lastProgressAt": 1796846510151,
+      "error": "You've hit your 5-hour limit · resets 9:10pm (UTC)",
+      "tokens": 0,
+      "toolCalls": 0,
+      "durationMs": 191
+    },
+    {
+      "type": "workflow_agent",
+      "index": 25,
+      "label": "skeptic:PGEN",
+      "phaseIndex": 2,
+      "phaseTitle": "Skeptic screen",
+      "agentId": "a1b56cd60a457b66a",
+      "model": "claude-opus-5-5",
+      "state": "error",
+      "startedAt": 1796846510155,
+      "queuedAt": 1796844888034,
+      "attempt": 1,
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. You MAY use general knowledge to generate search ideas (industries, company names to …",
+      "promptFramed": true,
+      "lastProgressAt": 1796846510356,
+      "error": "You've hit your 5-hour limit · resets 9:10pm (UTC)",
+      "tokens": 0,
+      "toolCalls": 0,
+      "durationMs": 201
+    },
+    {
+      "type": "workflow_agent",
+      "index": 26,
+      "label": "skeptic:RH",
+      "phaseIndex": 2,
+      "phaseTitle": "Skeptic screen",
+      "agentId": "a9d1ab177dae2f401",
+      "model": "claude-opus-5-5",
+      "state": "error",
+      "startedAt": 1796846510359,
+      "queuedAt": 1796844888034,
+      "attempt": 1,
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. You MAY use general knowledge to generate search ideas (industries, company names to …",
+      "promptFramed": true,
+      "lastProgressAt": 1796846510542,
+      "error": "You've hit your 5-hour limit · resets 9:10pm (UTC)",
+      "tokens": 0,
+      "toolCalls": 0,
+      "durationMs": 183
+    }
+  ],
+  "totalTokens": 4251169,
+  "totalToolCalls": 1101
+}

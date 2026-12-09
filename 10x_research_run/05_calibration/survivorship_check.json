@@ -1,0 +1,215 @@
+{
+ "method": "Is the in-sample >50% 5x-touch cell from conditional_rates.py real, or a survivorship artifact?\n\nThe sample universe is names listed TODAY at $150M-$10B (01_screen universe_raw.csv). For a name that started at\n$150-300M, being in today's universe requires today's price >= ~(150M / start_cap) x start price, i.e. it cannot have\nlost more than ~0-50% by 2026-11. That is selection on the outcome. Test: a NULL model with zero skill (each\nobservation follows a driftless-in-expectation GBM, sigma = its own trailing-12m realised vol, monthly steps from its\nstart to the last month of the price panel), apply the SAME selection rule (today's implied cap >= $150M and <= $10B),\nand measure P(touch >= 5x within 60 months | selected). If the null reproduces the observed rate, the cell has no\nex-ante edge: its hit rate is created by the sample construction.\nAlso reports the cell's dependence on the March-2020 crash start dates.",
+ "cell": "start cap $150-300M & >80% below 36m high & price < $5",
+ "observed": {
+  "n": 262,
+  "unique_tickers": 108,
+  "p_touch5": 0.5534,
+  "median_trailing_vol": 0.861,
+  "median_terminal_multiple": 2.5
+ },
+ "share_of_hits_from_2020-03_and_2020-06_starts": 0.2759,
+ "observed_excluding_2020_crash_starts": {
+  "n": 199,
+  "p_touch5": 0.5276
+ },
+ "null_mu0": {
+  "p_touch5_null_selected": 0.3054,
+  "p_touch5_null_unselected": 0.1109,
+  "selection_survival_rate_null": 0.1585
+ },
+ "null_mu10pct": {
+  "p_touch5_null_selected": 0.3342,
+  "p_touch5_null_unselected": 0.1565,
+  "selection_survival_rate_null": 0.2545
+ },
+ "by_start": [
+  {
+   "start": "2013-12",
+   "n": 2,
+   "hits": 1
+  },
+  {
+   "start": "2014-03",
+   "n": 5,
+   "hits": 1
+  },
+  {
+   "start": "2014-06",
+   "n": 2,
+   "hits": 0
+  },
+  {
+   "start": "2014-09",
+   "n": 1,
+   "hits": 1
+  },
+  {
+   "start": "2014-12",
+   "n": 3,
+   "hits": 2
+  },
+  {
+   "start": "2015-03",
+   "n": 6,
+   "hits": 2
+  },
+  {
+   "start": "2015-06",
+   "n": 4,
+   "hits": 2
+  },
+  {
+   "start": "2015-09",
+   "n": 7,
+   "hits": 1
+  },
+  {
+   "start": "2015-12",
+   "n": 7,
+   "hits": 3
+  },
+  {
+   "start": "2016-03",
+   "n": 8,
+   "hits": 4
+  },
+  {
+   "start": "2016-06",
+   "n": 6,
+   "hits": 5
+  },
+  {
+   "start": "2016-09",
+   "n": 7,
+   "hits": 4
+  },
+  {
+   "start": "2016-12",
+   "n": 4,
+   "hits": 2
+  },
+  {
+   "start": "2017-03",
+   "n": 6,
+   "hits": 4
+  },
+  {
+   "start": "2017-06",
+   "n": 9,
+   "hits": 6
+  },
+  {
+   "start": "2017-09",
+   "n": 5,
+   "hits": 5
+  },
+  {
+   "start": "2017-12",
+   "n": 10,
+   "hits": 8
+  },
+  {
+   "start": "2018-03",
+   "n": 3,
+   "hits": 2
+  },
+  {
+   "start": "2018-06",
+   "n": 4,
+   "hits": 2
+  },
+  {
+   "start": "2018-09",
+   "n": 10,
+   "hits": 3
+  },
+  {
+   "start": "2018-12",
+   "n": 11,
+   "hits": 6
+  },
+  {
+   "start": "2019-03",
+   "n": 5,
+   "hits": 1
+  },
+  {
+   "start": "2019-06",
+   "n": 6,
+   "hits": 2
+  },
+  {
+   "start": "2019-09",
+   "n": 13,
+   "hits": 7
+  },
+  {
+   "start": "2019-12",
+   "n": 7,
+   "hits": 4
+  },
+  {
+   "start": "2020-03",
+   "n": 41,
+   "hits": 28
+  },
+  {
+   "start": "2020-06",
+   "n": 22,
+   "hits": 12
+  },
+  {
+   "start": "2020-09",
+   "n": 21,
+   "hits": 12
+  },
+  {
+   "start": "2020-12",
+   "n": 13,
+   "hits": 7
+  },
+  {
+   "start": "2021-03",
+   "n": 4,
+   "hits": 3
+  },
+  {
+   "start": "2021-06",
+   "n": 3,
+   "hits": 2
+  },
+  {
+   "start": "2021-09",
+   "n": 7,
+   "hits": 3
+  }
+ ],
+ "whole_population_check": {
+  "observed_p_touch5_sample": 0.0703,
+  "null_mu0": {
+   "p_touch5_null_selected": 0.0249,
+   "p_touch5_null_unselected": 0.0288,
+   "selection_survival_rate_null": 0.7652
+  },
+  "null_mu10pct": {
+   "p_touch5_null_selected": 0.0464,
+   "p_touch5_null_unselected": 0.059,
+   "selection_survival_rate_null": 0.8125
+  }
+ },
+ "point_in_time_estimate_for_cell": {
+  "selection_inflation_factor": {
+   "null_mu0": 2.754,
+   "null_mu10pct": 2.135
+  },
+  "estimated_p_touch5_range": [
+   0.201,
+   0.2591
+  ],
+  "null_share_of_cell_that_would_be_absent_from_todays_universe": [
+   0.746,
+   0.842
+  ]
+ }
+}
