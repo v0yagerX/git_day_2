@@ -61,6 +61,13 @@ if rounds.get("R1b"):
             rows[d["ticker"]]["judges"] = d.get("judges") or []
             rows[d["ticker"]]["redteam_round"] = "R1b"
 
+resolved = {}
+for f in sorted((ROOT / "05_calibration/runs").glob("resolve_*.json")):
+    r = wf_result(f.relative_to(ROOT))
+    for x in (r or {}).get("resolved", []):
+        if x and not x.get("failed"):
+            resolved[x["ticker"]] = x
+
 VORDER = {"Survives Red-Team": 0, "Watchlist Only": 1, "Kill": 2, None: 3}
 table = []
 for t, r in rows.items():
@@ -77,23 +84,31 @@ for t, r in rows.items():
         "risk": first_sentences(be["primary_risk"], 2, 260) if be else "not red-teamed",
         "judge_median": js[len(js) // 2] if js else None, "judges": js,
         "passes": bool(be and be["verdict"] != "Kill" and len(js) >= 3 and js[len(js) // 2] > 0.5 and sum(p > 0.5 for p in js) >= 2),
+        "final_verdict": resolved.get(t, {}).get("final_verdict"), "p5_final": resolved.get(t, {}).get("final_p5_touch"),
+        "p5term_final": resolved.get(t, {}).get("final_p5_terminal"), "p10_final": resolved.get(t, {}).get("final_p10_touch"),
+        "base_final": resolved.get(t, {}).get("final_base_y5_multiple"),
     })
+first = lambda *v: next((a for a in v if a is not None), None)
 for x in table:
-    x["p5_best"] = x["judge_median"] if x["judge_median"] is not None else (x["p5_rt"] if x["p5_rt"] is not None else x["p5_bull"])
-    x["feas"] = feas(x["p10_rt"] if x["p10_rt"] is not None else x["p10_bull"])
-table.sort(key=lambda x: (VORDER.get(x["verdict"], 3), -(x["p5_best"] or 0), -(x["corr_base"] or x["base_y5"] or 0)))
+    x["verdict_best"] = first(x["final_verdict"], x["verdict"])
+    x["p5_best"] = first(x["judge_median"], x["p5_final"], x["p5_rt"], x["p5_bull"])
+    x["base_best"] = first(x["base_final"], x["corr_base"], x["base_y5"])
+    x["feas"] = feas(first(x["p10_final"], x["p10_rt"], x["p10_bull"]))
+table.sort(key=lambda x: (VORDER.get(x["verdict_best"], 3), -(x["p5_best"] or 0), -(x["base_best"] or 0)))
 
-exec_lines = ["| Rank | Ticker | Arch. | Mkt cap ($M) | P0 | Base Y5 (bull analyst) | Base Y5 (red-team corrected) | Prob-weighted Y5 (bull analyst) | 10x Feasibility (1-10) | P5_touch bull -> red-team | Red-Team status | Primary risk (red-team) |",
-              "|---|---|---|---|---|---|---|---|---|---|---|---|"]
+exec_lines = ["| Rank | Ticker | Arch. | Mkt cap ($M) | P0 | Base-case Y5 multiple: bull -> red-team -> reconciled | 10x Feasibility (1-10) | P5_touch: bull -> red-team -> reconciled | Red-Team status (reconciled) | Primary risk (red-team) |",
+              "|---|---|---|---|---|---|---|---|---|---|"]
 for i, x in enumerate(table, 1):
-    exec_lines.append(f"| {i} | {x['ticker']} | {x['archetype']} | {x['mcap']:,.0f} | ${x['p0']:g} | {mult(x['base_y5'])} | {mult(x['corr_base'])} | {mult(x['ev5'])} | {x['feas']} | "
-                      f"{pct(x['p5_bull'])} -> {pct(x['p5_rt'])} | {x['verdict'] or 'not red-teamed'} | {x['risk'].replace('|', '/')} |")
+    st = (x["verdict"] or "not red-teamed") + (f" ({x['final_verdict']})" if x["final_verdict"] and x["final_verdict"] != x["verdict"] else "")
+    exec_lines.append(f"| {i} | {x['ticker']} | {x['archetype']} | {x['mcap']:,.0f} | ${x['p0']:g} | {mult(x['base_y5'])} -> {mult(x['corr_base'])} -> {mult(x['base_final'])} | {x['feas']} | "
+                      f"{pct(x['p5_bull'])} -> {pct(x['p5_rt'])} -> {pct(x['p5_final'])} | {st} | {x['risk'].replace('|', '/')} |")
 EXEC = "\n".join(exec_lines)
 
-prob_lines = ["| Ticker | P5_touch (bull) | P5_touch (red-team) | P5_terminal (red-team) | P10_touch (red-team) | Calibration panel (3 judges) | Passes >50% bar? |", "|---|---|---|---|---|---|---|"]
+prob_lines = ["| Ticker | P5_touch bull / red-team / reconciled | P5_terminal red-team / reconciled | P10_touch red-team / reconciled | Bull-analyst prob-weighted Y5 | Calibration panel (3 judges) | Passes >50% bar? |", "|---|---|---|---|---|---|---|"]
 for x in table:
     panel = ", ".join(pct(p) for p in x["judges"]) if x["judges"] else "not run (gate: not Kill and red-team P5 >= 20%)"
-    prob_lines.append(f"| {x['ticker']} | {pct(x['p5_bull'])} | {pct(x['p5_rt'])} | {pct(x['p5term_rt'])} | {pct(x['p10_rt'])} | {panel} | {'YES' if x['passes'] else 'No'} |")
+    prob_lines.append(f"| {x['ticker']} | {pct(x['p5_bull'])} / {pct(x['p5_rt'])} / {pct(x['p5_final'])} | {pct(x['p5term_rt'])} / {pct(x['p5term_final'])} | "
+                      f"{pct(x['p10_rt'])} / {pct(x['p10_final'])} | {mult(x['ev5'])} | {panel} | {'YES' if x['passes'] else 'No'} |")
 PROBS = "\n".join(prob_lines)
 
 # ---------------------------------------------------------------- search sweep
@@ -119,11 +134,12 @@ LENSREJ = "\n".join(["| Lens | Ticker | Reason rejected at discovery |", "|---|-
 # ---------------------------------------------------------------- graveyard
 g = ["| Ticker | Stage killed | Why (2 lines, from the killing file) |", "|---|---|---|"]
 for x in table:
-    if x["verdict"] == "Kill":
+    if x["verdict_best"] == "Kill":
         be = rows[x["ticker"]]["bear"]
-        g.append(f"| {x['ticker']} | Stage 3 red-team ({rows[x['ticker']].get('redteam_round', x['round'])}) | {first_sentences(be['verdict_justification'], 2, 380).replace('|', '/')} |")
+        two = resolved.get(x["ticker"], {}).get("graveyard_two_lines") or first_sentences(be["verdict_justification"], 2, 380)
+        g.append(f"| {x['ticker']} | Stage 3 red-team ({rows[x['ticker']].get('redteam_round', x['round'])}), confirmed at Stage 4 reconciliation | {two.replace('|', '/').replace(chr(10), ' ')} |")
 for x in table:
-    if x["verdict"] in ("Watchlist Only", None) and not x["passes"]:
+    if x["verdict_best"] in ("Watchlist Only", "Survives Red-Team", None) and not x["passes"]:
         why = (f"Not killed, but fails the bar: red-team P5_touch {pct(x['p5_rt'])}" if x["p5_rt"] is not None else f"Bull-analyst P5_touch {pct(x['p5_bull'])}") \
               + (f"; red-team corrected base Y5 {mult(x['corr_base'])}." if x["corr_base"] is not None else f"; bull-analyst base Y5 {mult(x['base_y5'])} (no red-team).")
         g.append(f"| {x['ticker']} | Fails probability bar ({x['verdict'] or 'not red-teamed'}) | {why} |")
@@ -156,11 +172,31 @@ for s, v in sb["gbm_touch5_5y_table"].items():
     gb.append(f"| {s.split('=')[1]} | {pct(v['mu=0.08'])} | {pct(v['mu=0.15'])} | {pct(v['mu=0.3'])} | {pct(need, 0)}/yr |")
 GBM = "\n".join(gb)
 
+rz = ["| Ticker | Disputed issue | Ruling | Evidence (abridged) | Re-verified from primary source? |", "|---|---|---|---|---|"]
+for x in table:
+    for r in resolved.get(x["ticker"], {}).get("resolutions", []):
+        rz.append(f"| {x['ticker']} | {first_sentences(r['issue'], 1, 160)} | {r['winner']} | {first_sentences(r['evidence'], 2, 300).replace('|', '/')} | {'yes' if r.get('independently_verified') else 'no'} |")
+RESOLVE = "\n".join(rz) if len(rz) > 2 else "_Reconciliation outputs not available._"
+errs = [(x["ticker"], e) for x in table for e in resolved.get(x["ticker"], {}).get("numeric_errors_found", [])]
+ERRORS = "\n".join(f"- **{t}:** {first_sentences(e, 2, 320)}" for t, e in errs) or "_None recorded._"
+memo_files = [ROOT / f"07_report/memo_{x['ticker']}.md" for x in table]
+MEMOS = "\n\n---\n\n".join(f.read_text().strip() for f in memo_files if f.exists()) or "_No memos written._"
+p5s = [x["p5_best"] for x in table if x["p5_best"] is not None]
+p_mean = sum(p5s) / len(p5s)
+n_basket = math.ceil(math.log(0.5) / math.log(1 - p_mean))
+fnone = [x["p5_final"] for x in table if x["p5_final"] is not None]
+
 tokens = {
     "EXEC_TABLE": EXEC, "PROB_TABLE": PROBS, "SEARCH_TABLE": SEARCH, "LENS_REJECTS": LENSREJ, "GRAVEYARD": GRAVE,
     "BASE_RATES": BASE, "COND_TABLE": COND, "GBM_TABLE": GBM,
     "N_DEEP": str(len(table)), "N_REDTEAM": str(sum(1 for x in table if x["verdict"])), "N_KILL": str(sum(1 for x in table if x["verdict"] == "Kill")),
     "N_PASS": str(sum(1 for x in table if x["passes"])),
+    "N_KILL_FINAL": str(sum(1 for x in table if x["verdict_best"] == "Kill")),
+    "N_RESOLVED": str(len(resolved)), "RESOLVE_TABLE": RESOLVE, "ERRORS_FOUND": ERRORS, "N_ERRORS": str(len(errs)), "MEMOS": MEMOS,
+    "MAX_P5_FINAL": pct(max(fnone)) if fnone else "n/a",
+    "BASE_RANGE": f"{min(x['base_best'] for x in table):.2f}x to {max(x['base_best'] for x in table):.2f}x",
+    "N_BASE_GE2": str(sum(1 for x in table if (x["base_best"] or 0) >= 2.0)),
+    "P5_MEAN": pct(p_mean), "N_BASKET": str(n_basket),
     "MAX_P5_RT": pct(max((x["p5_rt"] for x in table if x["p5_rt"] is not None), default=None)),
     "MAX_P5_BULL": pct(max(x["p5_bull"] for x in table)),
     "N_SEARCH_UNIQUE": str(len(skeptic_rows) + len(sweep.get("not_screened", []))), "N_SKEPTIC": str(len(skeptic_rows)),
