@@ -113,15 +113,17 @@ PROBS = "\n".join(prob_lines)
 
 # ---------------------------------------------------------------- search sweep
 sweep = wf_result("06_search/sweep_workflow_output.json")
-s_lines = ["| Ticker | Company | Lens | Discovery P5 (quick) | Skeptic P5 | Skeptic verdict | Skeptic one-liner |", "|---|---|---|---|---|---|---|"]
+s_lines = ["| Ticker | Company | Lens | Discovery P5 (quick) | Skeptic P5 | Skeptic verdict | Why rejected (from the skeptic file) |", "|---|---|---|---|---|---|---|"]
 skeptic_rows = []
 lens_map = J("06_search/candidate_lens_map.json")  # ticker -> discovery lens(es), from the sweep journal
+ol_path = ROOT / "06_search/skeptic_oneliners.json"  # one-line rejection reasons summarised from each skeptic file
+oneliners = json.loads(ol_path.read_text()) if ol_path.exists() else {}
 fnum = lambda v: None if v in (None, "") else float(v)
 for s in sweep["screened"]:
     c, k = s.get("candidate") or {}, s.get("skeptic") or {}
     skeptic_rows.append((c.get("ticker"), c.get("name", ""), ", ".join(lens_map.get(c.get("ticker"), [])), fnum(c.get("p5_touch_quick")),
                          fnum(k.get("p5_touch_skeptic")), k.get("verdict", "skeptic failed"),
-                         first_sentences(k.get("reasoning") or "", 2, 300)))
+                         (oneliners.get(c.get("ticker"), {}).get("why_rejected") or first_sentences(k.get("reasoning") or "", 2, 300))))
 skeptic_rows.sort(key=lambda r: -(r[4] if r[4] is not None else -1))
 for r in skeptic_rows:
     s_lines.append(f"| {r[0]} | {r[1]} | {r[2]} | {pct(r[3], 0)} | {pct(r[4], 0)} | {r[5]} | {r[6].replace('|', '/')} |")
@@ -146,7 +148,8 @@ for x in table:
 wn = J("01_screen/data/triage/web_notes.json")
 for t, n in wn.items():
     if n.get("verdict") in ("drop", "watchlist"):
-        g.append(f"| {t} | Stage 1 triage ({n['verdict']}) | {first_sentences(n.get('reason', ''), 2, 380).replace('|', '/')} |")
+        lab = "Stage 1 triage: dropped" if n["verdict"] == "drop" else "Stage 1 triage: watchlist, not advanced"
+        g.append(f"| {t} | {lab} | {first_sentences(n.get('reason', ''), 2, 520).replace('|', '/')} |")
 for r in skeptic_rows:
     if r[5] != "advance_to_deep_dive":
         g.append(f"| {r[0]} | Search-sweep skeptic ({r[5]}, P5 {pct(r[4], 0)}) | {r[6].replace('|', '/')} |")
@@ -169,7 +172,7 @@ sb = J("05_calibration/structural_bounds.json")
 gb = ["| Volatility | mu = 8%/yr | mu = 15%/yr | mu = 30%/yr | Drift needed for 50% |", "|---|---|---|---|---|"]
 for s, v in sb["gbm_touch5_5y_table"].items():
     need = sb["drift_needed_for_50pct_touch5_5y"][s]
-    gb.append(f"| {s.split('=')[1]} | {pct(v['mu=0.08'])} | {pct(v['mu=0.15'])} | {pct(v['mu=0.3'])} | {pct(need, 0)}/yr |")
+    gb.append(f"| {float(s.split('=')[1]):.0%} | {pct(v['mu=0.08'])} | {pct(v['mu=0.15'])} | {pct(v['mu=0.3'])} | {pct(need, 0)}/yr |")
 GBM = "\n".join(gb)
 
 rz = ["| Ticker | Disputed issue | Ruling | Evidence (abridged) | Re-verified from primary source? |", "|---|---|---|---|---|"]
@@ -197,6 +200,7 @@ tokens = {
     "BASE_RANGE": f"{min(x['base_best'] for x in table):.2f}x to {max(x['base_best'] for x in table):.2f}x",
     "N_BASE_GE2": str(sum(1 for x in table if (x["base_best"] or 0) >= 2.0)),
     "P5_MEAN": pct(p_mean), "N_BASKET": str(n_basket),
+    "N_FACTCHECK": str(len(list((ROOT / "07_report").glob("factcheck_*.md")))),
     "MAX_P5_RT": pct(max((x["p5_rt"] for x in table if x["p5_rt"] is not None), default=None)),
     "MAX_P5_BULL": pct(max(x["p5_bull"] for x in table)),
     "N_SEARCH_UNIQUE": str(len(skeptic_rows) + len(sweep.get("not_screened", []))), "N_SKEPTIC": str(len(skeptic_rows)),

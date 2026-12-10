@@ -1,0 +1,643 @@
+{
+  "summary": "Stage 4 bull-vs-bear reconciliation: one evidence-checking judge per ticker resolves contradictions and gives a final calibrated P5_touch",
+  "agentCount": 6,
+  "logs": [
+    "S4-resolve-B: reconciling bull vs red-team for MBUU, TWI, GCO, CAL, EVER, OMDA",
+    "S4-resolve-B resolve summary: MBUU Kill p5=0.034 base=2.24 | TWI Kill p5=0.031 base=1.3 | GCO Kill p5=0.025 base=1.72 | CAL Kill p5=0.03 base=1.87 | EVER Kill p5=0.018 base=1.65 | OMDA Kill p5=0.024 base=1.78"
+  ],
+  "result": {
+    "round": "S4-resolve-B",
+    "resolved": [
+      {
+        "ticker": "MBUU",
+        "file_written": "/home/user/git_day_2/10x_research_run/07_report/resolve_MBUU.md",
+        "resolutions": [
+          {
+            "issue": "P0 reference price",
+            "bull_position": "$20.19 (IBKR, 18:56 UTC)",
+            "bear_position": "$20.66 (IBKR, 20:59:51 UTC)",
+            "winner": "bear",
+            "evidence": "My IBKR get_price_snapshot on conid 143541502 returned last 20.66 at ts 1796849991 (2026-12-09 20:59:51 UTC). The bull's multiples are overstated by 2.3%.",
+            "independently_verified": true
+          },
+          {
+            "issue": "Share-count path and equity-issuance capacity (buybacks, $300M shelf, earnout settlement)",
+            "bull_position": "Y5 Base 18.31M shares from buybacks of 50% of FCF; no equity raises; earnout paid in cash at FV",
+            "bear_position": "Y5 Base 20.06M (buybacks only offset SBC); zero Q1T buybacks; $300M ATM-capable shelf; earnout share-settleable; 2.75x leverage gate",
+            "winner": "split",
+            "evidence": "All bear facts verified: EDGAR shows S-3 2026-08-28, EFFECT 2026-09-08, 424B3 with $300M and rule 415(a)(4) ATM language, no 424B5; 10-Q Part II Item 2 shows zero repurchases; earnout payable at the company's 'sole discretion' with FV $29.268M (+$1.248M in Q1T); 2.75x/$15M distribution test. But XBRL diluted WASO fell 20.684M to 19.041M (Sep-23 to Mar-26, -7.9%) before the Saxdor issuance, and the 3-year CAGR is -1.2%/yr, so the bear's flat count contradicts the record. Resolved Y5: 19.43M shares.",
+            "independently_verified": true
+          },
+          {
+            "issue": "Near-term margin trajectory ('still falling' vs trough)",
+            "bull_position": "Trough margins (7.9% TTM vs 20%+ FY21-23) will mean-revert",
+            "bear_position": "Margins still falling: TTM 7.9%, Q1T 5.7%, H2-CY26 guide ~5.7%",
+            "winner": "split",
+            "evidence": "Q1T Ex-99.1 guide: Jul-Dec 2026 sales $489-501M and adj. EBITDA $27.3-29.3M (5.7%); Q1T adj. EBITDA +21.7% YoY. Like-for-like H2-CY25 margin was 5.15% ($19.75M on $383.4M), so the guide is up ~55bp YoY. But legacy (ex-Saxdor) segment adj. EBITDA fell 10.4% ($15.16M vs $16.92M, 10-Q Note 18). Saxdor masks a still-declining legacy business.",
+            "independently_verified": true
+          },
+          {
+            "issue": "Wake franchise share (management 'gaining share' vs MasterCraft outgrowing)",
+            "bull_position": "Accepted management's share-gain claim (no figures)",
+            "bear_position": "Malibu segment sales -9.1% and EBITDA -46% while MCFT Performance & Wake sales +40.5%",
+            "winner": "bear",
+            "evidence": "10-Q Note 18: Malibu segment $71.459M vs $78.647M (-9.1%); segment adj. EBITDA $5.831M vs $10.896M (-46.5%). MCFT 8-K Ex-99.1 (2026-11-10): P&W $81.704M vs $58.145M (+40.5%), units 457 vs 377. Caveat: wholesale data, and MCFT's prior-year base was depressed.",
+            "independently_verified": true
+          },
+          {
+            "issue": "Base-case Y5 revenue and adj. EBITDA margin",
+            "bull_position": "$1,240M at 12.5% = $155M",
+            "bear_position": "$1,150M at 10.5% = $120.8M",
+            "winner": "split",
+            "evidence": "Derived, not a midpoint. CY26E $1,026M (XBRL Jan-Sep plus guide midpoint). Legacy +2%/yr and Saxdor +8%/yr give $1,200M. The verified FY23-to-FY24 GAAP decremental was ~36% (XBRL op. income + D&A ex dossier-cited one-offs); FY26 incrementals were ~0. A 30-33% incremental on +$174M gives 11.5% ($138M).",
+            "independently_verified": false
+          },
+          {
+            "issue": "Exit multiple / whether high margins can earn high multiples",
+            "bull_position": "6.5x base; market pays low multiples at peak margins",
+            "bear_position": "6.0x base; >=7x never paid at peak margins; conditions mutually exclusive",
+            "winner": "bull",
+            "evidence": "Re-verified FY21/22/23 EV/adj. EBITDA at 8.64x/4.63x/3.99x (yfinance Jun closes x XBRL diluted WASO + XBRL debt - cash). New: pre-COVID FY17/18/19 EV/GAAP EBITDA was 10.5x/10.8x/7.9x at 16.4-16.7% margins. So 6.5x on 11.5% margins is conservative, and both sides overstate 'mutually exclusive'. Still true: >=7x has never been paid on >=$250M of EBITDA.",
+            "independently_verified": true
+          },
+          {
+            "issue": "Calibration uplift for deep drawdown and terminal base-rate anchor",
+            "bull_position": "x1.6 trough uplift; terminal anchor 'typical ~3.7%'",
+            "bear_position": "x1.4 uplift (cell 11.0% vs 6.8%); terminal anchor 2.60% median",
+            "winner": "bear",
+            "evidence": "cond_obs.pkl cell (cap $300M-1B, dd 60-80%, price $15-50): n=209, touch5 11.0%, median terminal 1.14x. Within it, the 52 pre-2016-06 starts had 0% touch and a 0.58x median terminal; all hits came from windows spanning COVID, which supports x1.3. base_rates.json terminal5 median is 2.60% (mean 2.86%); 3.7% is the 2021-06 window only.",
+            "independently_verified": true
+          }
+        ],
+        "numeric_errors_found": [
+          "Bull: stale P0 of $20.19 vs the $20.66 IBKR last at 20:59:51 UTC overstates all bull multiples by 2.3% (Base 2.64x is 2.58x).",
+          "Bull: P5_terminal anchor called 'typical ~3.7%' is the 2021-06 window only; the 7-window median in base_rates.json is 2.60% (mean 2.86%).",
+          "Bull: sourcing omission. It assumed no equity raises while a $300M S-3 with rule 415(a)(4) ATM language was effective (EFFECT 2026-09-08).",
+          "Bull: TTM adj. EBITDA components sum to $76.4M (8.0+22.7+31.4+14.3), not $76.5M (rounding, immaterial).",
+          "Bear: 'margins still falling' compares the seasonal Jul-Dec guide (5.7%) with TTM and full-year margins; the like-for-like H2-CY25 margin was 5.15%, so the guide is ~+55bp YoY.",
+          "Bear: base share count held flat ('only offsets SBC') contradicts XBRL diluted WASO, which fell -7.9% Sep-23 to Mar-26 before the Saxdor issuance.",
+          "Both: the 'peak margins get trough multiples / mutually exclusive' generalization uses FY22-23 only; FY17-19 traded at 7.9-10.8x GAAP EBITDA on 16.4-16.7% margins.",
+          "Both: Saxdor's 8.0% segment margin was compared with other segments although 10-Q Note 18 says no corporate costs are allocated to Saxdor."
+        ],
+        "final_verdict": "Kill",
+        "final_base_y5_multiple": 2.24,
+        "final_p5_touch": 0.034,
+        "final_p5_terminal": 0.012,
+        "final_p10_touch": 0.002,
+        "probability_chain": "P5_touch: 5.83% (base_rates.json median, $150M-5B) -> x1.3 (MBUU feature cell 11.0% vs 6.76%, haircut because 0/52 pre-2016-06 starts hit and all hits needed the COVID window) = 7.58% -> x0.6 (5x = $103.30 > $93 ATH; needs ~$237-271M EBITDA at 7-8x; FY17-19 shows 7.9-10.8x is possible) = 4.55% -> x0.75 (Malibu segment EBITDA -46.5% vs MCFT P&W +40.5%, legacy EBITDA -10.4%, FY27 guide superseded) = 3.41% -> x0.95 ($300M ATM-capable shelf, share-settleable earnout, zero Q1T buybacks) = 3.24% -> x1.05 (takeout) = 3.40%. Scenario cross-check: P(Bull) 0.07 x 0.45 + 0.3% tail = 3.4%. P5_terminal: 2.60% x1.3 x0.6 x0.75 x0.95 x0.8 (single date, 2031 maturity, cyclical compression) = 1.16%, set at 1.2% (cross-check 0.07 x 0.2 = 1.4%; <= P(Bull)). P10_touch: 1.03% x1.3 x0.2 (~$3.9B equity, ~$390-430M EBITDA needed) x0.75 x0.95 = 0.19%, set at 0.2%.",
+        "net_assessment": "Both the bull (P5_touch 4%) and the red-team (2.7%, KILL) answer no; reconciliation keeps it far short. Re-verified from primary sources, the bear won the facts on P0 ($20.66), the $300M ATM-capable shelf, zero Q1T buybacks, the share-settleable earnout, wake-segment deterioration against MasterCraft, and calibration. The bull won on exit multiple: pre-COVID FY17-19 traded at 7.9-10.8x on 16-17% margins. The bear's 'margins still falling' and flat-share-count claims were also corrected. Resolved base Y5 = $1.2B revenue, 11.5% adj. EBITDA margin, 6.5x, 19.43M shares = $46.23 = 2.24x P0: a normal cyclical recovery. Even the bull scenario with near-record $262.5M EBITDA lands at 4.85x at 7x. Final P5_touch 3.4%, P5_terminal 1.2%, P10_touch 0.2%, about 15x below the 50% bar.",
+        "graveyard_two_lines": "MBUU's 5x target ($103.30) sits above its $93 all-time high and needs ~$237-271M of EBITDA (near the FY23 record) capitalized at 7-8x, while the verified evidence points the other way: wake-segment EBITDA -46% as MasterCraft's wake sales rose 40.5%, guidance superseded, zero buybacks, and a $300M ATM-capable shelf. The resolved base case is an ordinary ~2.2x cyclical recovery, and P5_touch of about 3.4% falls roughly 15x short of the >50% bar."
+      },
+      {
+        "ticker": "TWI",
+        "file_written": "/home/user/git_day_2/10x_research_run/07_report/resolve_TWI.md",
+        "resolutions": [
+          {
+            "issue": "Pro-forma net debt at the ITM close (Jan-2027)",
+            "bull_position": "~$154M: $394.7M net debt less $241M of ITM cash ($207M price + ~$23M adjustments + $11M pre-close dividend). Modelled at $155-165M.",
+            "bear_position": "~$175M (range $170-185M). The $11M dividend is double-counted, and Q4-26 burn, fees and FX are ignored.",
+            "winner": "bear",
+            "evidence": "10-Q Q3-26 Note 2: ITM's held-for-sale assets ($351.3M) have no cash line, so ITM cash sits inside the consolidated $172.8M. The 10-Q restates the price as ~$211M at current FX, adjusted for working capital, cash and indebtedness. The 8-K Ex-99.1 (2026-09-21) lists $207M + ~$23M of adjustments + $49M of dividends ($38M historical, $11M pre-close). The inflow against 9/30 net debt is therefore <= $234M, not $241M. $393.4M (Ex-99.1, verified) + ~$20M Q4 continuing burn (adj. EBITDA guided -$10M to -$3M, derived; $14M October coupon; capex) + ~$5M fees (UNVERIFIED) - ~$234M gives ~$185M (range $175-195M).",
+            "independently_verified": true
+          },
+          {
+            "issue": "Continuing earnings run-rate and FY31 base adj. EBITDA margin",
+            "bull_position": "Base margin 7.5% (FY29) / 8.0% (FY31)",
+            "bear_position": "Run-rate is ~5.0% ex one-off tariff refunds (FY26E 3.0-3.7%); FY31 base 6.5%",
+            "winner": "bear",
+            "evidence": "Ex-99.1: 9M-26 continuing adj. EBITDA $63.2M on $1,096.6M (5.76%). 10-Q Note 1: $8.8M of IEEPA refunds booked as a COGS reduction and not adjusted out, so 4.96% ex-refunds; 9M-25 was 5.71%. XBRL consolidated GAAP EBITDA margin 2010-25: median 5.66%, >10% in 4 of 16 years, <=5.1% in 8 of the last 12, and that history includes ITM (8.8% in 9M-26 vs 5.8% continuing). Resolved at 6.5%.",
+            "independently_verified": true
+          },
+          {
+            "issue": "FY31 base revenue",
+            "bull_position": "$1.70B (4.1% CAGR)",
+            "bear_position": "$1.60B (2.8% CAGR); consolidated revenue flat 2012-2025",
+            "winner": "split",
+            "evidence": "XBRL: 2012 revenue $1,820.7M vs 2025 $1,828.4M (verified flat), across portfolio churn and two troughs (~$1.26B in 2016 and 2020). 10-K pro forma shows the current perimeter did ~$2.0B in 2023. FY26 continuing is ~$1.40B (9M $1,096.6M verified). Inflation alone takes that to ~$1.58B by FY31, so resolved at a $1.65B mid-cycle figure. Sensitivity is about ±0.06x P0.",
+            "independently_verified": true
+          },
+          {
+            "issue": "FCF conversion, FY31 net debt and dilution",
+            "bull_position": "Base FCF $27M (FY29) / $44M (FY31); FY31 net debt $71M; dilution 1.0%/yr",
+            "bear_position": "Cumulative FY27-31 FCF -$37M; FY31 net debt $227M; dilution 1.5%/yr (2.0% at P0)",
+            "winner": "bear",
+            "evidence": "XBRL: cumulative 2010-25 FCF $359.1M = 1.37% of revenue; FY25 FCF -$24.6M on $87.9M of EBITDA; cash taxes $20.4M/$20.5M in 2024/25. 9M-26 continuing FCF -$6.0M (Ex-99.1). Rodaros buy-in $10-20M in 2029 (10-K). 9M-26 SBC $3.05M + 401(k) stock $1.265M (10-Q); 2025 RSU grants 533,900 at $8.90 (10-K), so ~1.9%/yr at P0. Resolved: cumulative FCF -$33M, FY31 net debt $218M, 1.5%/yr (71.07M shares).",
+            "independently_verified": true
+          },
+          {
+            "issue": "What 5x requires: market-cap ceiling and peak exit multiple",
+            "bull_position": "Highest-ever cap ~$1.26B (2022); bull case at 7.0x / 6.5x EV/EBITDA",
+            "bear_position": "Prior peaks $1.32B (2011) and $1.24B (2022); TWI's peak-year multiple ~5.1x, so 5.5x in the bull case",
+            "winner": "bear",
+            "evidence": "yfinance highs x SEC dei shares: May-2011 $31.42 x 42.12M = $1.323B; May-2012 $1.265B; Jun-2022 $19.81 x 62.66M = $1.241B. The 5x cap of $1.498B is 13% above the all-time peak. Recomputed EV/EBITDA on 2022 peak EBITDA ($248.5M): 5.0x at year-end, 6.2x at the year high (2023: 5.8x / 6.6x). 5x needs $217-269M of peak EBITDA at 6.2-7.0x.",
+            "independently_verified": true
+          },
+          {
+            "issue": "Post-ITM perimeter and bull-case revenue capacity",
+            "bull_position": "Bull case of $2.0-2.1B continuing revenue is achievable",
+            "bear_position": "$2.1B would exceed the continuing-ops peak, so cap at $1.95B",
+            "winner": "bull",
+            "evidence": "10-K FY25 Titan Specialty pro forma revenue: 2023 $2,436,992K vs reported $1,821.8M, so Carlstar was ~$615M. ITM runs ~$440M/yr (9M-25 $331.2M). The continuing perimeter therefore did ~$2.0B in 2023. But Carlstar added ~$0 of pro forma 2023 net income, so peak margin, not revenue, is the binding constraint.",
+            "independently_verified": true
+          },
+          {
+            "issue": "Calibration and own-history base rate",
+            "bull_position": "4.0% / 2.0% / 0.4%; own-history 13.7%; structural factor x0.5",
+            "bear_position": "2.8% / 0.9% / 0.2%; own-history 15.3% (23% in the -60/-80% drawdown bucket); structural factor x0.4",
+            "winner": "split",
+            "evidence": "My yfinance replication: 13.7% overall (matches the bull), 17.9% (n=95) in the -60/-80% bucket (not 23%). Terminal hits are all 2002-03 starts, i.e. one episode. The conditional_rates cell TWI sits in (cap 150-300M, dd 60-80%, px<$5) shows 34.5% in-sample but is survivorship-inflated (null model 11.1% to 30.5%). Resolved structural factor x0.45: the ceiling facts are verified, but the perimeter is larger than the bear claimed. Final 3.1% / 0.9% / 0.2%.",
+            "independently_verified": true
+          }
+        ],
+        "numeric_errors_found": [
+          "Bull: counts the $11M pre-close ITM dividend as new cash in its $241M deleveraging, although ITM's disposal group has no cash line (10-Q Note 2), so that cash is already inside the consolidated $172.8M. Deleveraging is overstated by >= $11M.",
+          "Bull: attributes Jackson TN closure savings to Ag gross margin, but 10-Q Note 19 puts $27.15M of the $27.42M restructuring charge in the Consumer segment ($0.27M in Ag).",
+          "Bull: says TWI's highest market cap was ~$1.26B (2022 high). The May-2011 high of $31.42 x 42.12M dei shares = $1.32B is higher (May-2012 $1.265B; Jun-2022 $1.24B).",
+          "Bear: own-history touch rates (15.3% overall; 23%, n=86, in the -60/-80% drawdown bucket) do not reproduce. My replication gives 13.7% and 17.9% (n=95). Its claim of 'two episodes' for terminal hits is also wrong: all 13 hits are 2002-03 starts, i.e. one episode.",
+          "Bear: says '$2.1B continuing revenue would exceed the continuing-ops peak', contradicted by the 10-K pro forma 2023 revenue of $2,437.0M including Carlstar (~$2.0B ex-ITM).",
+          "Bull: EV/EBITDA history (8.1 / 5.1 / 6.0 / 8.9 / 10.1x for 2021-25) differs slightly from my recompute (8.0 / 5.0 / 5.8 / 8.5 / 10.1x). Immaterial.",
+          "Bull: used P0 $4.525 vs IBKR $4.54 now, so its multiples of P0 are overstated by 0.3%. Immaterial.",
+          "Stage-1 pack: rev_ttm $2,066.7M (+22% TTM) mixes bases. Its Q4-25 of $741.7M is FY25 consolidated $1,828.4M less 9M-25 recast continuing $1,086.8M. Q3-26 capex of -$0.77M is the same artifact, so the screen's 11.3x ceiling is invalid."
+        ],
+        "final_verdict": "Kill",
+        "final_base_y5_multiple": 1.3,
+        "final_p5_touch": 0.031,
+        "final_p5_terminal": 0.009,
+        "final_p10_touch": 0.002,
+        "probability_chain": "P5_touch: 8.4% ($150M-$1B bucket mean, base_rates.json; task anchor ~6% for $150M-$5B) -> x0.70 survivorship = 5.9% -> x1.4 verified cyclical trough (-68% vs 36-month high; own-history 17.9% touch in that drawdown bucket, 3 episodes; pipeline cell deflated to ~12%) = 8.2% -> x0.45 structural ceiling (5x = $1.50B cap, above the $1.32B/$1.24B all-time peaks; needs $217-269M of peak EBITDA at the verified 6.2-7.0x peak multiples, about the 2022 all-in record of $248.5M; partly offset by the ~$2.0B 2023 pro forma perimeter revenue) = 3.7% -> x0.85 verified near-term negatives (Q4-26 continuing adj. EBITDA guided negative; continuing net debt +$29.8M YoY; $8.8M one-off refunds; FY27 EPS cut to -$0.135) = 3.1%. Cross-check: P(bull) 0.05 x P(touch|bull) ~0.5 + ~0.6% tail = 3.1%. P5_terminal: 4.5% -> x0.70 = 3.1% -> x1.1 trough (one 2002-03 episode) = 3.5% -> x0.45 = 1.6% -> x0.85 = 1.3% -> x0.7 fixed-date mean reversion (2022 high to 2024 year-end -66%) = 0.9% (<= P(bull) 5%). P10_touch: 2.0% -> x0.70 = 1.4% -> x1.4 = 2.0% -> x0.1 (needs a $3.0B cap and ~$430M of EBITDA) = 0.2% -> x0.85 = 0.2%. Scenario weights bear/base/bull 0.40/0.55/0.05, with Y5 multiples 0.38x/1.30x/4.38x (FY30 bull peak 4.74x at 6.2x, 5.35x at 7.0x).",
+        "net_assessment": "Both analysts already conceded the 5x mandate fails; the evidence moves the base case toward the bear. Three of the bear's main corrections check out against primary filings:\n- The ITM proceeds are overstated by at least $11M, because ITM's held-for-sale balance sheet has no cash line.\n- FY26 earnings include $8.8M of one-off IEEPA refunds booked in COGS, so the continuing run-rate is about 5.0% ex-refunds.\n- TWI's 16-year history (median 5.7% EBITDA margin, cumulative FCF 1.37% of sales, $20M/yr cash taxes in loss years) does not support an 8% base margin with strong FCF.\n\nThe bull wins one real point: the 10-K pro forma shows the Carlstar-inclusive continuing perimeter did about $2.0B of revenue in 2023, so revenue capacity is not the constraint. Peak margin and the multiple are.\n\nResolved base: $1.65B revenue, 6.5% margin, $107M EBITDA, 6.0x, net debt $218M and 71.07M shares give $5.89 at FY31, 1.30x P0 (range 0.96-1.63x). The probability-weighted outcome is about 1.09x. 5x needs an all-time-high $1.50B market cap, i.e. $217-269M of record EBITDA at multiples TWI has only been paid at peaks. P5_touch is about 3.1%, roughly 16x below the 50% bar. No near-term KPI can close that gap, so Kill rather than Watchlist.",
+        "graveyard_two_lines": "TWI fails because 5x ($22.70, ~$1.50B FD cap) requires an all-time-high market cap, i.e. ~$220-270M of continuing EBITDA (about the 2022 all-in record including the ITM unit now being sold) capitalized at the 6.2-7x TWI has only been paid at cycle peaks, against a FY26E continuing run-rate of ~$53-60M (~$44-51M ex one-off tariff refunds). The resolved base case is ~1.3x P0 by 2031, with net debt still ~$218M after the ITM proceeds, so P5_touch of ~3% misses the >50% bar by more than an order of magnitude."
+      },
+      {
+        "ticker": "GCO",
+        "file_written": "/home/user/git_day_2/10x_research_run/07_report/resolve_GCO.md",
+        "resolutions": [
+          {
+            "issue": "Share count today and its 5-year path",
+            "bull_position": "10.82M is an upper bound; true count likely 10.47-10.82M. Base -3%/yr, bull -6%/yr.",
+            "bear_position": "About 10.78M. Net count 'roughly flat' since FY25 (diluted WASO 10.836M to 10.808M); the buyback engine has stalled. Its own model uses -1.9%/yr.",
+            "winner": "split",
+            "evidence": "10-Q Q2 FY27 equity statement: 11,606K shares issued at 2026-08-01, less 488,464 treasury = 11,117.5K outstanding. The 08-28 cover count of 10,820,152 already reflects about 297K of the 351,583 Q3 buyback shares, so the true count is about 10.77-10.78M and the bull's floor double-counts. But FY25 was a loss year (XBRL NI -$18.9M), so its diluted WASO equals basic. Basic WASO fell from 10.836M to 10.366M to 10.311M (-4.8%), and issued shares are down about 2.2%/yr since FY24. Buybacks were $9.8M, $12.6M and $12.2M (XBRL), and Q1 FY27 gross RSA issuance was 410K. Resolved: 10.8M shrinking 2%/yr to 9.76M at Y5.",
+            "independently_verified": true
+          },
+          {
+            "issue": "Normalized free cash flow",
+            "bull_position": "FY26 FCF $83.7M; TTM to Q2 FY27 $73.8M, about $39M ex one-offs.",
+            "bear_position": "FY26 includes a $58.7M income-tax refund, so FY26 ex-refund is $25.0M; normalized FCF is $25-47M.",
+            "winner": "bear",
+            "evidence": "XBRL ProceedsFromIncomeTaxRefunds FY26 = $58.7M and IncomeTaxesPaidNet = -$58.722M; -$56.162M of that was received by 2025-08-02, outside the bull's TTM window. So FY26 ex-refund FCF is $25.0M (bear correct), while the bull's TTM ex one-offs of about $38-39M stands. Resolved Y5 FCF is about $34M (1.4% of sales).",
+            "independently_verified": true
+          },
+          {
+            "issue": "Year-5 adjusted operating margin",
+            "bull_position": "3.0% by FY32, with about half of the $40-50M cost program retained.",
+            "bear_position": "2.25% by FY32, plus $8M/yr of recurring 'one-time' charges.",
+            "winner": "split",
+            "evidence": "XBRL GAAP operating margins: FY18-20 3.5-3.8%, FY22 6.4%, FY23 3.9%, FY24 -0.6%, FY25 0.6%, FY26 0.7%. The FY27 guide is $34-40M adjusted operating income (about 1.6%) vs $26.6M in FY26. Q3 adjusted operating margin was 2.7% vs 2.1%, with S&A down $6.9M (8-K), so the cost program is working. The FY27 guide also excludes another $13.8-14.2M after tax of 'asset impairments and other matters', so one-time charges recur. FY28 consensus EPS of $2.64 implies about 1.8% EBIT. Resolved: 2.5% adjusted margin less $5M/yr of recurring charges.",
+            "independently_verified": true
+          },
+          {
+            "issue": "Q3 FY27 earnings quality (tax-driven EPS)",
+            "bull_position": "Q3 adjusted EPS of $1.31 vs $0.79 shows an inflection.",
+            "bear_position": "About 60% of the YoY EPS gain is tax (6.5% vs 28.9% rate), and Journeys operating income fell.",
+            "winner": "bear",
+            "evidence": "8-K Ex-99.1: adjusted tax rate 6.5% vs 28.9% (valuation allowance plus OBBBA). Journeys Q3 operating income $19.753M vs $20.566M. However, the FY27 guide uses about 30% for the full year with a Q4 true-up, so the $2.20 midpoint is not tax-inflated and the point does not change Y5 valuation.",
+            "independently_verified": true
+          },
+          {
+            "issue": "Competitive read-through from Foot Locker",
+            "bull_position": "Journeys is 'winning share' (company claim); Dick's ownership of Foot Locker is a risk.",
+            "bear_position": "US Foot Locker banner comps were over +4% vs Journeys +1%, and Dick's is funding a -$40.9M quarterly Foot Locker loss.",
+            "winner": "split",
+            "evidence": "DKS 8-K Ex-99.1: the US banner was over +4%, but the Foot Locker Business was +0.5% (vs -4.7% prior year) and North America +1.3% (vs -2.6%). Segment profit was -$40.909M and Foot Locker inventory +16%. Journeys was +1% on a +6% prior-year comparison, so its two-year stack (+7%) beats Foot Locker NA (-1.3%). The bear's figure is accurate but cherry-picked; a well-funded rival is a risk, not yet evidence of share loss.",
+            "independently_verified": true
+          },
+          {
+            "issue": "Net cash convention at Y5",
+            "bull_position": "Add fiscal year-end (seasonal peak) net cash of $60M.",
+            "bear_position": "Timing mismatch worth about $100M (0.35x); use average-year net cash accumulating to $65M.",
+            "winner": "bear",
+            "evidence": "XBRL/8-K quarter-end net cash: +102.0, -18.2, +41.3 and -46.0 ($M), a four-quarter average of about +$20M. The bear's method is right but immaterial, since its own Y5 figure ($65M) exceeds the bull's. Resolved: $60M average-year net cash.",
+            "independently_verified": true
+          },
+          {
+            "issue": "Revenue trajectory FY27E to FY32",
+            "bull_position": "+1.0%/yr",
+            "bear_position": "-0.5%/yr",
+            "winner": "split",
+            "evidence": "XBRL revenue: FY20 $2,197M, FY22 $2,422M, FY26 $2,436M. FY27 guide is about -3% ($2,361.7M consensus); FY28 consensus is $2,409.6M (+2.0%, yfinance). Resolved +0.25%/yr (FY32 about $2,392M); the Y5 multiple is barely sensitive to this.",
+            "independently_verified": true
+          },
+          {
+            "issue": "Scenario weights / P(bull)",
+            "bull_position": "Bear 0.35 / Base 0.58 / Bull 0.07",
+            "bear_position": "Bear 0.38 / Base 0.58 / Bull 0.04",
+            "winner": "split",
+            "evidence": "Judgment. The bull scenario needs three records at once: a 7% margin (above the 6.4% FY22 stimulus record), 5x EV/EBITDA (vs 2.9-3.9x history) and about -6%/yr shares. The share shrink is plausible only if margins recover; FY22-23 buybacks were $155.6M (XBRL). Resolved 0.35 / 0.60 / 0.05.",
+            "independently_verified": false
+          }
+        ],
+        "numeric_errors_found": [
+          "Bull: the basic share range '10.47-10.82M' double-counts the Q3 buyback. The 08-28 cover count (10,820,152) already reflects about 297K of the 351,583 shares, given 11,606K issued less 488,464 treasury = 11,117.5K at 08-01. The true 10-31 count is about 10.77-10.78M.",
+          "Bull: FY26 FCF of $83.7M is cited without removing the $58.7M income-tax refund (XBRL ProceedsFromIncomeTaxRefunds). Ex-refund it is $25.0M.",
+          "Bull: the base -3%/yr share shrink exceeds the verified run-rate (buybacks $9.8M/$12.6M/$12.2M; issued count about -2.2%/yr). On its own it inflates the bull base by about 0.11x (2.05x vs 1.94x at -2%/yr).",
+          "Bull: P0 of $26.98 (18:21 UTC) is stale vs the IBKR last of $27.25 (20:59:50 UTC). Its multiples are overstated by 1.0% (base 2.03x, bull case 6.39x).",
+          "Bear: 'diluted WASO roughly flat FY25 10.836M to Q3 FY27 10.808M' compares a loss year (diluted = basic, no CSEs) with a profitable quarter that includes about 0.5M CSEs. Basic WASO fell 4.8% (10.836M to 10.366M to 10.311M), so 'buyback engine stalled / flat count' is wrong.",
+          "Bear: 'net H1 FY27 issuance about +359K (+3.3%)' ignores forfeitures/other. Issued shares went from 11,277K to 11,606K, which is +329K (+3.0%).",
+          "Bear: the post-Lids peak market cap of $1.11B uses the Aug-2021 cover count (15.11M) with the Nov-2021 high of $73.72. The Nov-2021 count was 14.61M, giving about $1.08B, so the 5x market cap is 1.36x the peak, not 1.32x.",
+          "Bear: 'Q4 FY26 net cash +$102.0M includes the $58.7M tax refund' is loose. The refund arrived in H1 FY26 (-$56.2M by 2025-08-02), so it is in year-end cash only cumulatively.",
+          "Bear: the timing-mismatch critique ('~$100M / ~0.35x') is overstated in effect, because its own corrected Y5 net cash ($65M) exceeds the bull's $60M."
+        ],
+        "final_verdict": "Kill",
+        "final_base_y5_multiple": 1.72,
+        "final_p5_touch": 0.025,
+        "final_p5_terminal": 0.01,
+        "final_p10_touch": 0.0025,
+        "probability_chain": "P5_touch: base rate 6.0%. x0.40 for the structural ceiling: 5x needs a $1.47B market cap, 1.36x the Nov-2021 post-Lids peak of about $1.08B set at a 6.4% stimulus margin. GCO's own 60-month windows since 2000 touched 5x only 1.5% of the time (verified with yfinance), and revenue is ex-growth ($2,422M in FY22 vs about $2,362M FY27E). That gives 2.4%. x0.90 for verified name-specific facts, net slightly negative: tax-driven Q3 EPS, Journeys Q3 operating income down, inventory +6.7% vs sales -3%, recurring one-time charges, share shrink of about 2%/yr and FY26 FCF ex-refund of $25M, partly offset by a cost program that is visibly working (FY27 adjusted operating income $34-40M vs $26.6M; Q3 +60bp) and no term debt. That gives 2.16%. x1.15 for touch optionality (52-week range $21.94-$43.53, about 2x, per IBKR) gives 2.48%, rounded to 2.5%. M&A adds nothing (a 5x takeout is about 16x TTM adjusted EBITDA). Scenario cross-check: 0.05 x 0.45 + 0.002 = 2.45%. P5_terminal: base rate 2.5% x0.40 x0.90 = 0.90%; scenario check 0.05 x 0.25 = 1.25%; GCO's own history 0.76%; set at 1.0% (below P(bull) of 5% and below P5_touch). P10_touch: base rate 1.5% x0.40 x0.90 x1.15 = 0.62%, then x0.40 because 10x needs a $2.94B market cap and either a 12-13% EBIT margin or about 8x EBITDA, and the bull's own record case tops out at 6.3-6.4x. Result 0.25%.",
+        "net_assessment": "Both sides already answer NO; the dispute is only whether the base case is about 2x (bull) or about 1.6x (bear). On primary-source re-verification, the bear wins on today's share count, FY26 FCF (the $58.7M tax refund), Q3 tax-driven EPS and Journeys' Q3 profit decline. The bear's headline claim that the share count is flat and buybacks have stalled is wrong: it compares a loss year's diluted count with a profitable quarter's. The bear's Foot Locker comparison also picks the best banner. The resolved base case uses +0.25%/yr revenue, a 2.5% adjusted margin less $5M/yr of recurring charges, 3.5x EV/EBITDA, 9.76M shares (-2%/yr) and $60M average-year net cash. That gives $46.94 at Y5, or 1.72x P0 of $27.25 (IBKR, 2026-12-09 20:59:50 UTC), with a sensitivity range of 1.5-2.15x and a probability-weighted outcome of about 1.5x. A 5x needs a record margin of 7% or more, an EV/EBITDA of 5x or more that GCO has never been paid, and about 21% fewer shares, all at once. P5_touch of 2.5% is about 20x below the 50% bar. KILL for the 5-10x mandate; it may be a 1.5-2x value idea for another desk.",
+        "graveyard_two_lines": "GCO dies because 5x ($136.25) needs a $1.47B market cap, 1.36x its stimulus-era post-Lids peak, which requires record 7%+ margins, a never-paid 5x+ EV/EBITDA and about 21% fewer shares simultaneously, while the verified run-rate is a 1.6% adjusted margin, 3.7x EBITDA and about 2%/yr share shrink. The resolved base case is about 1.7x P0 by Dec-2031 and P5_touch is about 2.5%, twenty times below the 50% bar."
+      },
+      {
+        "ticker": "CAL",
+        "file_written": "/home/user/git_day_2/10x_research_run/07_report/resolve_CAL.md",
+        "resolutions": [
+          {
+            "issue": "P0 and the 5x target",
+            "bull_position": "P0 $8.86 (IBKR 18:37 UTC); 5x = $44.30, which 'equals' the $44.51 all-time high",
+            "bear_position": "P0 $8.90 (IBKR 20:59:58 UTC); 5x = $44.50, the all-time high to the cent",
+            "winner": "bear",
+            "evidence": "My IBKR get_price_snapshot (conid 194318432): last $8.90, ts 1796849998 = 2026-12-09 20:59:58 UTC, REALTIME. yfinance history since 1980: intraday all-time high $44.51 and closing high $43.97, both 2024-08-23. The bull's multiples are overstated by 0.45%.",
+            "independently_verified": true
+          },
+          {
+            "issue": "Base Y5 operating margin (largest value driver)",
+            "bull_position": "4.0% on $2,990M (EBIT $119.6M): the 'long-run ~4% median'",
+            "bear_position": "3.25% GAAP-equivalent on $2,900M (EBIT $94M): Famous 2.0%, BP 9.0%, corporate -$78M, specials -$6M",
+            "winner": "split",
+            "evidence": "XBRL GAAP margin FY2009-FY2019 median 3.55%; FY2009-25 ex-FY2020 median 3.8%. The bull's 4% window includes the stimulus-era 7%+ years. 8-K Sched. 5: Famous 9M adj. EBIT $14.5M vs $44.5M and Q3 -53%; BP 9M adj. 10.7%; corporate 9M -$57.1M vs -$35.7M. yfinance FY27 consensus EPS $1.99 (from $2.27 ninety days ago) implies ~3.6% adjusted. The bear's -$78M corporate contradicts its own claim that TTM corporate is inflated by refund-year bonuses (FY25 was -$59.0M); corrected, its build gives ~3.7%. Resolved: 3.5% GAAP on $2,930M = $102.6M.",
+            "independently_verified": true
+          },
+          {
+            "issue": "Exit multiple EV(ex-lease)/EBIT",
+            "bull_position": "Base 6.5x, bull 8.0x; own range 5.4-7.6x",
+            "bear_position": "Base 6.0x, bull <=7.5x; '8.0x is above every quarter-end print'; pre-2022 quarters unusable",
+            "winner": "split",
+            "evidence": "Recomputed from yfinance quarter-end closes x XBRL diluted WASO + XBRL debt (LinesOfCreditCurrent, LongTermDebt, LongTermDebtFairValue) - cash. 2022-25: 4.4-7.5x, matching both sides. Earlier history: 10.4-11.6x in 2014-15, 7.9-9.1x in 2016, 10.5-11.7x in 2018 and 10.9x at 2020-02-01, all at 3.6-5.2% margins. The bull wins on the base: 6.5x at 3.5% margin is conservative. The bear wins on the bull-scenario cap: 7% margins never drew more than 7.5x at a quarter-end. The bear's 'above every print' claim is false, so 5x does not strictly require record EBIT ($151-167M at 10-11x also works).",
+            "independently_verified": true
+          },
+          {
+            "issue": "Share-count path",
+            "bull_position": "3-yr diluted CAGR -1.0%/yr; base net ~0, 35.25M shares at Y5",
+            "bear_position": "Cover shares +1.82% YoY; SBC paid in shares at $9; 36.0M at Y5",
+            "winner": "bear",
+            "evidence": "XBRL dei cover counts: 33,895,562 (2025-11-28) to 34,512,958 (2026-11-27) = +1.82%. The -1% CAGR came from the FY24 buyback (35.20M to 33.63M, Aug-Nov 2024). Diluted WASO +0.84% YoY. 10-Q: net plan issuance 912,946 shares in 9M FY26 vs 250,000 repurchased. Resolved: 35.9M at Y5.",
+            "independently_verified": true
+          },
+          {
+            "issue": "FCF conversion and Y5 net debt",
+            "bull_position": "FCF $63-73M/yr from Y3; net debt $42M",
+            "bear_position": "FCF ramps $35M to $60M (~$249M cumulative); net debt ~$90M",
+            "winner": "split",
+            "evidence": "XBRL annual OCF - capex: FY22 $70.0M, FY23 $155.6M, FY24 $55.4M, FY25 $39.4M. FY22-24 FCF/EBIT = 0.50. 10-Q: $57.4M of the 9M OCF is the non-recurring IEEPA refund. Resolved FCF runs $43M to $61M (cumulative $272M), giving net debt of $68M; closer to the bear.",
+            "independently_verified": true
+          },
+          {
+            "issue": "Tariff overhang on Brand Portfolio margins",
+            "bull_position": "Which countries are on the 14-country list is UNVERIFIED; outcome could be benign or adverse",
+            "bear_position": "Vietnam up to 35% and Cambodia 18% (secondary sources); 73% of own sourcing; ~$33M per +10 pts",
+            "winner": "bear",
+            "evidence": "USTR press release 2026-11-25 (primary): Vietnam 'up to 35 percent, net of existing Section 301 tariffs' (20% under a reciprocal deal); Cambodia up to 18%, also net. Comments due 2027-01-05; hearings 2027-01-25. The 10-Q confirms the July-2026 Section 301 rates and the 2027 proposal. Caveat: 'net of existing 301' means the increment is smaller than the headline and is UNVERIFIED, so the $33M per 10 pts is a gross ceiling.",
+            "independently_verified": true
+          },
+          {
+            "issue": "Calibration uplift for the deep drawdown",
+            "bull_position": "x1.5 for trough valuation and convexity (the 2020 rebound)",
+            "bear_position": "Cohort x2.75 (21% touch), then x0.30 for business type (0 footwear/apparel hits)",
+            "winner": "bear",
+            "evidence": "cond_obs.pkl recomputed (cap $300M-1B, dd 60-80%, $5-15, vol 27-53%): n=203, touch5 20.7% vs 9.0% for the cap bucket. None of the 25 hit tickers is a footwear or apparel retailer. CAL's own yfinance history since 1980: of 38 deep-drawdown starts, 10 hit 5x, all from market-crash lows (2008-09, 2020); 0 of 18 non-crash starts hit, the best being 4.75x in Sep-2011.",
+            "independently_verified": true
+          }
+        ],
+        "numeric_errors_found": [
+          "Bull: stale P0 $8.86 vs IBKR last $8.90 (2026-12-09 20:59:58 UTC); 5x is $44.50, not $44.30, and all multiples are overstated by 0.45%",
+          "Bull: the 'long-run ~4% median' margin uses a FY2012-25 window with stimulus years; the XBRL FY2009-19 GAAP median is 3.55% (3.8% for FY2009-25 ex-FY2020)",
+          "Bull: base FCF of $63-73M/yr implies ~0.6+ FCF/EBIT conversion vs the verified FY22-24 average of 0.50; Y5 net debt of $42M is understated by ~$26M",
+          "Bull: the '-1.0%/yr' share CAGR is backward-looking (FY24 buyback); cover shares +1.82% and diluted WASO +0.84% over the last 12 months",
+          "Bear: '8.0x is above every quarter-end print', 'normal median ~6.0x' and 'pre-2022 quarters unusable' are false; EV/EBIT was 10.4-11.6x in 2014-15, 10.5-11.7x in 2018 and 10.9x at 2020-02-01 (LongTermDebt/LongTermDebtFairValue tags exist)",
+          "Bear: the margin build uses -$78M corporate cost while arguing TTM corporate is inflated by refund-year bonuses; FY25 was -$59.0M, and with -$65M its own build gives ~$107M (3.7%), not $94M (3.25%)",
+          "Bear: customer allowances '+24%' is cherry-picked; the returns reserve fell from $25.5M to $20.3M, so allowances plus returns were $42.7M vs $43.5M (-1.8%), and the 10-Q attributes the changes to sales volume",
+          "Bear: the pre-mortem treats Vietnam's 20-35% as incremental, but the USTR text says 'net of existing Section 301 tariffs'",
+          "Bear (trivial): bull-case price $59.12 should be $59.22; cohort n=205 / 21.0% recomputes as n=203 / 20.7%"
+        ],
+        "final_verdict": "Kill",
+        "final_base_y5_multiple": 1.87,
+        "final_p5_touch": 0.03,
+        "final_p5_terminal": 0.012,
+        "final_p10_touch": 0.001,
+        "probability_chain": "P5_touch: anchor 6.0% (base_rates typical touch5; 7-window median 5.8%). x2.3 for the CAL-like deep-drawdown cohort (cond_obs touch5 20.7% vs 9.0%) = 13.8%. x0.35 for business type (0/25 cohort hits in footwear/apparel; CAL's own non-crash deep-drawdown starts 0/18, best 4.75x) = 4.8%. x0.60 because the target is the all-time high (needs $208-222M EBIT at 7.5-8x, a record, or $151-167M at 10-11x, vs TTM adj. $62.8M) = 2.9%. x0.85 for momentum and tariffs (guide cut, Q4 adj. EPS ~0, Famous -53%, FY27 consensus $2.27 to $1.99, USTR Vietnam up to 35%) = 2.4%. x1.25 for name-specific offsets (8-12x multiples at mid-cycle margins in 2014-18; own 2011-15 4.75x precedent; clean capital structure) = 3.0%. Cross-check: P(bull) 4% x 70% + 0.2% tails = 3.0%. P5_terminal: 2.6% x1.8 x0.35 x0.60 x0.85 x1.25 x1.15 (dividends reinvested) = 1.2%, which is <= P(bull) 4%. P10_touch: 1.0% x2.8 x0.35 x0.10 ($89 = 2x ATH, needs a 10-14% margin vs a 7.4% record) x0.85 x1.25 = 0.1%. Scenarios: bear 0.40 (~0.25x) / base 0.56 (1.87x) / bull 0.04 (6.6-7.4x); weighted 1.41x.",
+        "net_assessment": "Both analysts conclude NO; the reconciliation puts CAL between them. Verified facts favour the bear on P0, share-count dilution, tariff exposure (USTR lists Vietnam at up to 35%, net of existing 301 tariffs) and calibration method. They favour the bull on the base exit multiple: CAL traded at 8-12x EV/EBIT at mid-cycle margins in 2014-18, which neither side used. The bear's margin build has an internally inconsistent corporate-cost line. The resolved base is a 3.5% GAAP margin, 6.5x, 35.9M shares and $68M net debt, giving $16.68 = 1.87x P0 (~2.0x with dividends). That is a deep-value 2x idea with a 40% bear tail (~0.25x). 5x needs Famous to recover from ~1% to >=5% margins plus record EBIT at ~8x or a 10x+ re-rating. P5_touch is 3.0% vs a >50% bar: Kill.",
+        "graveyard_two_lines": "CAL dies because 5x P0 ($44.50) is exactly its all-time high, and getting there needs Famous Footwear to recover from a ~1% to a >=5% margin plus either record EBIT at ~8x or a 2014-18-style 10x+ multiple, while tariffs and share issuance at $9 work against it. The resolved base case is ~1.9x by Dec-2031 and P5_touch is 3%, nowhere near the >50% bar."
+      },
+      {
+        "ticker": "EVER",
+        "file_written": "/home/user/git_day_2/10x_research_run/07_report/resolve_EVER.md",
+        "resolutions": [
+          {
+            "issue": "Cycle position and FY31 revenue (largest value driver)",
+            "bull_position": "Base path 910/960/1,040/1,110/1,190 $M: no down year, ~7.7% CAGR, at 61.5% weight.",
+            "bear_position": "One mild FY28 pullback (-8%): 900/830/900/990/1,070 $M.",
+            "winner": "bear",
+            "evidence": "Revenue history from XBRL: FY21 418.5, FY22 404.1, FY23 287.9 (-29%), FY24 500.2, FY25 692.5. Q4-26 guide $213-223M = +11.6% YoY (Ex-99.1, 2026-11-02). FY27 consensus +11.0% (yfinance). Largest customer was 34% in Q3-26 (10-Q Note 2). The Q1-23 10-Q names Progressive at 34% of Q1-23 revenue on 'short-term agreements'. FY23 largest customer was only 18% (FY25 10-K), so Progressive's Q2-Q4 2023 spend was <= $14.7M against $37.1M in Q1-23. Progressive Q3-26 combined ratio 88.7 with NWP +4% (web, secondary). The bull's own dossier calls a pullback within 5 years 'more likely than not' but has none in its base. Resolved path: 913/840/905/990/1,070.",
+            "independently_verified": true
+          },
+          {
+            "issue": "Margin path (VMM trend, FY31 GAAP operating margin)",
+            "bull_position": "GAAP operating margin rises to 13.5% by FY31 (12.5% at FY29).",
+            "bear_position": "10.5/8.0/10.5/11.5/12.0%. Management guides VMM to ~26.8% and adj. EBITDA to ~14% as the 2027 starting point.",
+            "winner": "bear",
+            "evidence": "Ex-99.1 Q4-26 outlook: VMD $57-60M and adj. EBITDA $29-32M on $213-223M revenue, i.e. 26.8% VMM and 14.0% margin at midpoints, which implies ~10.7% GAAP EBIT after SBC and D&A. Annual VMM from XBRL AdvertisingExpense: FY23 34.8%, FY24 31.0%, FY25 27.7%; Q3-26 28.7%. TTM GAAP operating margin is 11.2% including a $4.0M fee to exit a $15.5M ad commitment (10-Q Note 8). The 10-Q Item 5 pRSU amendment cites the 2027 AI-investment hit to EBITDA. At $1,070M revenue, the margin arithmetic gives ~12%.",
+            "independently_verified": true
+          },
+          {
+            "issue": "Related-party traffic bought from the chairman's affiliates, and governance",
+            "bull_position": "Not mentioned. Founder control treated as neutral (x1.0).",
+            "bear_position": "Related-party traffic grew from $3.6M (FY23) to $41.2M (FY25), $42.5M in 9M-26 and 11.4% of Q3-26 ad spend. Related-party payables built to $11.4M. EVER bought $21M of stock from Link Ventures. Bear applies x0.8.",
+            "winner": "bear",
+            "evidence": "10-Q Q3-26 Note 10: Q3 expense $17.7M vs $12.7M, paid $11.2M; 9M expense $42.5M vs $31.3M; payables $11.4M vs $3.7M; 900,000 shares bought from Link Ventures at $23.33 ($21.0M) on 2025-08-11. FY25 10-K Note 13: $41.2M/$14.5M/$3.6M. XBRL AdvertisingExpense Q3-26 is $155.444M, so the share is 11.4%. All of the bear's figures are exact. Overpricing of these contracts is unproven, so there is no margin haircut; governance is set at x0.9 in the P5 chain.",
+            "independently_verified": true
+          },
+          {
+            "issue": "Cash build, FCF quality and capital allocation",
+            "bull_position": "Dec-26 cash $254M; FY31 net cash $710M credited at par; working capital neutral.",
+            "bear_position": "Owner FCF ~$69M vs headline $115M (SBC, cash-tax normalization, working-capital source). $10M/yr M&A and $35M/yr buybacks; FY31 net cash $554M.",
+            "winner": "bear",
+            "evidence": "XBRL: the Q4-25 tax line was a -$38.19M benefit. 9M-26 tax of $17.98M included $12.95M deferred. Net DTA fell from $38.70M to $25.75M, so cash taxes normalize around 2028. AP fell 44% in 2023 ($30.68M to $17.20M) and is now $83.6M, above AR of $79.9M. 2026 buybacks were $29.0M. Resolved FY31 net cash is $546M at par, from an estimated Dec-26 start of $245M.",
+            "independently_verified": true
+          },
+          {
+            "issue": "Exit multiple",
+            "bull_position": "10x EV/GAAP EBITDA, EVER's current fully diluted multiple.",
+            "bear_position": "9x, the insurance lead-gen peer median of ~8.8x; a controlled company deserves no premium.",
+            "winner": "bull",
+            "evidence": "yfinance 2026-12-09: MAX 9.25x, QNST 15.8x, TREE 7.3x, SLQT 8.4x (median 8.8x). EVER is 9.1x on the same basic-share yfinance basis, so it is in line with peers, not at a premium. The bear applied the basic-share peer median to a fully diluted bridge where EVER is 10.0x. Its FY31 is a recovery year, not peak earnings. Marginal ruling; worth ~$3.5/share. Sensitivity 8x-12x gives 1.41x-1.88x.",
+            "independently_verified": false
+          },
+          {
+            "issue": "Agentic-AI channel: optionality or threat",
+            "bull_position": "x1.1 optionality: Luva, the Waniwani stake, pending OpenAI/Meta/Anthropic app approvals.",
+            "bear_position": "x0.8 net threat: three AI-news sell-offs in 2026, LLM traffic <1%, Insurify and MediaAlpha were first.",
+            "winner": "bear",
+            "evidence": "yfinance daily closes: 2026-02-11 -9.1% (intraday -11.5%), 2026-09-22 -14.4%, 2026-09-23 -9.8%. No AI revenue is disclosed in the 10-Q or Ex-99.1. The CEO '<1% LLM traffic' quote comes from a third-party transcript (UNVERIFIED verbatim). Direction goes to the bear, but the factor is trimmed to x0.85 because the volatility factor already captures part of it.",
+            "independently_verified": false
+          },
+          {
+            "issue": "Calibration of P5_touch",
+            "bull_position": "2.5% (vol x1.3, AI x1.1, cycle x0.6, own history x0.7, share loss x0.85).",
+            "bear_position": "1.5% (vol x1.2, cycle x0.6, own history x0.7, AI x0.8, governance x0.8).",
+            "winner": "split",
+            "evidence": "Each factor was ruled separately: vol x1.25 (IBKR HV 68.5%, IV 59.5%); cycle x0.6; own history x0.7, recomputed from yfinance monthly (windows starting >=$20 max 3.13x; >=$13 max 4.88x; terminal >=5x 0/43); AI x0.85 (bear); governance x0.9 (bear direction); share loss vs QNST x0.95 (bull). The result is 1.8%.",
+            "independently_verified": true
+          }
+        ],
+        "numeric_errors_found": [
+          "Bull: internal inconsistency. It calls a carrier pullback within 5 years 'more likely than not' (Bear weight 0.37), yet its 61.5%-weight base has five straight up years to $1,190M. This overstates base Y5 by ~0.45x (2.10x vs 1.65x resolved).",
+          "Bull: omitted related-party traffic with the chairman's Link Ventures affiliates ($41.2M FY25; 11.4% of Q3-26 advertising; 10-Q Note 10, FY25 10-K Note 13) and the $21.0M buyback from Link Ventures.",
+          "Bull: the fully diluted count used the 12/31/25 option count (1,056,142). 191,935 options were exercised in 9M-26, so FD is 39.24M, not 39.38M (immaterial, 0.35%).",
+          "Bull: said TTM net income was inflated by the '$48.5M valuation-allowance release'. The P&L effect in the TTM window was the Q4-25 tax benefit of -$38.19M (XBRL FY25 -$37.488M less 9M-25 +$0.702M); $48.5M is the gross allowance released.",
+          "Bear: exit-multiple basis mismatch. It cut the bridge to 9x using the yfinance peer median (8.8x, basic-share EV), but EVER is 9.1x on that same basis and 10.0x on the fully diluted GAAP-EBITDA basis the bridge uses (~-$3.5/share).",
+          "Bear: the 2026-09-23 move was reported as -8.2% to $18.01; the yfinance close was $17.63 (-9.8%). 2026-09-22 was -14.4% at the close, not -15% (immaterial; it understates the bear's own point).",
+          "Bear: the 80% cash-credit haircut (-$2.9/share) is listed as a correction but not applied in its $45.46 corrected base (presentation only)."
+        ],
+        "final_verdict": "Kill",
+        "final_base_y5_multiple": 1.65,
+        "final_p5_touch": 0.018,
+        "final_p5_terminal": 0.006,
+        "final_p10_touch": 0.003,
+        "probability_chain": "P5_touch: base rate 6.0% (base_rates.json typical; median 5.8%) -> x0.8 survivorship = 4.8% -> x1.25 volatility (IBKR 30-day HV 68.5%, IV 59.5%) = 6.0% -> x0.6 peak-cycle entry plus a 34% customer (10-Q Q3-26 top customer 34%; Q1-23 10-Q Progressive 34% fell to <= $14.7M over Q2-Q4 2023; Q4 guide +11.6%, VMM 26.8%; Progressive combined ratio 88.7, NWP +4%) = 3.6% -> x0.7 own price history (yfinance monthly: windows starting >=$20 max 3.13x, >=$13 max 4.88x, terminal >=5x 0/43; target is 2.3x the all-time high) = 2.52% -> x0.85 AI channel as net threat (closes of -9.1%, -14.4%, -9.8% on AI news in 2026; no AI revenue) = 2.14% -> x0.9 governance (chairman's affiliates supply 11.4% of ad spend, $21M buyback from him, dual class blocks the takeover route) = 1.93% -> x0.95 share loss vs QNST (auto +20.8% vs +42%) = 1.83%, i.e. ~1.8% (band 1-3%). Scenario check: 10x-bull path 0.8% plus sentiment spike ~1%. P5_terminal: 2.6% base median x 0.305 net name factor = 0.79%, capped by P(10x-bull) 0.8% and EVER's own terminal >=5x of 0/43, so 0.6%. P10_touch: 1.03% x 0.305 = 0.31%, and about half of the 0.8% bull branch touches 10x only at the end of the window, so 0.3%. Scenario weights: Bear 0.33 (0.42-0.72x), Base 0.55 (1.65x), Upside 0.112 (2.06x), 10x-bull 0.008; expected Y5 ~1.42x.",
+        "net_assessment": "The bear wins most of the decision-relevant disputes on primary-source evidence. On revenue, it is right to put a carrier pullback in the base case: one customer is 34% of revenue on short-term deals, and the Q1-23 10-Q shows that the last time this was true (Progressive), revenue halved within two quarters. On margins, VMM fell from 34.8% to 27.7% and is guided to 26.8%. On cash, cash taxes normalize and working capital reverses in a downturn. On governance, the related-party traffic the bull omitted is verified exactly: $17.7M in Q3-26, 11.4% of ad spend, with payables up to $11.4M. The bull wins only on the exit multiple, because the bear compared EVER on a different basis from its peers. The resolved base case (FY31 revenue $1,070M, 12% GAAP operating margin, 10x EV/EBITDA, $546M net cash, 38.65M shares) gives $48.72, or 1.65x P0 of $29.57 (1.41-1.88x for 8-12x). 5x would need ~3.9x the resolved EBITDA at 10x, or a 15x multiple on roughly double the revenue and margin. P5_touch is ~1.8%, about 28x below the CIO bar. Verdict: Kill for the 5-10x mandate. It is a clean, net-cash 1.5-2x value name, not a multibagger.",
+        "graveyard_two_lines": "EverQuote is a clean, net-cash insurance-lead marketplace, but its revenue is a cyclical rebound (2.85x off the FY23 trough) with a 34% single customer, VMM guided down to 26.8%, and a controlling chairman whose companies supply 11% of its traffic; the resolved base case is only ~1.65x by 2031. A 5x would need ~3.9x the resolved EBITDA, or a 15x multiple on double the revenue and margin through a turning P&C cycle, so P5_touch is ~1.8%, about 28x short of the >50% bar."
+      },
+      {
+        "ticker": "OMDA",
+        "file_written": "/home/user/git_day_2/10x_research_run/07_report/resolve_OMDA.md",
+        "resolutions": [
+          {
+            "issue": "P0 reference price",
+            "bull_position": "$12.24 (IBKR 18:13 UTC)",
+            "bear_position": "$12.35 (IBKR 20:59:59 UTC)",
+            "winner": "bear",
+            "evidence": "My IBKR snapshot for conid 789886445 shows last $12.35 at ts 1796849999 (2026-12-09 20:59:59 UTC), status REALTIME. yfinance close is also $12.35. The bull's multiples are overstated by about 0.9%.",
+            "independently_verified": true
+          },
+          {
+            "issue": "Cigna/Evernorth MSA expiry on 2026-12-31 (63% of revenue): cliff or routine renewal",
+            "bull_position": "Renewal status is unverified, and renewals are often papered late. Expect a price concession under MFN.",
+            "bear_position": "Unverified with 22 days to expiry. The pre-mortem has repricing in Jan-Mar 2027 and loss of the SOW in 2029. Cigna is already routing GLP-1 members to competitors.",
+            "winner": "split",
+            "evidence": "The DEF 14A confirms the 12/31/26 expiry, termination for convenience, MFN and the admin fee. FY25 10-K Ex-10.2(d) (Amendment No. 3, which neither side read) was signed 2025-10-29 but made effective retroactively to 2025-01-01. It says the MSA 'included an expiration date on December 31, 2024, but ... has remained in full force and effect continuously since January 1, 2020'. Its stated purpose is to allow time to 'negotiate and implement revised agreement structures'. No 8-K Item 1.01 has been filed. Cigna-affiliate revenue grew 28.8% YoY in Q3-26 and 40.8% in 9M-26 (10-Q footnotes), even though EncircleRx Vendor+ has listed Form Health, Virta and Vida, but not Omada, since 2026-01-01 (evernorth.com). Ruling: the 12/31 date is not a cliff, so the non-renewal tail is cut to 7%. A repricing is likely, so the repricing bear case gets 33%.",
+            "independently_verified": true
+          },
+          {
+            "issue": "FY27-31 revenue growth path",
+            "bull_position": "FY27 +19% (consensus $412.5M), fading to +11%; FY31 $675M",
+            "bear_position": "FY27 +13%, anchored on the guide-implied Q4-26 exit rate of +14.5-17.1%; FY31 $581M",
+            "winner": "split",
+            "evidence": "The guide-implied Q4-26 range of $86.8-88.8M (+14.5-17.1%) is arithmetically correct (XBRL; Ex-99.1). But the same calculation from the Q3-25 FY25 guide implied Q4-25 of $67.1-70.1M (+40-46%), and the actual was $75.8M (+58%), a 10.5% beat on the midpoint. The initial FY26 guide of $312-322M (+22%) is now $344-346M (+33%). Against that, services revenue per average member fell about 4.1% YoY (10-Q MD&A). Consensus has FY27 low at $406M and Q1-27 at +21.9% (yfinance). Resolved path: FY26E $347M, FY27 +17%, then +14/+12/+10/+9%, giving FY31 $621M.",
+            "independently_verified": true
+          },
+          {
+            "issue": "Margin path and earnings quality (material weakness, interest share, allowance, one-offs)",
+            "bull_position": "GAAP operating margin 10% at FY29 and 15% at FY31. The material weakness is not mentioned.",
+            "bear_position": "Operating margin 8% at FY29 and 12% at FY31. Cites the unremediated material weakness, the allowance up 2.7x, interest at 53% of pre-tax income, the $2.4M tax charge, and rising SBC.",
+            "winner": "split",
+            "evidence": "10-Q Item 4 says disclosure controls were 'not effective' because of the material weakness. The credit allowance rose from $1.286M to $3.423M (2.66x), including an unexplained $461K adjustment. G&A includes a '$2.4 million one time charge related to tax obligations'. TTM interest income of $7.47M is 53.2% of TTM pre-tax income of $14.03M (XBRL). The bear is right on these facts. Offsetting, the TTM incremental operating margin is 29% (XBRL). Resolved operating margin: 9% at FY29 and 13% at FY31.",
+            "independently_verified": true
+          },
+          {
+            "issue": "Annual dilution",
+            "bull_position": "3%/yr, reaching 84.9M shares at FY31",
+            "bear_position": "3.5%/yr, reaching 87.0M shares at FY31",
+            "winner": "bear",
+            "evidence": "10-Q Note 7: 3.429M RSUs were granted in 9M-26 at $14.10 ($48.3M), which equals about 3.9M shares at P0, or 5.3% of the 73.3M gross count. The 2025 Plan has a 5%/yr evergreen and the ESPP a 1%/yr evergreen through 2035. There is no buyback. Resolved at 87.0M diluted shares at FY31.",
+            "independently_verified": true
+          },
+          {
+            "issue": "Net cash path and FCF quality",
+            "bull_position": "$650M net cash at FY31",
+            "bear_position": "$611M at FY31; 9M-26 FCF was only $2.5M and the cash build was funded by option exercises",
+            "winner": "split",
+            "evidence": "XBRL: 9M-26 FCF is $2.459M (OCF $7.313M less capex $0.342M less capitalized software $4.512M). Option proceeds were $19.984M. Q4-25 FCF was $20.0M. Resolved FCF margin ramps from 8% to 15%, plus 3% interest on cash, giving $697M net cash at FY31 with no M&A. A $50M change moves the value by only about 0.05x.",
+            "independently_verified": true
+          },
+          {
+            "issue": "Probability-chain inputs (P(bull), volatility multiplier, concentration and deceleration haircuts)",
+            "bull_position": "P(bull) 3%; volatility x1.2, concentration x0.55, deceleration x0.8, no quality haircut; result 3.8%, rounded to about 4%",
+            "bear_position": "P(bull) 1.5%; volatility x1.1, concentration x0.5, deceleration x0.75, quality x0.85, distance x0.9; result 2.0%",
+            "winner": "split",
+            "evidence": "I re-ran the GBM figures and both are correct: a zero-expected-return 5-year 5x touch is 10.1% at sigma 0.64 and 7.6% at sigma 0.55. Realized 1-year volatility is 64% (yfinance) and IBKR 30-day historical volatility is 80.7%. The cohort's own volatility is not in base_rates.json, so it is unverifiable. Item-by-item rulings: volatility x1.1 (bear); Cigna x0.55 (bull, on the Amendment 3 evidence); deceleration x0.8 (bull, on the guide-beat history); quality x0.9 and distance x0.9 (bear direction). P(bull) set at 2%.",
+            "independently_verified": false
+          }
+        ],
+        "numeric_errors_found": [
+          "Bull: stale P0 of $12.24 (IBKR 18:13 UTC) against the IBKR last of $12.35 at 20:59:59 UTC; every multiple is overstated by about 0.9%.",
+          "Bull: the P5_touch chain product is 6.0x0.8x1.5x1.2x0.55x0.8 = 3.80%, but it is reported as about 4% (rounded up).",
+          "Bull and bear: both treat the FY26 guide-implied Q4-26 growth of +14.5-17.1% as the exit run-rate. The same method in Nov-2025 implied Q4-25 growth of +40-46%, but actual was +58% (a 10.5% beat on the implied midpoint).",
+          "Bear: the FY27 forecast of +13% (about $390M) sits below the lowest sell-side FY27 estimate of $406M (yfinance).",
+          "Bear: the '22 days before expiry' cliff framing is wrong. FY25 10-K Ex-10.2(d) shows the MSA continued in full force past its 2024-12-31 expiry and was ratified on 2025-10-29, retroactive to 2025-01-01.",
+          "Bear: 'Cigna is already routing GLP-1 populations to competitors' is not supported by the numbers. Cigna-affiliate revenue grew +28.8% YoY in Q3-26 and +40.8% in 9M-26 (10-Q footnotes).",
+          "Bear (minor): services revenue per average member is -4.1% (85.106/62.936 = +35.3% against +41% members), not -4.3%.",
+          "Bull (omission): no mention of the unremediated material weakness or the ineffective disclosure controls (10-Q Item 4), nor of the 2.66x credit allowance and the $2.4M tax-obligation charge."
+        ],
+        "final_verdict": "Kill",
+        "final_base_y5_multiple": 1.78,
+        "final_p5_touch": 0.024,
+        "final_p5_terminal": 0.012,
+        "final_p10_touch": 0.005,
+        "probability_chain": "Base rate 5.83% (median 5-year touch of 5x for the $150M-5B cohort over 7 windows, base_rates.json), then:\n- x0.75 survivorship bias: 4.37%\n- x1.4 verified inflection (TTM revenue +43.3%, GAAP operating income positive in 3 of 4 quarters, net cash $243M = 29% of FD cap, EV/S 1.8x): 6.12%\n- x1.1 volatility (64% 1-year realized, 80.7% IBKR 30-day; post-IPO decay): 6.73%\n- x0.55 Cigna concentration and renewal (63% of revenue, MFN, termination for convenience, admin fee, 'revised agreement structures', EncircleRx Vendor+ excludes Omada; offset by the Amendment 3 continuity precedent and Cigna revenue +28.8% YoY): 3.70%\n- x0.8 deceleration and pricing (per-member service fees -4.1%, guide-implied QoQ decline in Q4, GLP-1 coverage headwind; offset by a documented guide-beat history): 2.96%\n- x0.9 earnings quality (unremediated material weakness before the first SOX 404 report, allowance 2.66x, interest 53% of pre-tax): 2.67%\n- x0.9 target distance ($61.75 is 2.31x the all-time-high close; a 30-80% take-out premium only reaches $16-22): P5_touch 2.4%\n\nP5_terminal = 2.4% x 0.5 (median terminal/touch ratio) = 1.2%, which is at or below P(bull) of 2%. P10_touch = 2.4% x 0.2 (median 10x/5x ratio) = 0.5%.\n\nScenario weights: repricing bear 0.33 at 0.70x, non-renewal 0.07 at 0.42x, base 0.58 at 1.78x, bull 0.02 at 10x. The weighted Y5 multiple is 1.49x.",
+        "net_assessment": "Both sides already fail OMDA against the >50% bar. My job was to set the size of the shortfall and the shape of the risk.\n\nThe most decision-relevant evidence is FY25 10-K Ex-10.2(d), which neither side read. The Cigna/Evernorth MSA ran past its 2024-12-31 expiry without interruption and was ratified 10 months later, retroactively. That makes the bear's 12/31/2026 'cliff' overstated, and it cuts the non-renewal tail to about 7%. The same document says Cigna wants 'revised agreement structures', which, together with MFN, the admin fee and an EncircleRx Vendor+ list that excludes Omada, points to a repricing rather than an upside event.\n\nOn growth, the bear's +13% FY27 is anchored on a guide-implied Q4 from a company that beat its implied Q4-25 by 10.5% and its initial FY26 guide by about 9%. The bull's consensus +19% ignores per-member fee erosion. I resolved FY27 at +17%, fading to +9%, which gives FY31 revenue of $621M.\n\nOn earnings quality, the bear is right: there is an unremediated material weakness, interest income is 53% of pre-tax income, and the credit allowance is up 2.66x. On dilution the bear is also right, at 3.5%/yr.\n\nThe resolved base case is $21.94 at Y5 (1.78x), and the probability-weighted figure is 1.49x. Reaching 5x needs about $5.4B of equity, or 7.5x EV/S on base-case revenue. Final P5_touch is 2.4%: KILL for this mandate. It may still be a 1.5-2x value/event idea for another mandate.",
+        "graveyard_two_lines": "OMDA is a real, newly profitable virtual-care grower, but 63% of its revenue sits with Cigna/Evernorth, which holds MFN pricing, a for-convenience exit and its own competing vendor list, and has put the contract into 'revised agreement structures' talks. Even a clean renewal with continued guide beats resolves to ~1.8x by 2031, and 5x needs ~$5.4B of equity (2.3x the all-time high), so P5_touch is ~2.4%, far below the 50% bar."
+      }
+    ]
+  },
+  "workflowProgress": [
+    {
+      "type": "workflow_phase",
+      "index": 1,
+      "title": "Resolve"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 1,
+      "label": "resolve:MBUU",
+      "phaseIndex": 1,
+      "phaseTitle": "Resolve",
+      "agentId": "a67e17b77266d18dc",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796860104073,
+      "queuedAt": 1796860104069,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "MBUU",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. Every figure must come from a tool call you make in this task (SEC EDGAR, Python/yfin…",
+      "promptFramed": true,
+      "lastProgressAt": 1796860560232,
+      "tokens": 187848,
+      "toolCalls": 25,
+      "durationMs": 456158,
+      "resultPreview": "{\"ticker\":\"MBUU\",\"file_written\":\"/home/user/git_day_2/10x_research_run/07_report/resolve_MBUU.md\",\"resolutions\":[{\"issue\":\"P0 reference price\",\"bull_position\":\"$20.19 (IBKR, 18:56 UTC)\",\"bear_position\":\"$20.66 (IBKR, 20:59:51 UTC)\",\"winner\":\"bear\",\"evidence\":\"My IBKR get_price_snapshot on conid 143541502 returned last 20.66 at ts 1796849991 (2026-12-09 20:59:51 UTC). The bull's multiples are overs…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 2,
+      "label": "resolve:TWI",
+      "phaseIndex": 1,
+      "phaseTitle": "Resolve",
+      "agentId": "a6d30079a6261565a",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796860104074,
+      "queuedAt": 1796860104069,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "TWI",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. Every figure must come from a tool call you make in this task (SEC EDGAR, Python/yfin…",
+      "promptFramed": true,
+      "lastProgressAt": 1796860744110,
+      "tokens": 231289,
+      "toolCalls": 43,
+      "durationMs": 639558,
+      "resultPreview": "{\"ticker\":\"TWI\",\"file_written\":\"/home/user/git_day_2/10x_research_run/07_report/resolve_TWI.md\",\"resolutions\":[{\"issue\":\"Pro-forma net debt at the ITM close (Jan-2027)\",\"bull_position\":\"~$154M: $394.7M net debt less $241M of ITM cash ($207M price + ~$23M adjustments + $11M pre-close dividend). Modelled at $155-165M.\",\"bear_position\":\"~$175M (range $170-185M). The $11M dividend is double-counted, a…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 3,
+      "label": "resolve:GCO",
+      "phaseIndex": 1,
+      "phaseTitle": "Resolve",
+      "agentId": "a9f56884a8777c934",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796860560234,
+      "queuedAt": 1796860104069,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "GCO",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. Every figure must come from a tool call you make in this task (SEC EDGAR, Python/yfin…",
+      "promptFramed": true,
+      "lastProgressAt": 1796860986933,
+      "tokens": 206043,
+      "toolCalls": 28,
+      "durationMs": 426698,
+      "resultPreview": "{\"ticker\":\"GCO\",\"file_written\":\"/home/user/git_day_2/10x_research_run/07_report/resolve_GCO.md\",\"resolutions\":[{\"issue\":\"Share count today and its 5-year path\",\"bull_position\":\"10.82M is an upper bound; true count likely 10.47-10.82M. Base -3%/yr, bull -6%/yr.\",\"bear_position\":\"About 10.78M. Net count 'roughly flat' since FY25 (diluted WASO 10.836M to 10.808M); the buyback engine has stalled. Its …"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 4,
+      "label": "resolve:CAL",
+      "phaseIndex": 1,
+      "phaseTitle": "Resolve",
+      "agentId": "a10fdeb9986dce81a",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796860744113,
+      "queuedAt": 1796860104069,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "CAL",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. Every figure must come from a tool call you make in this task (SEC EDGAR, Python/yfin…",
+      "promptFramed": true,
+      "lastProgressAt": 1796861348559,
+      "tokens": 211026,
+      "toolCalls": 32,
+      "durationMs": 604445,
+      "resultPreview": "{\"ticker\":\"CAL\",\"file_written\":\"/home/user/git_day_2/10x_research_run/07_report/resolve_CAL.md\",\"resolutions\":[{\"issue\":\"P0 and the 5x target\",\"bull_position\":\"P0 $8.86 (IBKR 18:37 UTC); 5x = $44.30, which 'equals' the $44.51 all-time high\",\"bear_position\":\"P0 $8.90 (IBKR 20:59:58 UTC); 5x = $44.50, the all-time high to the cent\",\"winner\":\"bear\",\"evidence\":\"My IBKR get_price_snapshot (conid 194318…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 5,
+      "label": "resolve:EVER",
+      "phaseIndex": 1,
+      "phaseTitle": "Resolve",
+      "agentId": "a4217fb405b718e95",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796860986935,
+      "queuedAt": 1796860104069,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "EVER",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. Every figure must come from a tool call you make in this task (SEC EDGAR, Python/yfin…",
+      "promptFramed": true,
+      "lastProgressAt": 1796861390430,
+      "tokens": 185523,
+      "toolCalls": 25,
+      "durationMs": 403494,
+      "resultPreview": "{\"ticker\":\"EVER\",\"file_written\":\"/home/user/git_day_2/10x_research_run/07_report/resolve_EVER.md\",\"resolutions\":[{\"issue\":\"Cycle position and FY31 revenue (largest value driver)\",\"bull_position\":\"Base path 910/960/1,040/1,110/1,190 $M: no down year, ~7.7% CAGR, at 61.5% weight.\",\"bear_position\":\"One mild FY28 pullback (-8%): 900/830/900/990/1,070 $M.\",\"winner\":\"bear\",\"evidence\":\"Revenue history fr…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 6,
+      "label": "resolve:OMDA",
+      "phaseIndex": 1,
+      "phaseTitle": "Resolve",
+      "agentId": "aa6621c0e94a3aa69",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796861348562,
+      "queuedAt": 1796860104069,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "OMDA",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. Every figure must come from a tool call you make in this task (SEC EDGAR, Python/yfin…",
+      "promptFramed": true,
+      "lastProgressAt": 1796861777863,
+      "tokens": 193955,
+      "toolCalls": 32,
+      "durationMs": 429301,
+      "resultPreview": "{\"ticker\":\"OMDA\",\"file_written\":\"/home/user/git_day_2/10x_research_run/07_report/resolve_OMDA.md\",\"resolutions\":[{\"issue\":\"P0 reference price\",\"bull_position\":\"$12.24 (IBKR 18:13 UTC)\",\"bear_position\":\"$12.35 (IBKR 20:59:59 UTC)\",\"winner\":\"bear\",\"evidence\":\"My IBKR snapshot for conid 789886445 shows last $12.35 at ts 1796849999 (2026-12-09 20:59:59 UTC), status REALTIME. yfinance close is also $12…"
+    }
+  ],
+  "totalTokens": 1215684,
+  "totalToolCalls": 185
+}

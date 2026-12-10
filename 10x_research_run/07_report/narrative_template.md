@@ -30,7 +30,7 @@ The bar is 50%.
 
 **Outcome of the deep dives.**
 - {{N_KILL_FINAL}} of {{N_DEEP}} deep-dived names end as **Kill**.
-- Reconciled 5-year base cases run from {{BASE_RANGE}} of today's price. {{N_BASE_GE2}} of {{N_DEEP}} reach even 2x in the base case.
+- Reconciled 5-year base cases run from {{BASE_RANGE}} of today's price. {{N_BASE_GE2}} of {{N_DEEP}} have a base case of 2x or more.
 - {{N_ERRORS}} numeric or assumption errors were found and corrected during reconciliation.
 
 **Why I stopped searching.** I stopped after one extra, bounded search round, as committed at the start of the run. Three independent lines of evidence say the bar cannot be met by searching harder with public information. Section 5 has the details.
@@ -93,6 +93,8 @@ In no case did the checks uncover value the market was missing. Section 3 lists 
 1. final status (Survives, then Watchlist, then Kill);
 2. the best available P5_touch: calibration panel, then reconciliation, then red-team, then bull;
 3. the best available base-case multiple.
+
+**Archetype (Arch.).** A = Hyper-Compounder Inflection, B = Cyclical / Turnaround Re-Rating, C = Picks-and-Shovels Bottleneck. Definitions are in `01_screen/STAGE1_PLAN.md`.
 
 **10x Feasibility Score (1-10).** A log scale of P10_touch, using the reconciled value where there is one: 0.1% maps to 1 and 50% (the bar) maps to 10. A score of about 5 corresponds to about a 2% chance of touching 10x.
 
@@ -198,7 +200,10 @@ I tested {{COND_N_CELLS}} cells of features known at the start: start market cap
 
 ## 6. Graveyard
 
-Every name killed at any stage, with a two-line reason from the file that killed it. For Stage 3 kills the reason comes from the Stage-4 reconciliation, which confirmed the red-team verdict.
+Every name that was killed, or not advanced, at any stage, with a two-line reason from the file that decided it:
+- **Stage 3 kills:** the reason comes from the Stage-4 reconciliation, which confirmed the red-team verdict.
+- **Stage 1 triage:** the reason comes from `01_screen/data/triage/web_notes.json`.
+- **Search-sweep rejects:** the reason comes from each skeptic file.
 
 {{GRAVEYARD}}
 
@@ -215,8 +220,8 @@ These names were examined inside the discovery agents and rejected before candid
 
 **Stage 1: quantitative screen (`01_screen/`).** Funnel: 3,285 names → 1,865 → 811 → 206 → 35 → 12. Details in `01_screen/screen_report.md`.
 - `common.py`: SEC EDGAR helpers. Uses a generic User-Agent, throttling and an on-disk cache.
-- `s1_universe.py`: Yahoo screener universe of US-listed names at $150M-$10B, paged by 145 industries, with structural exclusions (banks, insurers, REITs, asset managers, shells, ADV < $2M, no SEC CIK).
-- `s2_prefilter.py`: server-side prefilters for archetypes A (growth inflection), B (deep value / cyclical recovery) and C (asset or resource leverage).
+- `s1_universe.py`: Yahoo screener universe of US-listed names at $150M-$10B, paged by 145 industries, with structural exclusions (banks, insurers, REITs, mortgage finance, asset managers, capital markets, shells/SPACs), 90-day ADV < $2M and no SEC CIK.
+- `s2_prefilter.py`: server-side prefilters for the three archetypes in `STAGE1_PLAN.md`: A (Hyper-Compounder Inflection), B (Cyclical / Turnaround Re-Rating) and C (Picks-and-Shovels Bottleneck).
 - `s3_enrich.py`: SEC companyfacts XBRL (duration-aware quarters), submissions, 8-K item codes, shelf and M&A forms.
 - `s4_survival.py`: survival gates (cash runway, dilution, SBC, restatements, revenue floor, domicile, stale or unverifiable financials, pending M&A).
 - `s5_score.py`: archetype scoring, a 5-year bull-ceiling arithmetic gate, and an insider Form-4 check.
@@ -241,7 +246,9 @@ These names were examined inside the discovery agents and rejected before candid
 | `tenx-search-sweep` | 10 discovery lenses, plus skeptic screens for the top 16 of 40 new candidates. 7 skeptic agents first failed on a usage limit and were re-run successfully | 26 (+7 re-runs) | `06_search/` |
 | `tenx-redteam-fill` (R1b) | Stage-3 red-team for the other 6 deep-dived names, so all 12 were red-teamed | 6 | `03_redteam/`, `05_calibration/runs/R1b_workflow_output.json` |
 | `tenx-resolve` | Stage-4 reconciliation, 1 judge per name | {{N_RESOLVED}} | `07_report/resolve_*.md`, `05_calibration/runs/resolve_*.json` |
-| `tenx-memos` | Memos for the top-ranked names, then an independent fact-check of the assembled report | see `05_calibration/runs/` | `07_report/memo_*.md`, `07_report/factcheck.md` |
+| `tenx-memos` | Section 2 memos for the 5 top-ranked names | 5 | `07_report/memo_*.md`, `05_calibration/runs/memos.json` |
+| `tenx-skeptic-oneliners` | One-line rejection reasons for the 16 skeptic-screened candidates, taken from each skeptic file | 1 | `06_search/skeptic_oneliners.json` |
+| `tenx-factcheck` | Independent fact-check of this assembled report against the source files, by section; corrections applied before publishing | {{N_FACTCHECK}} | `07_report/factcheck_*.md` |
 
 All agents ran under the same rules:
 - **Zero memory for financial figures:** every figure is fetched by a tool and cited with its source and date, or marked UNVERIFIED and left out of the math.
