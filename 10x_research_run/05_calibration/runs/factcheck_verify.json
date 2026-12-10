@@ -1,0 +1,186 @@
+{
+  "summary": "Verify the 65 fact-check corrections landed correctly in the rebuilt 10x report and introduced no new errors",
+  "agentCount": 2,
+  "logs": [
+    "Problems: 10 (major 1)"
+  ],
+  "result": {
+    "parts": [
+      {
+        "part": "A",
+        "checked": 32,
+        "summary": "I checked all 32 assigned issues (0-31) against the rebuilt 04_final_report.md, the narrative template and the five memo files, and read Sections 0-2 end to end against the pre-correction version (327fb3b). I recomputed the numbers with python from source files:\n- **Search sweep:** the 15% discovery estimate and 12% skeptic estimate (both AAOI).\n- **Calibration bounds:** the 25.4% Doob bound; the 18.3%/yr and 32.2%/yr limits; GBM required drift 33.9% at 30% vol, 53.7% at 100%, 83.8% at 150%.\n- **Conditional rates:** 46,187 observations, 32 starts from 2013-12 to 2021-09, 1,025 / 800 cells, 55.3%, and 52.8% excluding the crash starts (28% of hits).\n- **Survivorship check:** the 30.5-33.4% null, the 20.1-25.9% crude estimate, and the 55-60% share of the observed rate the null reproduces.\n- **Section 1:** feasibility score 5 maps to 1.58%; market caps 299 and 3,153; ANGX $4.50; GCO P10 0.25%; the 6.8-13.1x screen-ceiling range.\n- **Section 2 intro and memos:** the memo set and base-case lists; ANGX 35.6-38.7% CAGR; TWI 2x needs 8.1-8.5% margin or 8.1x (TWI model re-run); MBUU cell n=209 / 52 starts (52.6/32.5 and 25.0/15.4); TWI cell n=1,862 / 221 starts (70.2%, 38.0/19.0).\n- **Section 0 counts:** reconciliation raised 12/12 red-team P5_touch values and 10/12 base cases; 102 - 1 = 101 discrepancies; ranking-note claims.\n\nSource checks confirmed:\n- KLIC: $1.69B FY27 consensus.\n- MBUU: ~$2.13B vs ~$1.95B, and >=7x never paid on >=$250M of EBITDA.\n- GCO: 1.36x the ~$1.08B Nov-2021 peak; $83.7M / $58.7M.\n- MBUU memo: ruling-4 citations; MarineMax take-private on 2026-08-10 is bear-only.\n- TWI memo: ~5.9x leverage from TWI_bull vs 5.5-8.5x in TWI_bear s.2.\n- Gates and Kill verdicts: R1 calibration gate wording, and all 12 names Kill.\n\nAll of these are correct in the rebuilt text.\n\nThree problems remain:\n1. **Issue 19 (new error).** The rewritten CAL bullet calls 7.5-8x a 'record-level' multiple. The reconciliation showed 10-12x in 2014-18 and ruled the bear's version of this claim false.\n2. **Issue 5 (new error).** Section 0 paraphrases the MBUU memo's 'a coin flip at best' as 'about a coin flip'.\n3. **Issue 24 (incomplete fix).** The TWI memo still says 'Any one trip removes TWI from the watchlist', which contradicts the Section 2 intro and the TWI memo's own header.\n\nNo other regressions were found in Sections 0-2."
+      },
+      {
+        "part": "B",
+        "checked": 33,
+        "summary": "I checked issues 32-64 against the rebuilt report, the builder, the template and the source files. Most corrections are present and correct.\n\n**Verified correct:**\n- Section 4 / Appendix B counts (32, 62): 318 notes, 282 single plus 47 grouped-only, 329 unique, and the 4 candidate tickers are annotated (33).\n- Section 3 column header and intro (34), MBUU legacy-segment sentence (35), OMDA ruling override (37), error count 101 = 91 + 10 with the ERO model note listed separately (38, 60), PGEN 5.5% (39).\n- Section 4 tie at 8% (RH plus 8 others) (40); graveyard scope, the 5 high-risk biotech names and pointers (41, 63); Appendix B reasons at 2 sentences (42).\n- I re-ran factcheck/D/base_rates_exfin.py and touch_sampling.py. Both reproduce 7.84% vs 5.83% and the 1.15-1.22x any-time/month-end ratio (43).\n- 7.4 additions (44-46, 49), checked against funnel_log.json, the red-team and skeptic budget notes and the resolve chains.\n- Section 1 and LEGN-memo ranking note (47); memo_TWI path and committed pickles (48).\n- 7.5 universe note (50); fact-check row with 4 agents and 25 major / 40 minor (51).\n- Section 0 rewrites (52-55): ceilings 6.8-13.1x, 12/12 P5 raised and 10/12 base cases raised.\n- Funnel with the 51 step and 442 archetype removals (56), s6b wording and verify_env (57), FLNC/INOD prices (58), agent counts read from JSON (61), and the overlap note (64).\n\n**Remaining problems (all minor):**\n- 5.1 now says 5.83% is the anchor for every chain. ERO (9.5%) and TWI (8.4%) start elsewhere, which contradicts Section 1.\n- 7.4 says MBUU and CAL anchors are cap-bucketed cells; only their uplift multipliers are.\n- 7.4's \"(7.84% vs 5.83% without them)\" reads inverted.\n- 7.4 says CRON and KLIC red-teams used only SEC, IBKR and yfinance and checked no call transcripts. Both fetched transcripts, and CRON also fetched the Israeli duty decision.\n- 7.4 gives KLIC's close as $58.95. That is IBKR's prior-day close; the 12-09 close was $59.28.\n- Issue 36 is only partly fixed: the PHAT GTN, CAL exit-multiple and ANGX net-cash rows still drop the deciding half of the evidence.\n- The 7.1 scratch-path mapping misses 4 cited files: GCO/bridge_final.txt and 3 intermediate pickles.\n\nAll other file paths cited in Sections 3-7 exist, and every table row has a consistent column count."
+      }
+    ],
+    "problems": [
+      {
+        "part": "A",
+        "issue_ref": "19",
+        "location": "Section 0, 'Why the screen's upside did not hold up', bucket 'A 5x needs a market cap or multiple at or beyond anything the company has achieved', CAL bullet (report line 62; narrative_template.md line 62)",
+        "quote": "CAL: 5x equals its all-time high ($44.51, Aug-2024); at a record-level 7.5-8x multiple it needs $208-222M of EBIT vs TTM adjusted $62.8M;",
+        "problem": "New error in the rewritten line. It calls 7.5-8x a 'record-level' multiple, but the reconciliation ruled exactly that kind of claim false. The 'record' in resolve_CAL.md refers to the EBIT: $208-222M is at or above the FY22 record of $214.3M. CAL has traded at 10.4-11.6x in 2014-15, 10.5-11.7x in 2018, 10.9x in Feb-2020 and about 8.9x on the ATH day. The line also leaves out the second route the reconciliation opened ($151-167M of EBIT at 10-11x). It now contradicts Section 1's CAL row ('either record EBIT at ~8x or a 2014-18-style 10x+ multiple') and the Section 3 ruling that the bear's '8x above every print' is false.",
+        "evidence": "07_report/resolve_CAL.md issue 3, row l.24 ('10.4-11.6x at every quarter-end from 2014-02 to 2015-10 ... 10.9x at 2020-02-01 ... ATH day ≈ 8.9x ... The bear's \"8x above every print\" is false'); l.33 ('EBIT of $208-222M at 8.0-7.5x, which is at or above the FY22 record of $214.3M. Alternatively ... $151-167M at 11-10x'); l.110 (record EBIT $214.3M, TTM adj. $62.8M); resolve_B CAL probability_chain ('needs $208-222M EBIT at 7.5-8x, a record, or $151-167M at 10-11x')",
+        "fix": "CAL: 5x equals its all-time high ($44.51, Aug-2024) and needs $208-222M of EBIT at 7.5-8x (at or above the FY22 record of $214.3M), or $151-167M at a 2014-18-style 10-11x, vs TTM adjusted $62.8M;",
+        "fix_location": "template",
+        "severity": "major"
+      },
+      {
+        "part": "A",
+        "issue_ref": "5",
+        "location": "Section 0, options, 'A lower multiple' (report line 81; narrative_template.md line 81)",
+        "quote": "Its memo gives a rough, uncalibrated P(ending at 2x or more) of 35-40% and calls a 2x touch about a coin flip, so MBUU might clear a \">50% chance of touching 2x\" bar.",
+        "problem": "The new sentence misquotes the MBUU memo. The memo says 'A 2x touch is a coin flip at best', under the heading 'The rough odds of 2x are below 50%'. 'About a coin flip' drops the 'at best' and makes Section 0 read as if the memo supports MBUU clearing a >50% 2x-touch bar, which contradicts the memo's own framing.",
+        "evidence": "07_report/memo_MBUU.md line 51 / report line 385: '**The rough odds of 2x are below 50%.** ... A 2x touch is a coin flip at best.' The memo's empirical cell reproduces from cond_obs.pkl: 52.6% touch-2x and 32.5% terminal-2x (n=209).",
+        "fix": "Its memo gives a rough, uncalibrated P(ending at 2x or more) of 35-40% and calls a 2x touch \"a coin flip at best\" (its empirical cell touched 2x 52.6% of the time, before survivorship correction), so MBUU is the only name that might clear a \">50% chance of touching 2x\" bar.",
+        "fix_location": "template",
+        "severity": "minor"
+      },
+      {
+        "part": "A",
+        "issue_ref": "24",
+        "location": "TWI memo, 'Three falsifiable kill criteria' intro paragraph (report line 553; 07_report/memo_TWI.md line 53)",
+        "quote": "Any one trip removes TWI from the watchlist.",
+        "problem": "The fix is incomplete. Issue 24 named the kill-criteria lines of all five memos ('also MBUU, TWI'). ANGX, LEGN and MBUU now read 'Any trip confirms the Kill', but the TWI memo still has the old watchlist wording. It contradicts the Section 2 intro ('All five are Kill and none is on a watchlist'), the TWI memo's own header ('research memo: Kill, not on the watchlist'), and resolve_TWI ('Not Watchlist').",
+        "evidence": "Report line 156 (Section 2 intro), line 501 (TWI header), line 553; 07_report/memo_TWI.md line 53; diff against 327fb3b shows this line unchanged while the ANGX, LEGN and MBUU equivalents were rewritten.",
+        "fix": "Any trip confirms the Kill.",
+        "fix_location": "memo_file",
+        "severity": "minor"
+      },
+      {
+        "part": "B",
+        "issue_ref": "NEW",
+        "location": "Section 5.1 intro (template line 184)",
+        "quote": "The median 5x-touch rate across the 7 windows, 5.83%, is the anchor every probability chain starts from.",
+        "problem": "The rewritten sentence is false for 2 of 12 chains, and it contradicts Section 1 ('anchors range from 5.8% to 9.5%') and 7.4 (TWI and ERO anchored on cap-bucketed cells). ERO's reconciled chain starts from a 9.5% cond_obs cell and TWI's from the 8.4% $150M-$1B bucket mean. The other 10 start from 5.83% or a rounded ~6.0%.",
+        "evidence": "05_calibration/runs/resolve_A.json / resolve_B.json probability_chain: ERO 'starts from a feature-matched anchor: 9.5%, my re-cut of 05_calibration/cond_obs.pkl for cap $1-5B...'; TWI '8.4% ($150M-$1B bucket mean, base_rates.json; task anchor ~6%...)'; ANGX/CRON/MBUU/OMDA 5.83%, KLIC 5.8%, LEGN/PHAT/GCO/CAL/EVER 6.0%. The TWI memo (report line 581) also says 'resolve uses TWI's narrower $150M-$1B sub-bucket mean of 8.4%'.",
+        "fix": "The median 5x-touch rate across the 7 windows, 5.83% (rounded to ~6% in several chains), is the anchor that 10 of the 12 reconciled probability chains start from. ERO (9.5%, a cap $1-5B cond_obs.pkl cell) and TWI (8.4%, the $150M-$1B bucket mean) start from narrower cells.",
+        "fix_location": "template",
+        "severity": "minor"
+      },
+      {
+        "part": "B",
+        "issue_ref": "44",
+        "location": "Section 7.4, 'Start market cap is approximated' bullet (template line 348)",
+        "quote": "The effect is direct for TWI, MBUU, CAL and ERO, whose anchors are cap-bucketed cells.",
+        "problem": "This is inaccurate for MBUU and CAL. Their anchors are the 5.83% / 6.0% base-rate medians. The cap-bucketed cells enter only through their uplift multipliers (MBUU x1.3 from the cap $300M-1B cell; CAL x2.3 from the cap $300M-1B cohort). Only TWI (8.4%) and ERO (9.5%) anchor on cap-bucketed cells.",
+        "evidence": "resolve_B.json MBUU chain: '5.83% (base_rates.json median, $150M-5B) -> x1.3 (MBUU feature cell 11.0% vs 6.76%...)'; CAL chain: 'anchor 6.0% ... x2.3 for the CAL-like deep-drawdown cohort (cond_obs touch5 20.7% vs 9.0%)'",
+        "fix": "The effect is direct for TWI and ERO, whose anchors are cap-bucketed cells, and for MBUU and CAL, whose x1.3 and x2.3 uplifts come from cap-bucketed cond_obs.pkl cells.",
+        "fix_location": "template",
+        "severity": "minor"
+      },
+      {
+        "part": "B",
+        "issue_ref": "45",
+        "location": "Section 7.4, 'Web-search budget exhausted' bullet",
+        "quote": "4 of 12 red-team files relied on SEC, IBKR and yfinance only: CRON, ERO and KLIC fully, PHAT partly.",
+        "problem": "This is false for CRON and KLIC. Both ran no new web searches, but both used WebFetch on the primary URLs the bull cited. KLIC fetched the Q4 FY26 call transcript. CRON fetched the Q3 call transcript, the Israeli preliminary anti-dumping decision PDF, a Jerusalem Post article and Federal Register 2026-08176. So the next sub-bullet, 'In those files, post-earnings news, call transcripts and some regulatory status were not checked', is also wrong for CRON and KLIC. Only ERO cites SEC sources alone.",
+        "evidence": "03_redteam/CRON_bear.md l.14-19 ('no new web searches ... Instead I re-verified ... by fetching the primary URLs it cited: the Israeli preliminary decision PDF ... the EarningsWhispers Q3-26 transcript; Federal Register 2026-08176') and sources l.406-409; 03_redteam/KLIC_bear.md l.15 and l.444 (EarningsWhispers transcript 'via WebFetch'); 03_redteam/ERO_bear.md sources are all sec.gov.",
+        "fix": "Replace with: '4 of 12 red-team files ran no new web searches: CRON, ERO and KLIC none, PHAT partly. ERO relied on SEC, IBKR and yfinance only. CRON and KLIC still fetched the URLs the bull had cited (the call transcripts, and for CRON the Israeli duty decision and a Federal Register notice).' Change the later sub-bullet to: 'In those files, news not already cited by the bull was not checked, nor (except for CRON and KLIC) call transcripts and some regulatory status.'",
+        "fix_location": "template",
+        "severity": "minor"
+      },
+      {
+        "part": "B",
+        "issue_ref": "59",
+        "location": "Section 7.4, 'Prices are single IBKR prints' bullet",
+        "quote": "The reconciliation used the close (~20:59 UTC), except KLIC (after-hours, 22:58 UTC: $60.16 vs a $58.95 close).",
+        "problem": "$58.95 is IBKR's 'prior close' field, which is the 2026-12-08 close, not the 2026-12-09 close. The same judge file gives the 2026-12-09 regular-session close as $59.28 (yfinance). The fact-check wrote 'prior close'; the rewrite dropped 'prior', so the sentence now misstates KLIC's close on the pricing date. IBKR's prior-close field reads the same way elsewhere: UCTT's skeptic file shows IBKR prior close $34.17 against an official 12-09 close of $35.64.",
+        "evidence": "07_report/resolve_KLIC.md l.6 ('prior close $58.95') and l.7 ('yfinance shows a 2026-12-09 regular-session close of $59.28, 1.5% below P0'); 06_search/skeptic_UCTT.md l.19",
+        "fix": "The reconciliation used the close (~20:59 UTC), except KLIC (after-hours, 22:58 UTC: $60.16 vs a $59.28 regular-session close on 2026-12-09, per yfinance).",
+        "fix_location": "template",
+        "severity": "minor"
+      },
+      {
+        "part": "B",
+        "issue_ref": "43",
+        "location": "Section 7.4, 'Base-rate biases run both ways' bullet (template line 343)",
+        "quote": "and the anchor universe includes banks, insurers and REITs that the screen excluded (7.84% vs 5.83% without them).",
+        "problem": "The parenthetical reads as if 5.83% were the rate without the excluded financials. It is the reverse: removing them raises the 7-window median from 5.83% to 7.84%, as 5.1 says correctly. As written, 7.4 inverts which figure is which.",
+        "evidence": "Re-ran 07_report/models/factcheck/D/base_rates_exfin.py: 'median all 0.0583 median ex-structural-exclusions 0.0784'; Section 5.1: 'Without them the 7-window median is 7.84% rather than 5.83%.'",
+        "fix": "and the anchor universe includes banks, insurers and REITs that the screen excluded (without them the 7-window median is 7.84%, not 5.83%).",
+        "fix_location": "template",
+        "severity": "minor"
+      },
+      {
+        "part": "B",
+        "issue_ref": "36",
+        "location": "Section 3 resolution table, Evidence (abridged) column: PHAT GTN, CAL exit multiple and ANGX net cash rows",
+        "quote": "| PHAT | Q3-26 revenue quality: the gross-to-net (GTN) discount | split | Q2-26 10-Q: H1 accruals were $166.666M. Q3-26 10-Q: 9M accruals were $267.092M. So Q3 GTN = 100.426/(84.722+100.426) = 54.2%, and the arithmetic is correct. | yes |",
+        "problem": "The 3-sentence / 450-character cap did not fix three of the seven rows that issue 36 named. Each still drops the half of the evidence that explains a split ruling. PHAT GTN shows only the bear's arithmetic, not that 55-59% is FY guidance and the 9M GTN of 55.1% is inside it. CAL exit multiple ends at 'The bull wins on the base...' and drops 'The bear wins on the bull-scenario cap'. ANGX net cash ends in '...' before 'Resolved ~+$220M, closer to bear.' These rows still read as one-sided wins.",
+        "evidence": "resolve_B.json PHAT resolutions (GTN) evidence sentence 4: 'However, the Q3 Ex-99.1 labels the 55-59% range FY 2026 Guidance, and the 9M-26 GTN of 55.1% is inside it.'; resolve_B.json CAL exit-multiple evidence sentence 4: 'The bear wins on the bull-scenario cap: 7% margins never drew more than 7.5x at a quarter-end.'; resolve_A.json ANGX net-cash evidence last sentence: 'Resolved ~+$220M, closer to bear.'",
+        "fix": "In build_final_report.py, add an evidence override next to RULING_NOTE, used before first_sentences: EVIDENCE_NOTE = {('PHAT','Q3-26 revenue quality'): \"Q3 GTN = 100.426/(84.722+100.426) = 54.2% (10-Q accruals: H1 $166.666M, 9M $267.092M), so the bear's arithmetic is correct. However, the Q3 Ex-99.1 labels the 55-59% range 'FY 2026 Guidance', and the 9M-26 GTN of 55.1% is inside it.\", ('CAL','Exit multiple'): \"yfinance quarter-end closes x XBRL diluted WASO + XBRL debt - cash: 2022-25 4.4-7.5x; 10.4-11.6x in 2014-15, 10.5-11.7x in 2018 and 10.9x at 2020-02-01, all at 3.6-5.2% margins. The bull wins on the base: 6.5x at 3.5% margin is conservative. The bear wins on the bull-scenario cap: 7% margins never drew more than 7.5x at a quarter-end.\", ('ANGX','FY31 net cash'): \"9M-26 OCF +$29.12M includes deferred revenue +$31.96M and accrued royalties +$29.41M; TTM FCF ~-$13.4M (10-Q). Bull's $514M needs a 12% margin and a perpetual deferred-revenue build. Bear's FY31 FCF ($53.8M) is below its own EBIT ($62.7M). Resolved ~+$220M, closer to bear.\"}",
+        "fix_location": "builder",
+        "severity": "minor"
+      },
+      {
+        "part": "B",
+        "issue_ref": "48",
+        "location": "Section 7.1, 'Agent models' paragraph",
+        "quote": "Agent files that cite `/tmp/claude-0/s/834364320345/scratchpad/<path>` refer to `07_report/models/<path>`. Fetched filing text and price CSVs were not kept; they can be re-fetched from EDGAR and IBKR.",
+        "problem": "The mapping does not hold for 4 of the 51 scratch paths cited in workspace .md files. GCO/bridge_final.txt is GCO_bull.md's only cited scratch calculation, so GCO's bull model is not in 07_report/models/ (GCO/ holds only bear/ and judge/). Three intermediate pickles are also missing: search/cond_base.pkl, search/insider/cond_br.pkl and search/ql/cond_df2.pkl. The exclusion note covers only filing text and price CSVs.",
+        "evidence": "Checked all /tmp/claude-0/s/834364320345/scratchpad/... paths in *.md under the workspace against 07_report/models/; missing: GCO/bridge_final.txt (02_dossiers/GCO_bull.md l.260), search/cond_base.pkl (06_search/skeptic_INOD.md l.96), search/insider/cond_br.pkl (06_search/insider_founder.md l.220), search/ql/cond_df2.pkl (06_search/skeptic_UCTT.md l.169).",
+        "fix": "Agent files that cite `/tmp/claude-0/s/834364320345/scratchpad/<path>` refer to `07_report/models/<path>`. Fetched filing text and price CSVs were not kept; they can be re-fetched from EDGAR and IBKR. Four other cited scratch outputs were also not kept: GCO/bridge_final.txt (the GCO bull's bridge output) and three intermediate pickles that can be regenerated from px_monthly.pkl (search/cond_base.pkl, search/insider/cond_br.pkl, search/ql/cond_df2.pkl).",
+        "fix_location": "template",
+        "severity": "minor"
+      }
+    ]
+  },
+  "workflowProgress": [
+    {
+      "type": "workflow_phase",
+      "index": 1,
+      "title": "Verify"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 1,
+      "label": "verify:0-31",
+      "phaseIndex": 1,
+      "phaseTitle": "Verify",
+      "agentId": "aa9dc93ef9956ce13",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796865329703,
+      "queuedAt": 1796865329699,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "I checked all 32 assigned issues (0-31) against the rebuilt…",
+      "promptPreview": "You are verifying corrections to a research report. Workspace: /home/user/git_day_2/10x_research_run. The report is /home/user/git_day_2/10x_research_run/04_final_report.md, generated by /home/user/git_day_2/10x_research_run/07_report/build_final_report.py from /home/user/git_day_2/10x_research_run/07_report/narrative_template.md and data files; Section 2 memos come from /home/user/git_day_2/10x_r…",
+      "promptFramed": true,
+      "lastProgressAt": 1796865680198,
+      "tokens": 231600,
+      "toolCalls": 50,
+      "durationMs": 350494,
+      "resultPreview": "{\"checked\":32,\"problems\":[{\"issue_ref\":\"19\",\"location\":\"Section 0, 'Why the screen's upside did not hold up', bucket 'A 5x needs a market cap or multiple at or beyond anything the company has achieved', CAL bullet (report line 62; narrative_template.md line 62)\",\"quote\":\"CAL: 5x equals its all-time high ($44.51, Aug-2024); at a record-level 7.5-8x multiple it needs $208-222M of EBIT vs TTM adjuste…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 2,
+      "label": "verify:32-64",
+      "phaseIndex": 1,
+      "phaseTitle": "Verify",
+      "agentId": "a3cd3582213217b57",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796865329703,
+      "queuedAt": 1796865329699,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "I checked issues 32-64 against the rebuilt report, the buil…",
+      "promptPreview": "You are verifying corrections to a research report. Workspace: /home/user/git_day_2/10x_research_run. The report is /home/user/git_day_2/10x_research_run/04_final_report.md, generated by /home/user/git_day_2/10x_research_run/07_report/build_final_report.py from /home/user/git_day_2/10x_research_run/07_report/narrative_template.md and data files; Section 2 memos come from /home/user/git_day_2/10x_r…",
+      "promptFramed": true,
+      "lastProgressAt": 1796865787315,
+      "tokens": 255034,
+      "toolCalls": 57,
+      "durationMs": 456898,
+      "resultPreview": "{\"checked\":33,\"problems\":[{\"issue_ref\":\"NEW\",\"location\":\"Section 5.1 intro (template line 184)\",\"quote\":\"The median 5x-touch rate across the 7 windows, 5.83%, is the anchor every probability chain starts from.\",\"problem\":\"The rewritten sentence is false for 2 of 12 chains, and it contradicts Section 1 ('anchors range from 5.8% to 9.5%') and 7.4 (TWI and ERO anchored on cap-bucketed cells). ERO's r…"
+    }
+  ],
+  "totalTokens": 486634,
+  "totalToolCalls": 107
+}

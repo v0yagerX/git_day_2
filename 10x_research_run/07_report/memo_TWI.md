@@ -50,7 +50,7 @@
 
 #### Three falsifiable kill criteria
 
-These are the red-team's three criteria, endorsed in resolve s.5, with one timing fix. The red-team tested net debt at 2027-03-31, which would likely trip on Q1 seasonality alone (continuing Q1 OCF was -$32.5M in Q1-25 and -$40.5M in Q1-26; `TWI_bull.md` s.2), so I moved it to the Sep-27 quarter. Any one trip removes TWI from the watchlist. The resolved base would itself likely trip K2 (FY27 EBITDA $65.2M) and K1 (FY27-end net debt $210M, my model run): only the bull path survives.
+These are the red-team's three criteria, endorsed in resolve s.5, with one timing fix. The red-team tested net debt at 2027-03-31, which would likely trip on Q1 seasonality alone (continuing Q1 OCF was -$32.5M in Q1-25 and -$40.5M in Q1-26; `TWI_bull.md` s.2), so I moved it to the Sep-27 quarter. Any trip confirms the Kill. The resolved base would itself likely trip K2 (FY27 EBITDA $65.2M) and K1 (FY27-end net debt $210M, my model run): only the bull path survives.
 
 | # | KPI (filing) | Kill threshold | Window |
 |---|---|---|---|

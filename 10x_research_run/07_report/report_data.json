@@ -470,6 +470,9 @@
   "AG_MEMOS": "5",
   "N_FACTCHECK": "4",
   "FC_ISSUES": "65",
+  "N_FCVERIFY": "2",
+  "FV_PROBLEMS": "10",
+  "FV_MAJOR": "1",
   "FC_CRIT": "0",
   "FC_MAJOR": "25",
   "FC_MINOR": "40"

@@ -71,3 +71,20 @@ Items without a specific note were applied as proposed. For template items, the 
 | 62 | minor | 4 / Appendix B | Applied: see item 32. |
 | 63 | minor | 6 | Applied as proposed (template). |
 | 64 | minor | 7.1 / screen_report.md §2 (Stage-1 cross-check) | Not fixed in s8_report.py. Section 7.1 now states that the screen_report exclusion counts overlap and do not sum to the 1,420 removed. |
+
+## Verification round (`tenx-factcheck-verify`, 2 agents)
+
+A second pass checked that each correction above landed in the rebuilt report and looked for new errors. It confirmed 56 of the 65 corrections as correct. It reported 10 remaining problems (1 major): 9 on the other corrections and 1 new error. All are fixed in this version:
+
+| Ref | Problem | Fix |
+|---|---|---|
+| 19 (major) | The rewritten CAL line called 7.5-8x a "record-level" multiple; CAL traded at 10-12x in 2014-18. | The record is the EBIT ($214.3M, FY22); the line now gives both routes ($208-222M at 7.5-8x or $151-167M at 10-11x). |
+| 5 | Section 0 paraphrased the MBUU memo's "a coin flip at best" as "about a coin flip". | Quoted exactly, with the 52.6% empirical-cell figure. |
+| 24 | The TWI memo still said "removes TWI from the watchlist". | Now reads "Any trip confirms the Kill". |
+| NEW | 5.1 said every chain starts from 5.83%; ERO (9.5%) and TWI (8.4%) do not. | Corrected to 10 of 12, with the two exceptions named. |
+| 44 | 7.4 said MBUU's and CAL's anchors are cap-bucketed. | Only their uplift multipliers are; wording fixed. |
+| 45 | 7.4 said CRON and KLIC red-teams used SEC/IBKR/yfinance only. | Both fetched the bull's cited URLs (transcripts; for CRON, the Israeli duty decision); wording fixed. |
+| 59 | KLIC's "$58.95 close" was IBKR's prior-day close. | Uses the 2026-12-09 regular-session close of $59.28 (yfinance, as in resolve_KLIC.md). |
+| 43 | 7.4's "(7.84% vs 5.83% without them)" read inverted. | Reworded. |
+| 36 | Three split rulings still dropped one side of the evidence. | Split and unresolved rulings now show the full evidence when short, otherwise the first 2 and last 2 sentences. |
+| 48 | Four cited scratch outputs had not been copied. | Copied into `07_report/models/` and named in 7.1. |

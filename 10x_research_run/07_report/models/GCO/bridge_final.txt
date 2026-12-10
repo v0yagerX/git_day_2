@@ -1,0 +1,7 @@
+Bear Y3: rev 2257 | OM 0.5% EBIT 11.3 EBITDA 63.3 | int 5 tax 1.8 | NI 4.5 FCF 11.5 (0.5%) | sh 10.66M | EPS 0.42 | EV 190 netcash 20 eq 210 | px 19.69 | 0.73x | P/E 46.4
+Bear Y5: rev 2190 | OM 0.0% EBIT 0.0 EBITDA 52.0 | int 5 tax 0.0 | NI -5.0 FCF 2.0 (0.1%) | sh 10.55M | EPS -0.47 | EV 156 netcash 0 eq 156 | px 14.78 | 0.55x | P/E nan
+Base Y3: rev 2434 | OM 2.5% EBIT 60.8 EBITDA 115.8 | int 3 tax 16.2 | NI 41.6 FCF 36.6 (1.5%) | sh 9.88M | EPS 4.22 | EV 405 netcash 60 eq 465 | px 47.13 | 1.75x | P/E 11.2
+Base Y5: rev 2482 | OM 3.0% EBIT 74.5 EBITDA 129.5 | int 3 tax 20.0 | NI 51.5 FCF 46.5 (1.9%) | sh 9.29M | EPS 5.54 | EV 453 netcash 60 eq 513 | px 55.23 | 2.05x | P/E 10.0
+Bull Y3: rev 2619 | OM 5.5% EBIT 144.0 EBITDA 204.0 | int 2 tax 38.3 | NI 103.7 FCF 93.7 (3.6%) | sh 8.99M | EPS 11.54 | EV 1020 netcash 100 eq 1120 | px 124.64 | 4.62x | P/E 10.8
+Bull Y5: rev 2805 | OM 7.0% EBIT 196.4 EBITDA 256.4 | int 2 tax 52.5 | NI 141.9 FCF 131.9 (4.7%) | sh 7.94M | EPS 17.87 | EV 1282 netcash 100 eq 1382 | px 174.02 | 6.45x | P/E 9.7
+EV Y5 multiple 1.833

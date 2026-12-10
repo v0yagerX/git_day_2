@@ -59,7 +59,7 @@ The bar is 50%.
 - **A 5x needs a market cap or multiple at or beyond anything the company has achieved:**
   - MBUU: 5x ($103.30) is above its $93 all-time high (~$2.13B fully diluted equity vs a ~$1.95B peak cap) and needs at least 7x on near-record EBITDA, a multiple never paid on $250M or more of EBITDA;
   - TWI: above every prior peak market cap;
-  - CAL: 5x equals its all-time high ($44.51, Aug-2024); at a record-level 7.5-8x multiple it needs $208-222M of EBIT vs TTM adjusted $62.8M;
+  - CAL: 5x equals its all-time high ($44.51, Aug-2024) and needs $208-222M of EBIT at 7.5-8x (at or above the FY22 record of $214.3M), or $151-167M at a 2014-18-style 10-11x, vs TTM adjusted $62.8M;
   - GCO: 1.36x its post-Lids peak market cap (about $1.08B, Nov-2021);
   - OMDA: 2.3x its all-time-high close.
 - **Dilution or claims ahead of the common stock:**
@@ -78,7 +78,7 @@ The bar is 50%.
 In no case did the checks uncover a credible path to 5x. The reconciliation did find the red-team too harsh in places: it raised {{N_P5_RAISED}} of {{N_DEEP}} red-team P5_touch values and {{N_BASE_RAISED}} of {{N_DEEP}} red-team base cases. MBUU's ~1.9x probability-weighted outcome is a value case. None of this approaches the mandate. Section 3 lists each disputed point with the ruling and the evidence.
 
 **If you want to act on this research, the bar has to change.** These are options, not recommendations.
-- *A lower multiple.* No P(2x) was estimated in this run. Only {{BASE_GE2_NAMES}} has a reconciled base case of 2x or more. Its memo gives a rough, uncalibrated P(ending at 2x or more) of 35-40% and calls a 2x touch about a coin flip, so MBUU might clear a ">50% chance of touching 2x" bar. A 2x bar would need its own estimation pass across the list.
+- *A lower multiple.* No P(2x) was estimated in this run. Only {{BASE_GE2_NAMES}} has a reconciled base case of 2x or more. Its memo gives a rough, uncalibrated P(ending at 2x or more) of 35-40% and calls a 2x touch "a coin flip at best" (its empirical cell touched 2x 52.6% of the time, before any survivorship correction). So MBUU is the only name that might clear a ">50% chance of touching 2x" bar, and it is not clear that it would. A 2x bar would need its own estimation pass across the list.
 - *A basket instead of a single name.*
   - With independent names each at the list's average probability ({{P5_MEAN}}), you would need about {{N_BASKET}} names for a 50% chance that at least one touches 5x.
   - Real names are correlated, so you would need more.
@@ -181,7 +181,7 @@ Appendix B lists the lens-level rejects ({{LENSREJ_SUMMARY}}).
 ## 5. Calibration evidence: why >50% is out of reach
 
 ### 5.1 Outside-view base rates (`05_calibration/base_rates.py`)
-These are Yahoo monthly adjusted closes for the {{N_PRICED}} names (of 3,285) listed today at $150M-$10B that have price history. Each window is restricted to names that started it at $150M-$5B. The median 5x-touch rate across the 7 windows, {{ANCHOR}}, is the anchor every probability chain starts from.
+These are Yahoo monthly adjusted closes for the {{N_PRICED}} names (of 3,285) listed today at $150M-$10B that have price history. Each window is restricted to names that started it at $150M-$5B. The median 5x-touch rate across the 7 windows, {{ANCHOR}} (rounded to ~6% in several chains), is the anchor that 10 of the 12 reconciled probability chains start from. ERO (9.5%, a cap $1-5B cell in `cond_obs.pkl`) and TWI (8.4%, the $150M-$1B bucket mean) start from narrower cells.
 
 **Biases run both ways.**
 - *Up:* survivorship. Only names still listed today are in the data.
@@ -301,7 +301,7 @@ The monthly price panel (`px_monthly.pkl`, downloaded 2026-12-09) and the per-ob
 - the fact-checkers' recomputations (`factcheck/`);
 - the search-sweep scripts (`search/`).
 
-Agent files that cite `/tmp/claude-0/s/834364320345/scratchpad/<path>` refer to `07_report/models/<path>`. Fetched filing text and price CSVs were not kept; they can be re-fetched from EDGAR and IBKR.
+Agent files that cite `/tmp/claude-0/s/834364320345/scratchpad/<path>` refer to `07_report/models/<path>`. This includes the GCO bull's bridge output (`GCO/bridge_final.txt`) and three intermediate search-sweep pickles. Fetched filing text and price CSVs were not kept; they can be re-fetched from EDGAR and IBKR.
 
 **Report (`07_report/`).**
 - `build_final_report.py`: this report.
@@ -316,7 +316,8 @@ Agent files that cite `/tmp/claude-0/s/834364320345/scratchpad/<path>` refer to 
 | `tenx-resolve` | Stage-4 reconciliation, 1 judge per name | {{AG_RESOLVE}} | `07_report/resolve_*.md`, `05_calibration/runs/resolve_*.json` |
 | `tenx-memos` | Section 2 memos for the 5 top-ranked names. A container restart interrupted the run; on resume, 4 memos came from cache and TWI's was re-run | {{AG_MEMOS}} | `07_report/memo_*.md`, `05_calibration/runs/memos.json` |
 | `tenx-skeptic-oneliners` | One-line rejection reasons for the {{N_SKEPTIC}} skeptic-screened candidates, taken from each skeptic file (no run JSON saved; count from the workflow journal) | 1 | `06_search/skeptic_oneliners.json` |
-| `tenx-factcheck` | Independent fact-check of the first full build (commit 327fb3b) against the source files: three section checkers plus one adversarial reader. Found {{FC_ISSUES}} issues ({{FC_CRIT}} critical, {{FC_MAJOR}} major, {{FC_MINOR}} minor). Accepted corrections were applied to the template, builder and memos, and the report was rebuilt on 2026-12-10. The fact-check was not repeated on the rebuilt version | {{N_FACTCHECK}} | `07_report/factcheck_*.md`, `05_calibration/runs/factcheck.json` |
+| `tenx-factcheck` | Independent fact-check of the first full build (commit 327fb3b) against the source files: three section checkers plus one adversarial reader. Found {{FC_ISSUES}} issues ({{FC_CRIT}} critical, {{FC_MAJOR}} major, {{FC_MINOR}} minor). Accepted corrections were applied to the template, builder and memos, and the report was rebuilt on 2026-12-10 (disposition of each item in `07_report/factcheck_disposition.md`) | {{N_FACTCHECK}} | `07_report/factcheck_*.md`, `05_calibration/runs/factcheck.json` |
+| `tenx-factcheck-verify` | Second pass on the rebuilt report: checked that each of the {{FC_ISSUES}} corrections landed and looked for new errors in the rewritten text. Found {{FV_PROBLEMS}} remaining problems ({{FV_MAJOR}} major), all fixed before this version. This version was not re-checked by agents | {{N_FCVERIFY}} | `05_calibration/runs/factcheck_verify.json` |
 
 All agents ran under the same rules:
 - **Zero memory for financial figures:** every figure is fetched by a tool and cited with its source and date, or marked UNVERIFIED and left out of the math.
@@ -340,17 +341,17 @@ Each run used at most 2 agents at a time per workflow, and at most 6 agents in f
   - Treat differences of 1-2 percentage points between names as noise.
 - **Base-rate biases run both ways** (5.1).
   - Survivorship pushes the historical rates up.
-  - Three effects push them down: names now above $10B are missing; a touch is measured on month-end closes (an any-time touch is 1.15-1.22x as likely under GBM); and the anchor universe includes banks, insurers and REITs that the screen excluded (7.84% vs 5.83% without them).
+  - Three effects push them down: names now above $10B are missing; a touch is measured on month-end closes (an any-time touch is 1.15-1.22x as likely under GBM); and the anchor universe includes banks, insurers and REITs that the screen excluded (without them the 7-window median is 7.84%, not 5.83%).
   - The net direction is uncertain. Even if every reconciled P5_touch were doubled, the maximum would be {{MAX_P5_FINAL_X2}}, so the conclusion does not depend on it.
   - The fact-check's recomputations are in `07_report/models/factcheck/D/`; I re-ran both and they reproduce.
 - **Start market cap is approximated** as today's market cap × (start price / today's price), which ignores share-count changes.
   - It shifts names between cap buckets, so it affects every base-rate anchor and therefore every single-name probability chain.
-  - The effect is direct for TWI, MBUU, CAL and ERO, whose anchors are cap-bucketed cells.
+  - The effect is direct for TWI and ERO, whose anchors are cap-bucketed cells, and for MBUU and CAL, whose x1.3 and x2.3 uplifts come from cap-bucketed `cond_obs.pkl` cells.
   - Heavy diluters are placed in a higher start-cap bucket than they really had.
 - **Web-search budget exhausted.** The shared web-search budget ran out mid-run.
-  - 4 of 12 red-team files relied on SEC, IBKR and yfinance only: CRON, ERO and KLIC fully, PHAT partly.
+  - 4 of 12 red-team files ran no new web searches: CRON, ERO and KLIC none, PHAT only partly. ERO relied on SEC, IBKR and yfinance only. CRON and KLIC still fetched the URLs the bull had cited: the call transcripts, and for CRON the Israeli duty decision and a Federal Register notice.
   - 9 of 16 skeptic screens did the same (AAOI, APPS, GLXY, INOD, MRAM, NNE, QVCG, UPST, URGN).
-  - In those files, post-earnings news, call transcripts and some regulatory status were not checked.
+  - In those files, news not already cited by the bull was not checked. Except in CRON and KLIC, call transcripts and some regulatory status were not checked either.
   - The reconciliation judges re-checked the decision-relevant points for the 12 deep-dived names.
 - **Stage-1 data quality.** Reconciliation found material XBRL-mapping errors in the Stage-1 data packs of 4 of 12 finalists:
   - ERO's debt;
@@ -371,7 +372,7 @@ Each run used at most 2 agents at a time per workflow, and at most 6 agents in f
 - **Rate limits.** IBKR allows about 30 requests a minute and SEC EDGAR is throttled, so agents made few calls. A usage limit interrupted 7 skeptic agents mid-run; all were re-run.
 - **Prices are single IBKR prints on 2026-12-09.**
   - Bull files used intraday prints.
-  - The reconciliation used the close (~20:59 UTC), except KLIC (after-hours, 22:58 UTC: $60.16 vs a $58.95 close).
+  - The reconciliation used the close (~20:59 UTC), except KLIC (after-hours, 22:58 UTC: $60.16 vs a $59.28 regular-session close on 2026-12-09, per yfinance).
   - Skeptic screens used a mix of intraday and after-hours prints.
   - All probabilities are relative to those prices.
 

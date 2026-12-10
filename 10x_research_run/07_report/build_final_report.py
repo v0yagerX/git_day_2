@@ -245,11 +245,25 @@ mu_doob = math.log(2.5) / T5  # e^(mu T)/5 = 0.5
 rz = ["| Ticker | Disputed issue | Ruling | Evidence (abridged) | Independently re-checked by the judge? |", "|---|---|---|---|---|"]
 # The resolve JSON for OMDA's margin row says 'split' but the judge's own md table (resolve_OMDA.md, row 4) rules
 # "bear on the facts"; the resolved margin sits between the two sides, closer to the bear (fact-check C, item 37).
+def abridge_evidence(ev, winner):
+    """Bull/bear wins: first 3 sentences. Split/unresolved rulings: keep both sides, so show the whole evidence when
+    short, else the first 2 and last 2 sentences (the judge's resolution is usually last; fact-check C items 35-36)."""
+    if winner in ("bull", "bear"):
+        return first_sentences(ev, 3, 450)
+    ev = re.sub(r"\s+", " ", (ev or "").strip())
+    if len(ev) <= 750:
+        return ev
+    parts = re.split(r"(?<=[.!?])" + _ABBR + r"\s+(?=[A-Z$(])", ev)
+    if len(parts) <= 4:
+        return first_sentences(ev, 4, 750)
+    return first_sentences(" ".join(parts[:2]), 2, 380) + " [...] " + first_sentences(" ".join(parts[-2:]), 2, 380)
+
+
 RULING_NOTE = {("OMDA", "Margin path"): "bear (facts); margin split, closer to bear"}
 for x in table:
     for r in resolved.get(x["ticker"], {}).get("resolutions", []):
         ruling = next((v for (t, pre), v in RULING_NOTE.items() if t == x["ticker"] and r["issue"].startswith(pre)), r["winner"])
-        rz.append(f"| {x['ticker']} | {first_sentences(r['issue'], 1, 160)} | {ruling} | {first_sentences(r['evidence'], 3, 450).replace('|', '/')} | {'yes' if r.get('independently_verified') else 'no'} |")
+        rz.append(f"| {x['ticker']} | {first_sentences(r['issue'], 1, 160)} | {ruling} | {abridge_evidence(r['evidence'], r['winner']).replace('|', '/')} | {'yes' if r.get('independently_verified') else 'no'} |")
 RESOLVE = "\n".join(rz) if len(rz) > 2 else "_Reconciliation outputs not available._"
 
 P0_TIMING = re.compile(r"stale P0|P0 stale|P0 drift|P0s were intraday|used P0 \$|P0 of \$", re.I)
@@ -279,6 +293,8 @@ ceil = [c["bull_ceiling_5y"]["value"] for c in J("01_screen/shortlist.json")["ca
 fc = wf_json("05_calibration/runs/factcheck.json") or {}
 fc_issues = (wf_result("05_calibration/runs/factcheck.json") or {}).get("issues", [])
 fc_sev = {s: sum(1 for i in fc_issues if i.get("severity") == s) for s in ("critical", "major", "minor")}
+fv = wf_json("05_calibration/runs/factcheck_verify.json") or {}
+fv_problems = (wf_result("05_calibration/runs/factcheck_verify.json") or {}).get("problems", [])
 
 tokens = {
     "EXEC_TABLE": EXEC, "PROB_TABLE": PROBS, "SEARCH_TABLE": SEARCH, "LENS_REJECTS": LENSREJ, "GRAVEYARD": GRAVE,
@@ -329,6 +345,8 @@ tokens = {
     "AG_R1": str(agent_count(RUNS["R1"])), "AG_R1B": str(agent_count(RUNS["R1b"])), "AG_SWEEP": str(agent_count(SWEEP)),
     "AG_RESOLVE": str(agent_count(*RESOLVE_RUNS)), "AG_MEMOS": str(agent_count("05_calibration/runs/memos.json")),
     "N_FACTCHECK": str(fc.get("agentCount", 0)), "FC_ISSUES": str(len(fc_issues)),
+    "N_FCVERIFY": str(fv.get("agentCount", 0)), "FV_PROBLEMS": str(len(fv_problems)),
+    "FV_MAJOR": str(sum(1 for x in fv_problems if x.get("severity") == "major")),
     "FC_CRIT": str(fc_sev["critical"]), "FC_MAJOR": str(fc_sev["major"]), "FC_MINOR": str(fc_sev["minor"]),
 }
 tpl = (ROOT / "07_report/narrative_template.md").read_text()
