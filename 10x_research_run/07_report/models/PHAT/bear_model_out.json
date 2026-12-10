@@ -1,0 +1,274 @@
+{
+ "bullbase": {
+  "label": "bull-base replica (approx)",
+  "years": {
+   "2027": {
+    "rev": 470,
+    "ebitda_cash": 116.3,
+    "ebitda_gaap": 91.3,
+    "rif": 37.6,
+    "trueup": 0,
+    "fcf_eq": 55.2,
+    "cash_end": 235.8,
+    "rif_paid_cum": 82.0,
+    "shares": 91.83
+   },
+   "2028": {
+    "rev": 575,
+    "ebitda_cash": 179.2,
+    "ebitda_gaap": 154.2,
+    "rif": 46.0,
+    "trueup": 147.0,
+    "fcf_eq": 110.9,
+    "cash_end": 147.2,
+    "rif_paid_cum": 275,
+    "shares": 94.59
+   },
+   "2029": {
+    "rev": 660,
+    "ebitda_cash": 231.4,
+    "ebitda_gaap": 206.4,
+    "rif": 52.8,
+    "trueup": 0,
+    "fcf_eq": 167.0,
+    "cash_end": 188.2,
+    "rif_paid_cum": 327.8,
+    "shares": 97.43
+   },
+   "2030": {
+    "rev": 715,
+    "ebitda_cash": 264.9,
+    "ebitda_gaap": 239.9,
+    "rif": 57.2,
+    "trueup": 0,
+    "fcf_eq": 198.2,
+    "cash_end": 386.4,
+    "rif_paid_cum": 385.0,
+    "shares": 100.35
+   },
+   "2031": {
+    "rev": 770,
+    "ebitda_cash": 308.3,
+    "ebitda_gaap": 283.3,
+    "rif": 61.6,
+    "trueup": 0,
+    "fcf_eq": 242.1,
+    "cash_end": 628.5,
+    "rif_paid_cum": 446.6,
+    "shares": 103.36
+   }
+  },
+  "y3_equity": 598.0,
+  "y3_price": 6.14,
+  "y3_mult_P0": 1.19,
+  "y5_equity": 833.0,
+  "y5_price": 8.06,
+  "y5_mult_P0": 1.56,
+  "y3_equity_at_peer_multiple": 895.0,
+  "min_cash_2028_end": 147.2
+ },
+ "corr": {
+  "label": "red-team corrected base",
+  "years": {
+   "2027": {
+    "rev": 450,
+    "ebitda_cash": 91.0,
+    "ebitda_gaap": 66.0,
+    "rif": 38.2,
+    "trueup": 0,
+    "fcf_eq": 31.5,
+    "cash_end": 211.6,
+    "rif_paid_cum": 83.2,
+    "shares": 93.17
+   },
+   "2028": {
+    "rev": 540,
+    "ebitda_cash": 116.2,
+    "ebitda_gaap": 91.2,
+    "rif": 45.9,
+    "trueup": 145.9,
+    "fcf_eq": 51.0,
+    "cash_end": 64.2,
+    "rif_paid_cum": 275,
+    "shares": 97.36
+   },
+   "2029": {
+    "rev": 610,
+    "ebitda_cash": 150.8,
+    "ebitda_gaap": 125.8,
+    "rif": 51.9,
+    "trueup": 0,
+    "fcf_eq": 89.2,
+    "cash_end": 27.4,
+    "rif_paid_cum": 326.9,
+    "shares": 101.75
+   },
+   "2030": {
+    "rev": 655,
+    "ebitda_cash": 170.9,
+    "ebitda_gaap": 145.9,
+    "rif": 55.7,
+    "trueup": 0,
+    "fcf_eq": 105.4,
+    "cash_end": 132.7,
+    "rif_paid_cum": 382.5,
+    "shares": 106.32
+   },
+   "2031": {
+    "rev": 690,
+    "ebitda_cash": 188.2,
+    "ebitda_gaap": 163.2,
+    "rif": 58.7,
+    "trueup": 0,
+    "fcf_eq": 123.0,
+    "cash_end": 255.8,
+    "rif_paid_cum": 441.2,
+    "shares": 111.11
+   }
+  },
+  "y3_equity": 212.0,
+  "y3_price": 2.08,
+  "y3_mult_P0": 0.4,
+  "y5_equity": 335.0,
+  "y5_price": 3.02,
+  "y5_mult_P0": 0.58,
+  "y3_equity_at_peer_multiple": null,
+  "min_cash_2028_end": 64.2
+ },
+ "corr_h": {
+  "label": "corrected base, 25% haircut on cash (BD spend at avg small-cap BD returns)",
+  "years": {
+   "2027": {
+    "rev": 450,
+    "ebitda_cash": 91.0,
+    "ebitda_gaap": 66.0,
+    "rif": 38.2,
+    "trueup": 0,
+    "fcf_eq": 31.5,
+    "cash_end": 211.6,
+    "rif_paid_cum": 83.2,
+    "shares": 93.17
+   },
+   "2028": {
+    "rev": 540,
+    "ebitda_cash": 116.2,
+    "ebitda_gaap": 91.2,
+    "rif": 45.9,
+    "trueup": 145.9,
+    "fcf_eq": 51.0,
+    "cash_end": 64.2,
+    "rif_paid_cum": 275,
+    "shares": 97.36
+   },
+   "2029": {
+    "rev": 610,
+    "ebitda_cash": 150.8,
+    "ebitda_gaap": 125.8,
+    "rif": 51.9,
+    "trueup": 0,
+    "fcf_eq": 89.2,
+    "cash_end": 27.4,
+    "rif_paid_cum": 326.9,
+    "shares": 101.75
+   },
+   "2030": {
+    "rev": 655,
+    "ebitda_cash": 170.9,
+    "ebitda_gaap": 145.9,
+    "rif": 55.7,
+    "trueup": 0,
+    "fcf_eq": 105.4,
+    "cash_end": 132.7,
+    "rif_paid_cum": 382.5,
+    "shares": 106.32
+   },
+   "2031": {
+    "rev": 690,
+    "ebitda_cash": 188.2,
+    "ebitda_gaap": 163.2,
+    "rif": 58.7,
+    "trueup": 0,
+    "fcf_eq": 123.0,
+    "cash_end": 255.8,
+    "rif_paid_cum": 441.2,
+    "shares": 111.11
+   }
+  },
+  "y3_equity": 212.0,
+  "y3_price": 2.08,
+  "y3_mult_P0": 0.4,
+  "y5_equity": 271.0,
+  "y5_price": 2.44,
+  "y5_mult_P0": 0.47,
+  "y3_equity_at_peer_multiple": null,
+  "min_cash_2028_end": 64.2
+ },
+ "rbull": {
+  "label": "red-team bull (win + PRN NERD)",
+  "years": {
+   "2027": {
+    "rev": 500,
+    "ebitda_cash": 132.5,
+    "ebitda_gaap": 107.5,
+    "rif": 42.5,
+    "trueup": 0,
+    "fcf_eq": 64.2,
+    "cash_end": 244.3,
+    "rif_paid_cum": 87.4,
+    "shares": 92.28
+   },
+   "2028": {
+    "rev": 650,
+    "ebitda_cash": 195.2,
+    "ebitda_gaap": 170.2,
+    "rif": 55.3,
+    "trueup": 132.3,
+    "fcf_eq": 114.9,
+    "cash_end": 174.3,
+    "rif_paid_cum": 275,
+    "shares": 95.51
+   },
+   "2029": {
+    "rev": 800,
+    "ebitda_cash": 283.0,
+    "ebitda_gaap": 258.0,
+    "rif": 68.0,
+    "trueup": 0,
+    "fcf_eq": 198.5,
+    "cash_end": 246.8,
+    "rif_paid_cum": 343.0,
+    "shares": 98.85
+   },
+   "2030": {
+    "rev": 900,
+    "ebitda_cash": 316.5,
+    "ebitda_gaap": 291.5,
+    "rif": 76.5,
+    "trueup": 0,
+    "fcf_eq": 227.8,
+    "cash_end": 474.6,
+    "rif_paid_cum": 419.5,
+    "shares": 102.31
+   },
+   "2031": {
+    "rev": 980,
+    "ebitda_cash": 394.3,
+    "ebitda_gaap": 369.3,
+    "rif": 83.3,
+    "trueup": 0,
+    "fcf_eq": 303.9,
+    "cash_end": 778.5,
+    "rif_paid_cum": 502.8,
+    "shares": 105.89
+   }
+  },
+  "y3_equity": 817.0,
+  "y3_price": 8.26,
+  "y3_mult_P0": 1.6,
+  "y5_equity": 1126.0,
+  "y5_price": 10.63,
+  "y5_mult_P0": 2.05,
+  "y3_equity_at_peer_multiple": null,
+  "min_cash_2028_end": 174.3
+ }
+}

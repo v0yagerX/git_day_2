@@ -1,6 +1,6 @@
-### 4. PHAT - Phathom Pharmaceuticals, Inc. (watchlist research, does not meet the >50% bar)
+### 4. PHAT - Phathom Pharmaceuticals, Inc. (research memo: Kill, not on the watchlist; does not meet the >50% bar)
 
-**Watchlist research only, NOT a buy recommendation.** Verdict for the 5-10x mandate: **KILL**. Reconciled P5_touch is **3.3%**, about 15x below the >50% CIO bar. The resolved win-case base is **1.07x P0 at Year 5** (0.89x at Year 3), and the probability-weighted Year 5 is **~0.73x** (`07_report/resolve_PHAT.md`).
+**Research memo only (Kill; not on the watchlist), NOT a buy recommendation.** The reconciliation states this is not "Watchlist Only" (`resolve_PHAT.md`). Verdict for the 5-10x mandate: **KILL**. Reconciled P5_touch is **3.3%**, about 15x below the >50% CIO bar. The resolved win-case base is **1.07x P0 at Year 5** (0.89x at Year 3), and the probability-weighted Year 5 is **~0.73x** (`07_report/resolve_PHAT.md`).
 
 **P0 = $5.23:** IBKR `get_price_snapshot`, conid 389073036, SMART, REALTIME; last-trade ts 1796849994 = 2026-12-09 20:59:54 UTC; bid/ask $5.16/$5.27; prior close $5.10. I re-fetched it in this task (2026-12-10 ~00:25 UTC) and got the same print, so it matches resolve_PHAT.md. 5x = **$26.15**; 10x = **$52.30**. EV at P0 is ~$844M: fully diluted market cap $466.5M (89.2M shares, treasury-stock method) + term loan $175.0M + revenue-interest financing (RIF) $387.5M − cash $184.6M (10-Q Q3-26, via the resolve_PHAT.md header).
 

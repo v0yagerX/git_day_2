@@ -1,0 +1,620 @@
+{
+ "bear": {
+  "prob": 0.35,
+  "rows": [
+   {
+    "year": 2027,
+    "cu_kt": 53,
+    "cu_px": 4.5,
+    "au_koz": 55,
+    "rev": 666,
+    "opinc": 19,
+    "opm": 0.028,
+    "ebitda": 164,
+    "interest": 27,
+    "tax": 0,
+    "ni": -8,
+    "capex_ops": 200,
+    "furnas_capex": 35,
+    "fcf": -119,
+    "fcf_m": -0.179,
+    "fcf_ex_furnas": -84,
+    "net_debt_end": 419,
+    "shares": 106.56,
+    "eq_raise": 0
+   },
+   {
+    "year": 2028,
+    "cu_kt": 72,
+    "cu_px": 4.25,
+    "au_koz": 40,
+    "rev": 777,
+    "opinc": 82,
+    "opm": 0.105,
+    "ebitda": 265,
+    "interest": 35,
+    "tax": 8,
+    "ni": 39,
+    "capex_ops": 170,
+    "furnas_capex": 30,
+    "fcf": 1,
+    "fcf_m": 0.001,
+    "fcf_ex_furnas": 31,
+    "net_debt_end": 418,
+    "shares": 107.31,
+    "eq_raise": 0
+   },
+   {
+    "year": 2029,
+    "cu_kt": 74,
+    "cu_px": 4.25,
+    "au_koz": 40,
+    "rev": 795,
+    "opinc": 86,
+    "opm": 0.108,
+    "ebitda": 273,
+    "interest": 35,
+    "tax": 9,
+    "ni": 42,
+    "capex_ops": 170,
+    "furnas_capex": 20,
+    "fcf": 18,
+    "fcf_m": 0.023,
+    "fcf_ex_furnas": 38,
+    "net_debt_end": 400,
+    "shares": 108.06,
+    "eq_raise": 0
+   },
+   {
+    "year": 2030,
+    "cu_kt": 71,
+    "cu_px": 4.25,
+    "au_koz": 40,
+    "rev": 767,
+    "opinc": 72,
+    "opm": 0.094,
+    "ebitda": 253,
+    "interest": 34,
+    "tax": 6,
+    "ni": 32,
+    "capex_ops": 170,
+    "furnas_capex": 20,
+    "fcf": 2,
+    "fcf_m": 0.002,
+    "fcf_ex_furnas": 22,
+    "net_debt_end": 398,
+    "shares": 108.82,
+    "eq_raise": 0
+   },
+   {
+    "year": 2031,
+    "cu_kt": 69,
+    "cu_px": 4.25,
+    "au_koz": 40,
+    "rev": 749,
+    "opinc": 61,
+    "opm": 0.081,
+    "ebitda": 238,
+    "interest": 34,
+    "tax": 5,
+    "ni": 22,
+    "capex_ops": 170,
+    "furnas_capex": 20,
+    "fcf": -12,
+    "fcf_m": -0.015,
+    "fcf_ex_furnas": 8,
+    "net_debt_end": 410,
+    "shares": 109.58,
+    "eq_raise": 0
+   }
+  ],
+  "val": {
+   "2029": {
+    "exit_mult": 5.0,
+    "ev_ops": 1365,
+    "furnas": 100,
+    "net_debt": 400,
+    "equity": 970,
+    "shares": 108.06,
+    "price": 8.97,
+    "mult": 0.41,
+    "pe": 23.1,
+    "p_fcf_exF": 25.5
+   },
+   "2031": {
+    "exit_mult": 5.0,
+    "ev_ops": 1190,
+    "furnas": 115,
+    "net_debt": 410,
+    "equity": 800,
+    "shares": 109.58,
+    "price": 7.3,
+    "mult": 0.33,
+    "pe": 36.4,
+    "p_fcf_exF": 100.0
+   }
+  },
+  "assump": {
+   "prob": 0.35,
+   "cu_car": [
+    38,
+    42,
+    44,
+    44,
+    44
+   ],
+   "cu_tuc": [
+    15,
+    30,
+    30,
+    27,
+    25
+   ],
+   "cu_px": [
+    4.5,
+    4.25,
+    4.25,
+    4.25,
+    4.25
+   ],
+   "au_oz": [
+    55,
+    40,
+    40,
+    40,
+    40
+   ],
+   "au_px": [
+    3000,
+    3000,
+    3000,
+    3000,
+    3000
+   ],
+   "au_cash": 1700,
+   "cash_cost": [
+    2.6,
+    2.45,
+    2.45,
+    2.5,
+    2.55
+   ],
+   "da_lb": 0.9,
+   "capex": [
+    200,
+    170,
+    170,
+    170,
+    170
+   ],
+   "furnas": [
+    35,
+    30,
+    20,
+    20,
+    20
+   ],
+   "extra": [
+    50,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exit": 5.0,
+   "dil": 0.007
+  }
+ },
+ "base": {
+  "prob": 0.5,
+  "rows": [
+   {
+    "year": 2027,
+    "cu_kt": 72,
+    "cu_px": 5.45,
+    "au_koz": 65,
+    "rev": 1058,
+    "opinc": 228,
+    "opm": 0.215,
+    "ebitda": 411,
+    "interest": 27,
+    "tax": 34,
+    "ni": 167,
+    "capex_ops": 250,
+    "furnas_capex": 40,
+    "fcf": 39,
+    "fcf_m": 0.037,
+    "fcf_ex_furnas": 79,
+    "net_debt_end": 261,
+    "shares": 106.56,
+    "eq_raise": 0
+   },
+   {
+    "year": 2028,
+    "cu_kt": 83,
+    "cu_px": 5.75,
+    "au_koz": 50,
+    "rev": 1201,
+    "opinc": 343,
+    "opm": 0.286,
+    "ebitda": 548,
+    "interest": 24,
+    "tax": 54,
+    "ni": 265,
+    "capex_ops": 210,
+    "furnas_capex": 45,
+    "fcf": 194,
+    "fcf_m": 0.161,
+    "fcf_ex_furnas": 239,
+    "net_debt_end": 68,
+    "shares": 107.31,
+    "eq_raise": 0
+   },
+   {
+    "year": 2029,
+    "cu_kt": 83,
+    "cu_px": 5.85,
+    "au_koz": 50,
+    "rev": 1219,
+    "opinc": 361,
+    "opm": 0.296,
+    "ebitda": 566,
+    "interest": 12,
+    "tax": 59,
+    "ni": 290,
+    "capex_ops": 210,
+    "furnas_capex": 150,
+    "fcf": 114,
+    "fcf_m": 0.093,
+    "fcf_ex_furnas": 264,
+    "net_debt_end": -46,
+    "shares": 108.06,
+    "eq_raise": 0
+   },
+   {
+    "year": 2030,
+    "cu_kt": 80,
+    "cu_px": 5.85,
+    "au_koz": 50,
+    "rev": 1181,
+    "opinc": 338,
+    "opm": 0.286,
+    "ebitda": 537,
+    "interest": 12,
+    "tax": 55,
+    "ni": 271,
+    "capex_ops": 210,
+    "furnas_capex": 350,
+    "fcf": -111,
+    "fcf_m": -0.094,
+    "fcf_ex_furnas": 239,
+    "net_debt_end": -235,
+    "shares": 118.26,
+    "eq_raise": 300
+   },
+   {
+    "year": 2031,
+    "cu_kt": 76,
+    "cu_px": 5.85,
+    "au_koz": 50,
+    "rev": 1129,
+    "opinc": 311,
+    "opm": 0.275,
+    "ebitda": 501,
+    "interest": 12,
+    "tax": 51,
+    "ni": 248,
+    "capex_ops": 210,
+    "furnas_capex": 350,
+    "fcf": -142,
+    "fcf_m": -0.126,
+    "fcf_ex_furnas": 208,
+    "net_debt_end": -93,
+    "shares": 119.09,
+    "eq_raise": 0
+   }
+  ],
+  "val": {
+   "2029": {
+    "exit_mult": 5.5,
+    "ev_ops": 3113,
+    "furnas": 748,
+    "net_debt": -46,
+    "equity": 3812,
+    "shares": 108.06,
+    "price": 35.27,
+    "mult": 1.6,
+    "pe": 13.1,
+    "p_fcf_exF": 14.4
+   },
+   "2031": {
+    "exit_mult": 5.5,
+    "ev_ops": 2756,
+    "furnas": 1799,
+    "net_debt": -93,
+    "equity": 4552,
+    "shares": 119.09,
+    "price": 38.22,
+    "mult": 1.74,
+    "pe": 18.4,
+    "p_fcf_exF": 21.9
+   }
+  },
+  "assump": {
+   "prob": 0.5,
+   "cu_car": [
+    42,
+    47,
+    48,
+    48,
+    48
+   ],
+   "cu_tuc": [
+    30,
+    36,
+    35,
+    32,
+    28
+   ],
+   "cu_px": [
+    5.45,
+    5.75,
+    5.85,
+    5.85,
+    5.85
+   ],
+   "au_oz": [
+    65,
+    50,
+    50,
+    50,
+    50
+   ],
+   "au_px": [
+    3500,
+    3500,
+    3500,
+    3500,
+    3500
+   ],
+   "au_cash": 1900,
+   "cash_cost": [
+    2.8,
+    2.75,
+    2.75,
+    2.8,
+    2.85
+   ],
+   "da_lb": 0.9,
+   "capex": [
+    250,
+    210,
+    210,
+    210,
+    210
+   ],
+   "furnas": [
+    40,
+    45,
+    150,
+    350,
+    350
+   ],
+   "extra": [
+    25,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exit": 5.5,
+   "dil": 0.007
+  }
+ },
+ "bull": {
+  "prob": 0.15,
+  "rows": [
+   {
+    "year": 2027,
+    "cu_kt": 81,
+    "cu_px": 6.5,
+    "au_koz": 75,
+    "rev": 1448,
+    "opinc": 533,
+    "opm": 0.368,
+    "ebitda": 734,
+    "interest": 27,
+    "tax": 86,
+    "ni": 420,
+    "capex_ops": 260,
+    "furnas_capex": 45,
+    "fcf": 295,
+    "fcf_m": 0.204,
+    "fcf_ex_furnas": 340,
+    "net_debt_end": 5,
+    "shares": 106.56,
+    "eq_raise": 0
+   },
+   {
+    "year": 2028,
+    "cu_kt": 90,
+    "cu_px": 7.0,
+    "au_koz": 60,
+    "rev": 1618,
+    "opinc": 659,
+    "opm": 0.407,
+    "ebitda": 878,
+    "interest": 12,
+    "tax": 110,
+    "ni": 537,
+    "capex_ops": 230,
+    "furnas_capex": 250,
+    "fcf": 255,
+    "fcf_m": 0.158,
+    "fcf_ex_furnas": 505,
+    "net_debt_end": -250,
+    "shares": 107.31,
+    "eq_raise": 0
+   },
+   {
+    "year": 2029,
+    "cu_kt": 92,
+    "cu_px": 7.0,
+    "au_koz": 60,
+    "rev": 1649,
+    "opinc": 664,
+    "opm": 0.402,
+    "ebitda": 886,
+    "interest": 12,
+    "tax": 111,
+    "ni": 541,
+    "capex_ops": 230,
+    "furnas_capex": 350,
+    "fcf": 163,
+    "fcf_m": 0.099,
+    "fcf_ex_furnas": 513,
+    "net_debt_end": -413,
+    "shares": 108.06,
+    "eq_raise": 0
+   },
+   {
+    "year": 2030,
+    "cu_kt": 90,
+    "cu_px": 7.5,
+    "au_koz": 60,
+    "rev": 1718,
+    "opinc": 739,
+    "opm": 0.43,
+    "ebitda": 957,
+    "interest": 12,
+    "tax": 124,
+    "ni": 603,
+    "capex_ops": 230,
+    "furnas_capex": 300,
+    "fcf": 271,
+    "fcf_m": 0.158,
+    "fcf_ex_furnas": 571,
+    "net_debt_end": -684,
+    "shares": 108.82,
+    "eq_raise": 0
+   },
+   {
+    "year": 2031,
+    "cu_kt": 87,
+    "cu_px": 7.5,
+    "au_koz": 60,
+    "rev": 1668,
+    "opinc": 705,
+    "opm": 0.423,
+    "ebitda": 918,
+    "interest": 12,
+    "tax": 118,
+    "ni": 575,
+    "capex_ops": 230,
+    "furnas_capex": 150,
+    "fcf": 387,
+    "fcf_m": 0.232,
+    "fcf_ex_furnas": 537,
+    "net_debt_end": -1071,
+    "shares": 109.58,
+    "eq_raise": 0
+   }
+  ],
+  "val": {
+   "2029": {
+    "exit_mult": 7.5,
+    "ev_ops": 6645,
+    "furnas": 1700,
+    "net_debt": -413,
+    "equity": 8663,
+    "shares": 108.06,
+    "price": 80.17,
+    "mult": 3.65,
+    "pe": 16.0,
+    "p_fcf_exF": 16.9
+   },
+   "2031": {
+    "exit_mult": 7.5,
+    "ev_ops": 6885,
+    "furnas": 3311,
+    "net_debt": -1071,
+    "equity": 11172,
+    "shares": 109.58,
+    "price": 101.95,
+    "mult": 4.64,
+    "pe": 19.4,
+    "p_fcf_exF": 20.8
+   }
+  },
+  "assump": {
+   "prob": 0.15,
+   "cu_car": [
+    45,
+    50,
+    52,
+    52,
+    52
+   ],
+   "cu_tuc": [
+    36,
+    40,
+    40,
+    38,
+    35
+   ],
+   "cu_px": [
+    6.5,
+    7.0,
+    7.0,
+    7.5,
+    7.5
+   ],
+   "au_oz": [
+    75,
+    60,
+    60,
+    60,
+    60
+   ],
+   "au_px": [
+    4500,
+    4500,
+    4500,
+    4500,
+    4500
+   ],
+   "au_cash": 2000,
+   "cash_cost": [
+    2.85,
+    2.85,
+    2.9,
+    2.95,
+    3.0
+   ],
+   "da_lb": 0.9,
+   "capex": [
+    260,
+    230,
+    230,
+    230,
+    230
+   ],
+   "furnas": [
+    45,
+    250,
+    350,
+    300,
+    150
+   ],
+   "extra": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "exit": 7.5,
+   "dil": 0.007
+  }
+ }
+}

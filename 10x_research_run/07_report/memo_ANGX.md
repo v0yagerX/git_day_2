@@ -1,6 +1,6 @@
-### 1. ANGX - Angel Studios, Inc. (watchlist research, does not meet the >50% bar)
+### 1. ANGX - Angel Studios, Inc. (research memo: Kill, not on the watchlist; does not meet the >50% bar)
 
-**Watchlist research only, NOT a buy recommendation.** Verdict for the 5-10x mandate: **KILL**. Reconciled P5_touch is **4.7%**, about 10x below the >50% CIO bar. Resolved base-case Year-5 multiple is **1.13x**; probability-weighted, **0.89x** (`07_report/resolve_ANGX.md`).
+**Research memo only (Kill; not on the watchlist), NOT a buy recommendation.** The reconciliation gave a straight Kill (`resolve_ANGX.md`). Verdict for the 5-10x mandate: **KILL**. Reconciled P5_touch is **4.7%**, about 10x below the >50% CIO bar. Resolved base-case Year-5 multiple is **1.13x**; probability-weighted, **0.89x** (`07_report/resolve_ANGX.md`).
 
 **P0 = $4.63:** IBKR `get_price_snapshot`, conid 812853295, SMART, REALTIME; last print ts 1796849999 = 2026-12-09 20:59:59 UTC; prior close $4.40. Re-fetched in this task on 2026-12-10 ~00:20 UTC with the same last print, so it matches resolve_ANGX.md. 5x = **$23.15** (4.0x the IBKR 52-week high of $5.75); 10x = **$46.30**.
 
@@ -26,7 +26,7 @@
 
 **What must be true for 5x:** ~$5.9B of equity on ~255M shares. That needs FY31 revenue >= $1.8B (27% CAGR; ~7-8M members vs 2.94M today), an operating margin >= 15% with royalties still ~24% (S&M falling from ~54% to well under 40% of revenue), >= 20x EBIT, and dilution <= ~3%/yr. None of this is in consensus (ANGX_bull.md §5; resolve_ANGX.md §3).
 
-**What must be true for 10x:** ~$11.8B of equity (derived: $46.30 x ~254M shares). That needs FY31 revenue >= $2.5-2.8B (37-39% CAGR; ~12M+ members, so international scale), an operating margin >= 20-22%, >= 4x EV/S, and dilution <= 2%/yr against an 18.1%/yr history (ANGX_bull.md §5).
+**What must be true for 10x:** ~$11.8B of equity (derived: $46.30 x ~254M shares). That needs FY31 revenue >= $2.5-2.8B (~36-39% CAGR; ~12M+ members, so international scale), an operating margin >= 20-22%, >= 4x EV/S, and dilution <= 2%/yr against an 18.1%/yr history (ANGX_bull.md §5).
 
 #### Key bear counterarguments
 1. **Cash flow is mostly working capital.** 9M-26 FCF excluding working-capital changes was **-$22.5M**; TTM FCF was -$13.4M. Accrued royalties owed to filmmakers rose from $35.7M to $65.1M in nine months and must normalize (ANGX_bear.md §1; resolve_ANGX.md note 1).
@@ -43,7 +43,7 @@
 - **Conclusion:** a 2x touch is plausible but below even odds. It becomes interesting only if the revisit trigger fires: 2 straight quarters of GAAP operating income > 0, Guild S&M < 45%, and no equity issued below $5 (resolve_ANGX.md §5).
 
 #### Three falsifiable kill criteria
-Adopted from the red-team's K1-K3 (ANGX_bear.md §7), consistent with resolve_ANGX.md. Breaching any one removes ANGX from the watchlist.
+Adopted from the red-team's K1-K3 (ANGX_bear.md §7), consistent with resolve_ANGX.md. Any trip confirms the Kill.
 
 | # | KPI (filing source) | Kill threshold | Window |
 |---|---|---|---|

@@ -1,6 +1,6 @@
-### 3. MBUU - Malibu Boats, Inc. (watchlist research, does not meet the >50% bar)
+### 3. MBUU - Malibu Boats, Inc. (research memo: Kill, not on the watchlist; does not meet the >50% bar)
 
-**This is watchlist research, not a buy recommendation.** The final verdict is **Kill** for the 5-10x mandate: reconciled P5_touch is **3.4%** against the >50% CIO bar (missed by ~15x), and the reconciled base case is **2.24x P0** at Year 5 (`07_report/resolve_MBUU.md`). The reconciliation itself judged a watchlist slot "not warranted". MBUU ranks #3 of 12 because the other names are weaker, not because 5x is within reach.
+**This is a research memo (Kill; not on the watchlist), not a buy recommendation.** The final verdict is **Kill** for the 5-10x mandate: reconciled P5_touch is **3.4%** against the >50% CIO bar (missed by ~15x), and the reconciled base case is **2.24x P0** at Year 5 (`07_report/resolve_MBUU.md`). The reconciliation itself judged a watchlist slot "not warranted". MBUU ranks #3 of 12 because the other names are weaker, not because 5x is within reach.
 
 **Reference price and scale.**
 - **P0 = $20.66**: IBKR `get_price_snapshot`, conid 143541502 (SMART, REALTIME), last-trade ts 1796849991 = 2026-12-09 20:59:51 UTC, bid/ask 20.22/22.00 (resolve). I re-queried IBKR for this memo on 2026-12-09 and got the same print and quote.
@@ -39,20 +39,20 @@
 
 #### Key bear counterarguments
 
-1. **The highest-margin franchise is losing to its closest peer.** Malibu-segment units were 505 vs 538, net price per unit -3.2% and segment EBITDA -46.5%, while MCFT P&W units rose +21.2% with $/unit +16.2% (resolve ruling 4, verified). Management's "gain share" claim comes with no figures. Wake-boat lake restrictions are spreading: Vermont is down to 18 lakes, with bills pending in WI, CT and NC (`MBUU_bear.md` s.3a).
+1. **The highest-margin franchise is losing to its closest peer.** Malibu-segment units were 505 vs 538 and net price per unit -3.2% (`MBUU_bear.md`); segment EBITDA was -46.5%, while MCFT P&W units rose +21.2% with $/unit +16.2% (resolve ruling 4, verified). Management's "gain share" claim comes with no figures. Wake-boat lake restrictions are spreading: Vermont is down to 18 lakes, with bills pending in WI, CT and NC (`MBUU_bear.md` s.3a).
 2. **Earnings quality is poor, and the peak was a pull-forward.** Adj. EBITDA runs 48-56% above GAAP EBITDA, with "professional fees" added back every year ($3.1M / $5.0M / $4.0M). Revenue fell -40% from FY23 to FY24, and adj. margins since have been 9.9% / 9.3% / 8.1% (`MBUU_bear.md` s.1b, s.3d).
 3. **Dilution capacity is already in place.** A $300M S-3 with rule 415(a)(4) ATM language went effective 2026-09-08. The earnout can be settled in shares "at the Company's sole discretion", and its first conditions are met. Zero shares were bought back in Q1T against a $70M authorization, and buybacks stop above 2.75x leverage (2.27x gross today). All verified (resolve ruling 2).
-4. **Dealer concentration can turn a downturn into a balance-sheet event.** The top-10 dealers were 62.4% of FY26 sales (up from 42.8%); OneWater is 22.3% of sales and 3.8x levered; $351.6M of floor-plan repurchase obligations carry no reserve; MarineMax is now PE-owned (`MBUU_bear.md` s.1f, s.3c; agreed by both sides, not re-verified in resolve).
+4. **Dealer concentration can turn a downturn into a balance-sheet event.** The top-10 dealers were 62.4% of FY26 sales (up from 42.8%); OneWater is 22.3% of sales and 3.8x levered; $351.6M of floor-plan repurchase obligations carry no reserve; MarineMax agreed (2026-08-10) to be taken private by Blackstone-backed Safe Harbor Marinas; the closing is reported by secondary sources only (UNVERIFIED; bear only, `MBUU_bear.md` s.1f, s.3c).
 5. **Credibility.** An SEC settlement in principle ($300K penalty plus cease-and-desist) over negligent channel-inventory MD&A (8-K 2026-11-27), the exact variable the recovery thesis relies on. Saxdor was excluded from FY26 ICFR, and the previous acquisition took an $88.4M impairment (FY24).
 
 **Does the upside justify the risk?**
 - **At the CIO bar, no.** P5_touch is 3.4% against >50%. The only route to 5x is the 7% bull scenario, plus an exit of ≥7.3x or ≥8.6x on 2030 EBITDA.
 - **At a 2x bar ($41.32), it is marginal and still not clearly above 50%.** $41.32 is above the 52-week high of $34.97 (1.69x). The base clears 2x by 12% at Y5 ($46.23) but not at Y3 (1.71x). On the base's net cash and share count, 2x at Y5 needs ~$123M of adj. EBITDA at 6.5x (10.3% margin) or ~$134M at 6.0x, against $82.5M for CY26E; resolve sensitivities give exactly 2.00x at a 10.5% margin and 1.75x at a 5.0x exit.
-- **The rough odds of 2x are below 50%.** My uncalibrated estimate is P(terminal ≥2x) ≈ 0.07 + 0.55 x ~0.5-0.6 ≈ 35-40%. MBUU's empirical cell (n=209) agrees: 52.6% touched ≥2x and 32.5% ended ≥2x within 5 years, but the 52 pre-2016-06 starts that did not span the COVID boom managed only 25.0% / 15.4%, and all are survivor-biased upward (`05_calibration/cond_obs.pkl`, my query, 2026-12-09). A 2x touch is a coin flip at best. The ~1.94x weighted outcome is a value case outside this mandate, and the red-team found no informational edge for it.
+- **The rough odds of 2x are below 50%.** My uncalibrated estimate is P(terminal ≥2x) ≈ 0.07 + 0.55 x ~0.5-0.6 ≈ 35-40%. MBUU's empirical cell (n=209) agrees: 52.6% touched ≥2x and 32.5% ended ≥2x within 5 years, but the 52 starts before 2016-06, most of whose windows ended before or early in the COVID boom, managed only 25.0% / 15.4%, and all are survivor-biased upward (`05_calibration/cond_obs.pkl`, my query, 2026-12-09). A 2x touch is a coin flip at best. The ~1.94x weighted outcome is a value case outside this mandate, and the red-team found no informational edge for it.
 
 #### Three falsifiable kill criteria
 
-These are the red-team's K1-K3 (`MBUU_bear.md` s.7), made checkable from filings; any one removes MBUU from the watchlist. They test the bull path, the only route to 5x, which needs CY2027 revenue of $1,080M at a 10.0% margin ($108M). The reconciled base for CY2027 ($1,045M / $94M) would already trip K1.
+These are the red-team's K1-K3 (`MBUU_bear.md` s.7), made checkable from filings; any trip confirms the Kill. They test the bull path, the only route to 5x, which needs CY2027 revenue of $1,080M at a 10.0% margin ($108M). The reconciled base for CY2027 ($1,045M / $94M) would already trip K1.
 
 | # | KPI (filing) | Kill threshold | Window |
 |---|---|---|---|

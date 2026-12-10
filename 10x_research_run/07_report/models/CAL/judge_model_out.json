@@ -1,0 +1,119 @@
+{
+ "base": [
+  {
+   "year": 1,
+   "rev": 2870,
+   "margin": 0.03,
+   "ebit": 86.1,
+   "interest": 15.3,
+   "ni": 52.4,
+   "fcf": 43.4,
+   "net_debt": 208.2,
+   "shares": 35.56
+  },
+  {
+   "year": 2,
+   "rev": 2885,
+   "margin": 0.033,
+   "ebit": 95.2,
+   "interest": 14.0,
+   "ni": 60.1,
+   "fcf": 51.1,
+   "net_debt": 179.1,
+   "shares": 35.66
+  },
+  {
+   "year": 3,
+   "rev": 2900,
+   "margin": 0.035,
+   "ebit": 101.5,
+   "interest": 12.2,
+   "ni": 66.0,
+   "fcf": 57.0,
+   "net_debt": 144.0,
+   "shares": 35.76
+  },
+  {
+   "year": 4,
+   "rev": 2915,
+   "margin": 0.035,
+   "ebit": 102.0,
+   "interest": 10.1,
+   "ni": 68.0,
+   "fcf": 59.0,
+   "net_debt": 107.0,
+   "shares": 35.84
+  },
+  {
+   "year": 5,
+   "rev": 2930,
+   "margin": 0.035,
+   "ebit": 102.6,
+   "interest": 7.9,
+   "ni": 70.0,
+   "fcf": 61.0,
+   "net_debt": 68.0,
+   "shares": 35.91
+  }
+ ],
+ "base_price": {
+  "ev": 666.9,
+  "equity": 598.9,
+  "price": 16.68,
+  "x": 1.87
+ },
+ "sens_mult8": {
+  "ev": 820.8,
+  "equity": 752.8,
+  "price": 20.96,
+  "x": 2.36
+ },
+ "sens_margin4": {
+  "ev": 761.8,
+  "equity": 732.4,
+  "price": 20.4,
+  "x": 2.29
+ },
+ "sens_bear_inputs": {
+  "ev": 571.2,
+  "equity": 483.8,
+  "price": 13.47,
+  "x": 1.51
+ },
+ "ebit_needed_for_5x": [
+  [
+   6.5,
+   256.0
+  ],
+  [
+   7.5,
+   222.0
+  ],
+  [
+   8.0,
+   208.0
+  ],
+  [
+   10.0,
+   167.0
+  ],
+  [
+   11.0,
+   151.0
+  ]
+ ],
+ "ebit_needed_for_10x": [
+  [
+   8.0,
+   408.0
+  ],
+  [
+   10.0,
+   326.0
+  ],
+  [
+   11.0,
+   297.0
+  ]
+ ]
+}

@@ -1,0 +1,8 @@
+exec(open('cfq.py').read().split('tags_i=')[0])
+tags=['ProvisionForDoubtfulAccounts','AllowanceForDoubtfulAccountsReceivableWriteOffs','AmortizationOfDeferredSalesCommissions','CapitalizedComputerSoftwareAdditions','CapitalizedComputerSoftwareAmortization1','PaymentsToDevelopSoftware','EmployeeServiceShareBasedCompensationAllocationOfRecognizedPeriodCostsCapitalizedAmount','ShareBasedCompensation','AllocatedShareBasedCompensationExpense','InvestmentIncomeInterest','NonoperatingIncomeExpense','InterestExpenseNonoperating','IncomeTaxExpenseBenefit','IncreaseDecreaseInAccountsReceivable','IncreaseDecreaseInContractWithCustomerAsset','IncreaseDecreaseInContractWithCustomerLiability','IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets','IncreaseDecreaseInInventories','ContractWithCustomerLiabilityRevenueRecognized','ProceedsFromStockOptionsExercised','PaymentsRelatedToTaxWithholdingForShareBasedCompensation','StockIssuedDuringPeriodSharesStockOptionsExercised','ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsGrantsInPeriodGross','SellingAndMarketingExpense','ResearchAndDevelopmentExpense','GeneralAndAdministrativeExpense','MarketingAndAdvertisingExpense','ImpairmentOfLongLivedAssetsHeldForUse','GoodwillImpairmentLoss','NetCashProvidedByUsedInFinancingActivities','WeightedAverageNumberOfSharesOutstandingBasic','AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount','RevenueFromContractWithCustomerExcludingAssessedTax']
+for t in tags:
+    d=dur(t)
+    ks=sorted(d,key=lambda k:(k[1],k[0]))
+    ks=[k for k in ks if k[1]>='2025-01-01']
+    print('##',t)
+    print('   ',[(k[0][5:],k[1],d[k][0],d[k][1]) for k in ks][-14:])

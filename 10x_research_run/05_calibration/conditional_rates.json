@@ -1,5 +1,5 @@
 {
- "method": "Is a >50% P(touch >=5x within 60 months) achievable for ANY ex-ante observable group of US small/mid caps?\n\nUses the same cached Yahoo monthly adjusted closes as base_rates.py (px_monthly.pkl; 3,285 tickers listed today at\n$150M-$10B). Rolling start dates every 3 months from 2011-12 to 2021-09 (forward window 60 months, >=55 obs required).\nFor each (ticker, start) we compute features known AT the start date, then search over single features and\npairwise/triple combinations of feature buckets for the highest forward 5x-touch rate (cells with n >= MIN_N).\n\nBiases (all push the measured maximum UP, so the result is an upper bound on what a real investor could achieve):\n  * survivorship: only names still listed today at $150M-$10B are in the sample (failures and acquired-cheap names absent);\n  * data snooping: the best of hundreds of cells is reported in-sample;\n  * overlapping windows: rolling starts are autocorrelated, so effective n is smaller than shown.\nStart market cap ~= current market cap x (start price / current price) (ignores share-count change, as in base_rates.py).",
+ "method": "Is a >50% P(touch >=5x within 60 months) achievable for ANY ex-ante observable group of US small/mid caps?\n\nUses the same cached Yahoo monthly adjusted closes as base_rates.py (px_monthly.pkl; 3,285 tickers listed today at\n$150M-$10B, 3,282 with prices). Rolling start dates every 3 months are requested from 2011-12 to 2021-09, but a start\nneeds 36 months of trailing history and the price panel begins 2010-11, so the effective starts are 2013-12 to 2021-09\n(32 starts; forward window 60 months, >=55 obs required).\nFor each (ticker, start) we compute features known AT the start date, then search over single features and\npairwise/triple combinations of feature buckets for the highest forward 5x-touch rate. Every non-empty cell is\nsearched (n_cells_nonempty); cells with n >= MIN_N are reported (n_cells_tested). Vol and momentum quintile\nbreakpoints are pooled across all start dates (a minor look-ahead).\n\nBiases:\n  * UP - survivorship: only names still listed today at $150M-$10B are in the sample (failures and acquired-cheap names absent);\n  * UP - data snooping: the best of ~1,000 cells is reported in-sample;\n  * (n) overlapping windows: rolling starts are autocorrelated, so effective n is smaller than shown;\n  * DOWN - \"touch\" is the max of month-end closes, which understates an any-time intramonth touch;\n  * DOWN - names that grew past $10B are absent from today's universe.\nStart market cap ~= current market cap x (start price / current price) (ignores share-count change, as in base_rates.py).",
  "min_cell_n": 100,
  "overall": {
   "n_obs": 46187,
@@ -10,6 +10,11 @@
   "p_term5": 0.0313
  },
  "n_cells_tested": 800,
+ "n_cells_nonempty": 1025,
+ "effective_start_range": [
+  "2013-12",
+  "2021-09"
+ ],
  "max_cell_p_touch5": {
   "cell": "cap=150-300M & dd=dd>80% & px=<$5",
   "n": 262,

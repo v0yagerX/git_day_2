@@ -1,0 +1,1374 @@
+{
+  "summary": "Independent fact-check of the assembled Stage-4 report against its source files, split by section, plus an adversarial reader",
+  "agentCount": 4,
+  "logs": [
+    "Fact-checking /home/user/git_day_2/10x_research_run/04_final_report.md with 4 independent checkers",
+    "Issues: 65 (critical 0, major 25, minor 40)"
+  ],
+  "result": {
+    "parts": [
+      {
+        "part": "A_headline_exec_calibration",
+        "file_written": "/home/user/git_day_2/10x_research_run/07_report/factcheck_A_headline_exec_calibration.md",
+        "items_checked": 480,
+        "issues": [
+          {
+            "section": "0 Bottom line",
+            "quote": "The highest probability anyone assigned during the run: ... | Best search-sweep candidate (skeptic) | 12% |",
+            "problem": "False as framed. The discovery lenses assigned higher quick P5_touch values than any skeptic: AAOI 15%, UPST 14%. The 12% row is correct for its label, but the lead-in says 'anyone'.",
+            "source_checked": "06_search/sweep_workflow_output.json result.screened[].candidate.p5_touch_quick (AAOI 0.15, UPST 0.14)",
+            "correct_value": "Add a row 'Search-sweep discovery quick estimate: 15% (AAOI)', or reword the lead-in to 'highest probability at each stage of the deep-dive and skeptic process'",
+            "severity": "major",
+            "fix_location": "template"
+          },
+          {
+            "section": "0 Bottom line (why fell apart)",
+            "quote": "KLIC: revenue above every prior peak, driven by a China capacity build;",
+            "problem": "Misstates the source. FY26 revenue is $1,182.9M, about 22% below the FY21 peak of $1,517.7M. What exceeds every prior peak is FY27 consensus revenue ($1.69B).",
+            "source_checked": "03_redteam/KLIC_bear.md l.307, l.354, l.206; 07_report/resolve_KLIC.md l.244; R1 bull ttm_revenue_musd 1182.9",
+            "correct_value": "KLIC: FY27 consensus revenue ($1.69B) above every prior peak, after a China ball-bonder capacity build",
+            "severity": "major",
+            "fix_location": "template"
+          },
+          {
+            "section": "0 Bottom line (why fell apart)",
+            "quote": "MBUU: 7-9x EBITDA, against the 4.0-4.6x it was paid at peak margins;",
+            "problem": "Repeats a red-team claim the reconciliation refuted. resolve_MBUU error #7: FY17-19 traded at 7.9-10.8x GAAP EBITDA on 16.4-16.7% margins ('high margins and high multiples did coincide'), and the exit-multiple issue was ruled for the bull. The claim that survives is narrower: >=7x has never been paid on >=$250M of EBITDA.",
+            "source_checked": "07_report/resolve_MBUU.md l.25 (issue 6, winner bull), l.44 (error 7), l.158; 03_redteam/MBUU_bear.md l.276, l.331",
+            "correct_value": "MBUU: 5x ($103.30) is above its $93 all-time high (~$2.13B FD equity vs a ~$1.95B peak cap) and needs >=7x on near-record EBITDA, a multiple never paid on >=$250M of EBITDA",
+            "severity": "major",
+            "fix_location": "template"
+          },
+          {
+            "section": "0 Bottom line (why fell apart)",
+            "quote": "GCO: 1.3x its highest market cap since it sold Lids in 2021;",
+            "problem": "Uses the red-team's 1.32x, which the reconciliation corrected to 1.36x (peak about $1.08B, not $1.11B); 1.36x rounds to 1.4x. The sources date the post-Lids peak to Nov-2021; they do not say Lids was sold in 2021.",
+            "source_checked": "03_redteam/GCO_bear.md l.18; 07_report/resolve_GCO.md l.57 (error 7), l.143, l.204",
+            "correct_value": "GCO: 1.36x its post-Lids peak market cap (about $1.08B, Nov-2021)",
+            "severity": "major",
+            "fix_location": "template"
+          },
+          {
+            "section": "1 Executive summary table (MBUU row, Primary risk)",
+            "quote": "Margins are still falling (5.7% in Q1T and in the H2-CY26 guide).",
+            "problem": "Shows a red-team claim that the reconciliation listed as a bear error: a seasonal mis-comparison. The like-for-like H2-CY25 margin was 5.15%, so the 5.7% guide is about +55bp YoY. The row's status column says '(reconciled)', but the risk text is unreconciled and has no caveat.",
+            "source_checked": "07_report/resolve_MBUU.md l.22 (issue 3), l.42 (error 5), l.159; resolve_B numeric_errors_found MBUU",
+            "correct_value": "Flag or replace, e.g. 'Legacy-segment adj. EBITDA -10.4% YoY ex-Saxdor; consolidated H2 margin guide 5.7% is up ~55bp YoY only because of Saxdor'",
+            "severity": "major",
+            "fix_location": "builder_or_data"
+          },
+          {
+            "section": "0 Bottom line (options)",
+            "quote": "A \">50% chance of 2x\" bar would also fail on this list as it stands.",
+            "problem": "Unsupported. The run never estimated P(touch 2x). For MBUU the reconciler's scenarios are bear 0.96x / base 2.24x / bull 4.85x, with P(bull) 0.07 and a weighted 1.94x. That implies base weight ~0.55, so about 62% of the mass is at Year-5 outcomes >=2.24x, and a 2x touch is more likely still. MBUU plausibly clears a >50% 2x bar.",
+            "source_checked": "07_report/resolve_MBUU.md l.91, l.111; resolve_B MBUU probability_chain (P(Bull) 0.07)",
+            "correct_value": "No P(2x) was estimated. Only MBUU (2.24x) has a reconciled base case >=2x, and it might clear a >50% 2x bar. Alternatively, compute P(2x) first.",
+            "severity": "major",
+            "fix_location": "template"
+          },
+          {
+            "section": "0 Bottom line (why I stopped, line 3) and 5.3",
+            "quote": "Why it doesn't count: that cell is a survivorship artifact. ... Corrected for this, the cell's real rate is about 20.1% to 25.9%.",
+            "problem": "Overclaims. The zero-skill null with the same filter gives 30.5-33.4%, not the observed 55.3%. Under the script's own test ('If the null reproduces the observed rate...'), the null does not reproduce it; it accounts for only ~55-60% of the observed rate. The script calls the correction 'Crude', and its whole-population check shows the GBM null under-predicts touches (7.03% observed vs 2.49%/4.64%).",
+            "source_checked": "05_calibration/survivorship_check.json (observed 0.5534; null selected 0.3054/0.3342; whole_population_check); survivorship_check.py docstring and comment",
+            "correct_value": "Much of that cell's rate is a survivorship effect: a zero-skill model with the same filter already gives 30.5-33.4%. A crude correction puts the point-in-time rate at about 20-26%, still well below 50%.",
+            "severity": "major",
+            "fix_location": "template"
+          },
+          {
+            "section": "0 Bottom line (why I stopped, line 3)",
+            "quote": "3. **No group of stocks identifiable in advance has done it.**",
+            "problem": "Generalizes beyond the test. Only cells built from five price/size features (cap, vol, momentum, drawdown, price) were searched, with no fundamental or catalyst features. One tested cell did exceed 50% in-sample (55.3%; 52.8% excluding the 2020 crash starts).",
+            "source_checked": "05_calibration/conditional_rates.py feature set; conditional_rates.json cells_above_50pct; survivorship_check.json observed_excluding_2020_crash_starts",
+            "correct_value": "No group defined by price, size, volatility, momentum or drawdown at the start has done it once survivorship is corrected.",
+            "severity": "major",
+            "fix_location": "template"
+          },
+          {
+            "section": "0 Bottom line and 5.2",
+            "quote": "across 46,187 stock-start observations (2011-2021, $150M-$5B start caps) / Starts are every 3 months from 2011-12 to 2021-09",
+            "problem": "Wrong sample period. The code skips starts with fewer than 36 months of history (i0 < 36), and the price panel begins 2010-11, so the first usable start is 2013-12. cond_obs.pkl has starts 2013-12 to 2021-09 (32 starts, matching n_starts = 32); survivorship by_start also begins 2013-12.",
+            "source_checked": "05_calibration/conditional_rates.py; cond_obs.pkl (start.min = 2013-12, 32 unique); conditional_rates.json overall.n_starts = 32",
+            "correct_value": "start dates Dec-2013 to Sep-2021 (32 starts; earlier starts lack 36 months of history). Fix the conditional_rates.py docstring too.",
+            "severity": "major",
+            "fix_location": "template"
+          },
+          {
+            "section": "0 Bottom line (why I stopped)",
+            "quote": "Three independent lines of evidence say the bar cannot be met by searching harder with public information.",
+            "problem": "Lines 1 and 2 are not independent: both come from structural_bounds.py and both are expected-return arguments, with line 2 the GBM version of line 1. 'Cannot' is also stronger than the evidence, which shows an implausibly high required expected return, not impossibility.",
+            "source_checked": "05_calibration/structural_bounds.json method",
+            "correct_value": "Two model bounds and one empirical test all indicate that the bar is very unlikely to be met by searching harder with public information.",
+            "severity": "minor",
+            "fix_location": "template"
+          },
+          {
+            "section": "0 Bottom line (why I stopped, line 1)",
+            "quote": "The market's own pricing caps it at about 25.4%. ... A >50% estimate is therefore a claim that the market misprices the stock very badly.",
+            "problem": "The heading says the bar's real-world probability is capped, but 25.4% caps only the risk-neutral probability. Applied under the real-world measure with a constant expected return mu, Doob gives P <= e^(muT)/5, which allows 50% at mu >= ln(2.5)/5 = 18.3%/yr. On its own the bound implies only an expected return of at least ~18%/yr; the 'very badly' magnitude comes from the GBM line.",
+            "source_checked": "structural_bounds.json; own derivation",
+            "correct_value": "Risk-neutral touch probability <= 25.4%. A >50% real-world estimate needs an expected return of at least ~18%/yr (model-free) and about 34%/yr or more under GBM.",
+            "severity": "minor",
+            "fix_location": "template"
+          },
+          {
+            "section": "0 Bottom line (why I stopped, line 2)",
+            "quote": "2. **It needs expected returns of about 34-84% a year.**",
+            "problem": "The range spans only the tabulated vols of 30-150%. Below 30% vol the needed drift falls to 32-33% (limit ln5/5 = 32.2%); above 150% it exceeds 84% (128.5% at 200% vol). The body never says that 84% is the 150%-vol case.",
+            "source_checked": "recomputed GBM first-passage solve",
+            "correct_value": "about 32-34%/yr for low-vol stocks, rising to 54%/yr at 100% vol and 84%/yr at 150% vol",
+            "severity": "minor",
+            "fix_location": "template"
+          },
+          {
+            "section": "0 Bottom line and 5.2",
+            "quote": "I searched 800 combinations of features known at the start / I tested 800 cells of features known at the start",
+            "problem": "1,025 non-empty cells were searched; 800 is the count with n >= 100, so the data snooping is understated. The vol and momentum quintile breakpoints are pooled across all start dates, a minor look-ahead.",
+            "source_checked": "conditional_rates.py; recount from cond_obs.pkl (1,025 / 800)",
+            "correct_value": "searched 1,025 cells (800 with n >= 100); quintiles use breakpoints pooled across start dates",
+            "severity": "minor",
+            "fix_location": "template"
+          },
+          {
+            "section": "5.1",
+            "quote": "These are Yahoo monthly adjusted closes for the 3,285 names listed today at $150M-$10B ... They count survivors only, so the rates are biased upward.",
+            "problem": "Omits the offsetting downward bias the script itself names: names that grew past $10B are absent. Also, only 3,282 of the 3,285 names have prices.",
+            "source_checked": "05_calibration/base_rates.py docstring; base_rates.json n_tickers_with_prices 3282",
+            "correct_value": "Survivorship pushes the rates up and the $10B cap pushes them down; survivorship is likely the larger effect. 3,282 names have prices.",
+            "severity": "minor",
+            "fix_location": "template"
+          },
+          {
+            "section": "5.3",
+            "quote": "Dividing the observed rate by that inflation gives a point-in-time estimate of **20.1% to 25.9%** for the best cell.",
+            "problem": "Omits the script's caveats: the estimate is labelled 'Crude', and the whole-population check shows the GBM null under-predicts touches (7.03% observed vs 2.49%/4.64%), so the inflation factor is uncertain.",
+            "source_checked": "survivorship_check.py comment; survivorship_check.json whole_population_check",
+            "correct_value": "Add the 'crude estimate' caveat and the whole-population under-prediction (7.0% observed vs 2.5-4.6% simulated).",
+            "severity": "minor",
+            "fix_location": "template"
+          },
+          {
+            "section": "1 Executive summary",
+            "quote": "A score of about 5 corresponds to about a 2% chance of touching 10x.",
+            "problem": "A score of 5 maps to P10 = 0.001 x 500^(4/9) = 1.58%.",
+            "source_checked": "build_final_report.py feas(); recompute",
+            "correct_value": "about a 1.6% chance",
+            "severity": "minor",
+            "fix_location": "template"
+          },
+          {
+            "section": "1 Executive summary and probability tables",
+            "quote": "GCO ... 0.2% / 0.2% (P10) with Feasibility 2.3; TWI 298; KLIC 3,152; ANGX $4.5",
+            "problem": "Round-half-even formatting: GCO reconciled P10 is 0.25% but is shown as 0.2%, which is inconsistent with its 2.3 score (0.2% would give 2.0). Market caps 298.5 and 3,152.5 are rounded down. ANGX P0 is printed as $4.5 because of the :g format.",
+            "source_checked": "resolve_B GCO final_p10_touch 0.0025; R1 bull market_cap_musd and p0",
+            "correct_value": "GCO P10 0.25%; market caps 299 and 3,153; $4.50",
+            "severity": "minor",
+            "fix_location": "builder_or_data"
+          },
+          {
+            "section": "1 Probability detail",
+            "quote": "The calibration panel only runs for names that are not Kill and have a red-team P5_touch of 20% or more. No name reached that gate, so the panel never ran.",
+            "problem": "The gate logged for R1 also had '(top 3 always)'. The report leaves this out and does not explain why the override did not fire for ANGX/LEGN/PHAT (presumably because they were Kill).",
+            "source_checked": "05_calibration/runs/R1_workflow_output.json logs[0]; R1 workflowProgress (no calibration agents)",
+            "correct_value": "...not Kill and red-team P5 >= 20% (R1 also always admitted its top 3 non-Kill names); all 12 were Kill, so the panel never ran",
+            "severity": "minor",
+            "fix_location": "template"
+          },
+          {
+            "section": "0 Bottom line (why fell apart)",
+            "quote": "GCO: a tax refund inside FCF.",
+            "problem": "Listed as a one-off inside profits being capitalised, but the reconciliation ruled that the refund falls outside the bull's TTM window and 'the bull's TTM ex one-offs of ~$38-39M stands'. The error was only the FY26 FCF citation.",
+            "source_checked": "07_report/resolve_GCO.md l.23 (issue 2); 02_dossiers/GCO_bull.md l.44",
+            "correct_value": "GCO: an FY26 FCF figure ($83.7M) that included a $58.7M tax refund (the bull's TTM figure excluded it), or drop GCO from this bucket",
+            "severity": "minor",
+            "fix_location": "template"
+          },
+          {
+            "section": "0 Bottom line (why fell apart)",
+            "quote": "CAL: the all-time high;",
+            "problem": "Listed under 'a market cap or multiple the company has never had', but 5x ($44.50) equals the all-time high to the cent ($44.51 intraday, 2024-08-23), so CAL has traded there. The reconciliation also found the bear's '8x above every print' false (10-12x in 2014-18).",
+            "source_checked": "03_redteam/CAL_bear.md l.11; 07_report/resolve_CAL.md l.7, l.24",
+            "correct_value": "CAL: 5x equals its all-time high ($44.51, Aug-2024), reached when EBIT was ~3x today's (or move CAL out of this bucket)",
+            "severity": "minor",
+            "fix_location": "template"
+          },
+          {
+            "section": "0 Bottom line (why fell apart)",
+            "quote": "EVER: one carrier at 34%; ... KLIC: two Chinese OSATs at 29.6%.",
+            "problem": "Stronger than the sources. EVER's 34% customer is undisclosed (UNVERIFIED) and the sources say 'one customer'. The red-team lists Haoseng's identity (OSAT vs distributor) as UNVERIFIED, and the reconciliation says 'Two Chinese customers'.",
+            "source_checked": "03_redteam/EVER_bear.md l.217, l.424; resolve_EVER l.244; 03_redteam/KLIC_bear.md l.28; resolve_KLIC l.251",
+            "correct_value": "EVER: one customer at 34%; KLIC: two Chinese customers at 29.6% of revenue",
+            "severity": "minor",
+            "fix_location": "template"
+          },
+          {
+            "section": "0 Bottom line (why I stopped)",
+            "quote": "I stopped after one extra, bounded search round, as committed at the start of the run.",
+            "problem": "Cannot be verified from the workspace. No file or commit from before the sweep records a stopping commitment (STAGE1_PLAN.md has none).",
+            "source_checked": "01_screen/STAGE1_PLAN.md; git log",
+            "correct_value": "Cite where the commitment was recorded, or say it was stated to the user and is not recorded in the workspace",
+            "severity": "minor",
+            "fix_location": "template"
+          }
+        ]
+      },
+      {
+        "part": "B_memos",
+        "file_written": "/home/user/git_day_2/10x_research_run/07_report/factcheck_B_memos.md",
+        "items_checked": 330,
+        "issues": [
+          {
+            "section": "Section 2 intro (line 143)",
+            "quote": "they have the strongest reconciled base cases and the clearest falsifiable kill criteria",
+            "problem": "The memo names are chosen by the builder's sort (verdict, then best P5, then base), not by base case. PHAT's reconciled base (1.07x) is the lowest of all 12 names and ANGX's (1.13x) is the third-lowest. CAL 1.87x, OMDA 1.78x, GCO 1.72x, EVER 1.65x and KLIC 1.57x all exceed every memo name except MBUU (2.24x).",
+            "source_checked": "Section 1 table; 07_report/build_final_report.py (sort key, MEMOS token); resolve files",
+            "correct_value": "they rank highest on reconciled P5_touch (risk-adjusted asymmetry); their reconciled base cases range from 1.07x (PHAT) to 2.24x (MBUU), and several names without memos have higher bases",
+            "severity": "major",
+            "fix_location": "template"
+          },
+          {
+            "section": "TWI memo, 'At a 2x bar ($9.08)'",
+            "quote": "2x at Y5 needs $145M of FY31 EBITDA at 6.0x (an 8.8% margin, the bull base the reconciliation rejected)",
+            "problem": "The bull base margin was 8.0% ($136M on $1.70B), not 8.8%. resolve_TWI's sensitivity table shows the bull's operating inputs with the resolved net debt and dilution already give 2.13x, above 2x. The $145M holds FY31 net debt at $218M and ignores the extra FCF from higher EBITDA. Re-running the unchanged resolve model on $1.65B, 2x needs ~8.1% ($134M) on a ramped margin path, or ~8.5% ($140M) if only FY31 changes.",
+            "source_checked": "07_report/resolve_TWI.md FY31 bridge and sensitivities ('Bull's full operating inputs ... 2.13x'); 02_dossiers/TWI_bull.md s.5; re-run of scratchpad/TWI/model.py",
+            "correct_value": "2x at Y5 needs a FY31 margin of ~8.1-8.5% on $1.65B (~$134-140M EBITDA) at 6.0x, roughly the bull base (8.0% on $1.70B gives 2.13x) that the reconciliation rejected, or ~8.1x on the base's $107M",
+            "severity": "major",
+            "fix_location": "memo_file"
+          },
+          {
+            "section": "Section 2 intro and memo headers/kill-criteria lines (ANGX, LEGN, PHAT; also MBUU, TWI)",
+            "quote": "Treat them as watchlist research, not as buy recommendations at your bar. / Breaching any one removes ANGX from the watchlist. / Hitting any one removes LEGN from the watchlist.",
+            "problem": "The 'watchlist' framing contradicts the reconciled verdicts. resolve_LEGN says 'Why not Watchlist Only', resolve_PHAT says 'This is not \"Watchlist Only\"', resolve_MBUU calls a watchlist slot 'not warranted', resolve_TWI says 'Not Watchlist', and resolve_ANGX gives a straight KILL. The MBUU and TWI memos disclose this; ANGX, LEGN and PHAT do not. Each memo still states Kill.",
+            "source_checked": "07_report/resolve_{ANGX,LEGN,MBUU,PHAT,TWI}.md verdict sections",
+            "correct_value": "Use 'research memo (Kill; not on the watchlist)' and 'any trip confirms the Kill' instead of 'removes X from the watchlist', or add the resolve's not-watchlist ruling to the ANGX, LEGN and PHAT memos",
+            "severity": "minor",
+            "fix_location": "memo_file"
+          },
+          {
+            "section": "ANGX memo, 'What must be true for 10x'",
+            "quote": "FY31 revenue >= $2.5-2.8B (37-39% CAGR",
+            "problem": "From the $545.6M base, $2.5B is a 35.6% 5-year CAGR and $2.8B is 38.7%. The range is copied from ANGX_bull.md s.5.",
+            "source_checked": "02_dossiers/ANGX_bull.md s.5; recomputed",
+            "correct_value": "(~36-39% CAGR",
+            "severity": "minor",
+            "fix_location": "memo_file"
+          },
+          {
+            "section": "LEGN memo, consistency checks",
+            "quote": "P5_terminal = 0.07 x 0.30 = 2.0%",
+            "problem": "0.07 x 0.30 = 2.1%. Resolve rounds the product to ~0.02, and the stated product is wrong.",
+            "source_checked": "07_report/resolve_LEGN.md probability section; arithmetic",
+            "correct_value": "P5_terminal = 0.07 x 0.30 ≈ 2.1% (resolve: ~2%)",
+            "severity": "minor",
+            "fix_location": "memo_file"
+          },
+          {
+            "section": "TWI memo, 'Weighting and earlier stages'",
+            "quote": "Probability-weighted Y5 is **~1.09x** (resolve), inside the outside-view median terminal multiple of 1.1-1.8x",
+            "problem": "1.09x is just below the 1.1-1.8x band, not inside it. The base_rates.json window medians run 1.145-1.804. The wording is carried over from resolve_TWI.",
+            "source_checked": "05_calibration/base_rates.json; 07_report/resolve_TWI.md",
+            "correct_value": "at the bottom of (just below) the outside-view median terminal multiple of ~1.1-1.8x",
+            "severity": "minor",
+            "fix_location": "memo_file"
+          },
+          {
+            "section": "TWI memo, risk 4 'Refinancing and dilution'",
+            "quote": "Gross leverage is ~5.9x FY26E continuing EBITDA even after the ITM close",
+            "problem": "The memo cites TWI_bear.md s.2, but ~5.9x comes from TWI_bull.md (~$330M gross debt / ~$56M FY26E EBITDA). TWI_bear.md s.2 gives 5.5-8.5x at the trough on $51-61M EBITDA. The citation is wrong and the bear's wider range is omitted.",
+            "source_checked": "02_dossiers/TWI_bull.md line 98; 03_redteam/TWI_bear.md line 198",
+            "correct_value": "Gross leverage is ~5.9x (TWI_bull.md; the bear puts it at 5.5-8.5x, TWI_bear.md s.2)",
+            "severity": "minor",
+            "fix_location": "memo_file"
+          },
+          {
+            "section": "MBUU memo, risk 1",
+            "quote": "Malibu-segment units were 505 vs 538, net price per unit -3.2% ... (resolve ruling 4, verified)",
+            "problem": "Resolve ruling 4 verified segment sales/EBITDA and the MCFT comparison only. The unit counts (505 vs 538) and the -3.2% net price per unit come from MBUU_bear.md and were not re-verified in resolve.",
+            "source_checked": "07_report/resolve_MBUU.md ruling 4 and 'cited, not re-verified' list; 03_redteam/MBUU_bear.md",
+            "correct_value": "Cite units and $/unit to MBUU_bear.md; keep 'resolve ruling 4, verified' for segment EBITDA -46.5% and the MCFT figures",
+            "severity": "minor",
+            "fix_location": "memo_file"
+          },
+          {
+            "section": "MBUU memo, 'The rough odds of 2x are below 50%'",
+            "quote": "the 52 pre-2016-06 starts that did not span the COVID boom managed only 25.0% / 15.4%",
+            "problem": "The statistics reproduce (n=52, 25.0% / 15.4%, zero 5x hits), but the description is wrong. With 60-month windows, the 2015-09, 2015-12 and 2016-03 starts (23 of the 52) run to Sep-2020 through Mar-2021, inside the COVID rally, and they hold 8 of the 13 2x touches. Only the 29 starts through 2015-06 end before the boom.",
+            "source_checked": "05_calibration/cond_obs.pkl (per-start breakdown recomputed)",
+            "correct_value": "the 52 starts before 2016-06, most of whose windows ended before or early in the COVID boom, managed only 25.0% / 15.4% (or restrict to starts <=2015-06)",
+            "severity": "minor",
+            "fix_location": "memo_file"
+          },
+          {
+            "section": "MBUU memo, risk 4",
+            "quote": "MarineMax is now PE-owned (`MBUU_bear.md` s.1f, s.3c; agreed by both sides, not re-verified in resolve)",
+            "problem": "MBUU_bull.md never mentions MarineMax, so 'agreed by both sides' does not cover it. MBUU_bear.md says only that secondary sources report the Safe Harbor/Blackstone take-private has closed, and it lists the closing date as UNVERIFIED.",
+            "source_checked": "02_dossiers/MBUU_bull.md; 03_redteam/MBUU_bear.md lines 194, 408; 07_report/resolve_MBUU.md line 199",
+            "correct_value": "MarineMax agreed (2026-08-10) to be taken private by Blackstone-backed Safe Harbor Marinas; closing reported by secondary sources only (UNVERIFIED; bear only)",
+            "severity": "minor",
+            "fix_location": "memo_file"
+          }
+        ]
+      },
+      {
+        "part": "C_resolutions_search_graveyard",
+        "file_written": "/home/user/git_day_2/10x_research_run/07_report/factcheck_C_resolutions_search_graveyard.md",
+        "items_checked": 596,
+        "issues": [
+          {
+            "section": "4 (and Appendix B)",
+            "quote": "318 further names were examined and rejected inside the lens agents before reaching the candidate stage (Appendix B).",
+            "problem": "318 is the number of reject rows, not names. Nine rows group several tickers (e.g. SMCI/VICR/.../VIAV is 18 tickers), and 33 ticker mentions repeat across lenses (IESC x3; MXL, WOLF, PSIX, COUR and others x2). Four tickers (QVCG, TROX, UCTT, URGN) did reach the candidate stage through another lens. About 20 more are named only in the reason text. The builder's N_LENS_REJ = len(lens_rej) counts rows.",
+            "source_checked": "06_search/sweep_workflow_output.json lenses[].rejected (318 rows, 362 ticker mentions, 329 unique tickers); 06_search/candidate_lens_map.json",
+            "correct_value": "318 lens-level reject rows covering 325 further unique tickers (329 including 4 that became candidates through another lens), plus about 20 more named in the reason text",
+            "severity": "major",
+            "fix_location": "builder_or_data"
+          },
+          {
+            "section": "6 Appendix B vs 4",
+            "quote": "These names were examined inside the discovery agents and rejected before candidate stage. ... | ai_infra_semis | UCTT | $1.68B; 5x=$175 is above the 2026 high; GM 16%, debt $635M; P~5% | ... | insider_founder | TROX | Insider buys tiny ($0.32M); creditor groups hired restructuring advisers (WSJ 2026-11-17); 10.5x net leverage. |",
+            "problem": "Contradictory statuses. UCTT is skeptic-screened in Section 4 (quant_leftovers, discovery 9%, 5x $180.75) but Appendix B lists it as rejected before candidate stage, with a different P5 (~5%) and 5x ($175). TROX is a Section-4 candidate (international_sec, 8%, not screened) and also an Appendix B pre-candidate reject (insider_founder, P5 ~6%). QVCG and URGN (both skeptic-screened) are also in Appendix B; their reason text explains this, but the intro statement is still false for them.",
+            "source_checked": "06_search/candidate_lens_map.json; sweep_workflow_output.json; ai_infra_semis.md l.236; insider_founder.md l.178; quant_leftovers.md l.12",
+            "correct_value": "Exclude tickers in candidate_lens_map.json from Appendix B, or annotate them, e.g. 'UCTT: rejected by this lens; advanced as a candidate by quant_leftovers and skeptic-screened (Section 4)'",
+            "severity": "major",
+            "fix_location": "builder_or_data"
+          },
+          {
+            "section": "3 (resolution table header)",
+            "quote": "Re-verified from primary source? ... | LEGN | Year-5 exit multiple | bear | yfinance 2026-12-09 EV/EBITDA: INCY 9.8x ... | yes |",
+            "problem": "The column renders the JSON flag independently_verified (the judge recomputed the figure), not 'primary source'. Rows backed only by yfinance show 'yes' (LEGN exit multiple, ERO copper deck, CRON exit multiple, TWI and KLIC calibration), although the judges themselves call yfinance secondary. EVER and ANGX exit multiples, equally yfinance-only, show 'no'.",
+            "source_checked": "05_calibration/runs/resolve_A.json and resolve_B.json resolutions[].independently_verified; 07_report/resolve_ANGX.md header ('yfinance ... both secondary')",
+            "correct_value": "Header 'Independently re-checked by the judge?', or derive a real primary-source flag per row",
+            "severity": "minor",
+            "fix_location": "builder_or_data"
+          },
+          {
+            "section": "3 (resolution table)",
+            "quote": "| MBUU | Near-term margin trajectory ('still falling' vs trough) | split | Q1T Ex-99.1 guide: ... Like-for-like H2-CY25 margin was 5.15% ($19.75M on $383.4M), so the guide is up ~55bp YoY. | yes |",
+            "problem": "The 2-sentence abridgement keeps only the bull-side evidence for a split ruling. It drops 'But legacy (ex-Saxdor) segment adj. EBITDA fell 10.4% ($15.16M vs $16.92M, 10-Q Note 18). Saxdor masks a still-declining legacy business.' resolve_MBUU.md adds that the bull's 'trough' is not yet evidenced. As abridged, the row reads like a bull win.",
+            "source_checked": "resolve_B.json MBUU resolutions[2].evidence; 07_report/resolve_MBUU.md row 3",
+            "correct_value": "Include the legacy-segment sentence (3 sentences, or a curated short-evidence field)",
+            "severity": "minor",
+            "fix_location": "builder_or_data"
+          },
+          {
+            "section": "3 (resolution table)",
+            "quote": "All bear facts verified: ... 2.75x/$15M distribution test. But ... | ... Bull's $514M needs a 12% margin and a perpetual ... | ... 10.9x at 2020-02-01, all at ... | ... <=5.1% in 8 of the last ...",
+            "problem": "first_sentences(evidence, 2, 300) cuts mid-clause or drops the half of the evidence that explains the ruling. No ruling is flipped, but the deciding fact is lost:\n- MBUU share count: the bull's -7.9% WASO point;\n- ANGX net cash: resolved ~+$220M, closer to the bear;\n- CAL exit multiple: the bull wins on the base and the bear on the bull-case cap;\n- TWI: '8 of the last 12';\n- GCO share count: the bear's 'flat' count is a numeric error;\n- PHAT GTN: 55-59% is FY guidance and the 9M GTN of 55.1% is inside it;\n- OMDA Cigna: 'the 12/31 date is not a cliff'.",
+            "source_checked": "resolve_A.json and resolve_B.json full evidence strings; matching resolve_{T}.md notes",
+            "correct_value": "Raise the cap or use a judge-written short ruling reason, so split rows show both sides and no row ends in '...'",
+            "severity": "minor",
+            "fix_location": "builder_or_data"
+          },
+          {
+            "section": "3 (resolution table)",
+            "quote": "| OMDA | Margin path and earnings quality (material weakness, interest share, allowance, one-offs) | split |",
+            "problem": "The JSON ruling 'split' disagrees with the judge's own table in resolve_OMDA.md row 4, which rules 'bear on the facts ... Margin resolved at 13% FY31 / 9% FY29'. The resolved value lies between bull 15%/10% and bear 12%/8%. All other 84 rulings match their md tables.",
+            "source_checked": "resolve_B.json OMDA resolutions[3].winner; 07_report/resolve_OMDA.md l.39",
+            "correct_value": "Align the two sources, e.g. 'bear (facts); margin split, closer to bear'",
+            "severity": "minor",
+            "fix_location": "builder_or_data"
+          },
+          {
+            "section": "3 (errors list)",
+            "quote": "**Errors found in the bull or red-team work and corrected at reconciliation:** ... - **ERO:** Model difference, not an error: my segment-calibrated rebuild (Furnas capex included) reaches 5x at about $7.6/lb ...",
+            "problem": "The list includes an item that declares itself not an error, and it is counted in the 102 errors (N_ERRORS, also cited in Section 0). Four items are Stage-1 pack errors (LEGN, PHAT, TWI, ERO), not bull or red-team errors.",
+            "source_checked": "resolve_A.json ERO numeric_errors_found[8]; LEGN[6], PHAT[6], TWI[7], ERO[7]",
+            "correct_value": "Heading 'Errors found in the bull, red-team or Stage-1 work'. Drop or relabel the ERO model note, giving 101 errors plus 1 model note.",
+            "severity": "minor",
+            "fix_location": "template"
+          },
+          {
+            "section": "4 (search table) and 6 (graveyard)",
+            "quote": "| PGEN | Precigen, Inc. | healthcare_launch | 9% | 6% | reject | ... and | PGEN | Search-sweep skeptic (reject, P5 6%) |",
+            "problem": "The skeptic's P5 is 5.5%. The 0-decimal pct() shows it as 6%, the same as FUN (6.6%, which the skeptic itself rounded down to 0.06).",
+            "source_checked": "06_search/skeptic_PGEN.md ('P5_touch_skeptic = 5.5%'); sweep_workflow_output.json (0.055); skeptic_oneliners.json (0.055)",
+            "correct_value": "5.5%",
+            "severity": "minor",
+            "fix_location": "builder_or_data"
+          },
+          {
+            "section": "4 (text and table)",
+            "quote": "The 16 candidates with the highest quick estimates each got an independent skeptic agent. ... | ADV | Advantage Solutions Inc. | quant_leftovers | 8% | not screened | below skeptic cut-off | |",
+            "problem": "RH was skeptic-screened at the same 8% quick estimate. The 16th slot was a tie, broken without a stated rule (RH is lens rank 3 vs ADV rank 4). ADV, ELMT, BKSY, SNDX, CTEV, STUB, TROX and HIMS are at the cut-off, not below it.",
+            "source_checked": "sweep_workflow_output.json screened/not_screened p5_touch_quick; quant_leftovers.md l.13-14",
+            "correct_value": "State that the 16th slot was a tie at 8% (RH screened; eight other 8% names not screened: 'tied at cut-off, not selected')",
+            "severity": "minor",
+            "fix_location": "template"
+          },
+          {
+            "section": "6 (graveyard intro)",
+            "quote": "Every name that was killed, or not advanced, at any stage, with a two-line reason from the file that decided it",
+            "problem": "Two groups are missing from the graveyard:\n- The 24 below-cut-off search candidates appear only in Section 4.\n- The five Stage-1 high-risk binary-biotech names set aside and not advanced (BHVN, OABI, OBIO, DTIL, YARW) appear nowhere in the report. They are in seen_r1.json, which the sweep used as its 'already examined in Stage 1' list.",
+            "source_checked": "01_screen/high_risk_biotech.json; 01_screen/screen_report.md l.72; 06_search/seen_r1.json; sweep_workflow_output.json not_screened",
+            "correct_value": "Narrow the claim to names that reached Stage-1 triage or later, and add the 5 high-risk-bucket names plus a pointer to the 24 not-screened candidates",
+            "severity": "minor",
+            "fix_location": "template"
+          },
+          {
+            "section": "6 Appendix B",
+            "quote": "| quant_leftovers | WHR | P5 ~4%. | ... | quant_leftovers | ENVA | Lender metrics: P5 ~5%. | ... | power_grid_nuclear | LTBR | Below $150M floor (cap $125.6M). |",
+            "problem": "The column is 'Reason rejected at discovery', but first_sentences(reason, 1, 200) leaves only a P5 number in 20 quant_leftovers rows (ENVA, EZPW, WHR, COLL, LOVE, MXL, IESC, CLMT, OLN, DNOW, JILL, ASTH, DXC, WU, RES, WGO, SLVM, NX, ABG, LEGH). Full WHR reason: dividend suspended, EPS guide halved; the $115 target needs ~$1.9B EBITDA at 7x vs ~$810M TTM. About 60 more rows lose the P5 or a material qualifier, e.g. LTBR 'Would be ~9% P5 if size were waived' and CNCK 'P5 would be ~9% but the stock is untradeable'. 80 of 318 reasons are truncated in total.",
+            "source_checked": "sweep_workflow_output.json lenses[].rejected[].reason",
+            "correct_value": "Use 2 sentences / about 300 characters, or a curated short reason per row",
+            "severity": "minor",
+            "fix_location": "builder_or_data"
+          }
+        ]
+      },
+      {
+        "part": "D_methodology_and_adversarial_read",
+        "file_written": "/home/user/git_day_2/10x_research_run/07_report/factcheck_D_methodology_and_adversarial_read.md",
+        "items_checked": 190,
+        "issues": [
+          {
+            "section": "7.4 (also 5.1, Section 0)",
+            "quote": "Survivorship in every base rate. The empirical universe is names listed today, so all historical rates (5.1-5.3) are biased upward. That makes the conclusion that the bar is out of reach conservative.",
+            "problem": "The direction of bias is asserted, not shown. Three biases push the other way. (a) The base_rates.py docstring itself says that excluding names now above $10B biases the rate DOWN. (b) A touch is measured as the maximum of month-end adjusted closes, but the bar is any-time trading at 5x; under GBM at 45-86% vol an any-time touch is 1.15-1.22x the month-end rate. (c) The anchor universe includes the 1,110 banks, insurers, REITs and asset managers that Stage 1 excluded. Re-running base_rates without them raises the 7-window median 5x-touch from 5.83% to 7.84% (mean 5.95% to 8.25%). In cond_obs the rate goes from 6.76% to 9.51% (n=30,677). Judges anchored on 5.8-6%, about 1/3 too low. Also, 5.3 is already survivorship-corrected, so calling it biased upward is incoherent.",
+            "source_checked": "05_calibration/base_rates.py docstring and download call; conditional_rates.py; cond_obs.pkl; px_monthly.pkl; universe_raw.csv industries; scratch base_rates_exfin.py and touch_sampling.py",
+            "correct_value": "Biases run both ways. Survivorship pushes the rates up. Three things push them down: names now above $10B are missing; touch is measured on month-end closes (about 15-20% below an any-time touch); and the anchor universe includes banks, insurers and REITs that the screen excluded (median 7.8% vs 5.8% without them). The net direction is uncertain. Even doubling every reconciled P5_touch leaves the maximum below 10%, so the conclusion does not depend on it.",
+            "severity": "major",
+            "fix_location": "template"
+          },
+          {
+            "section": "7.4",
+            "quote": "Start market cap is approximated as today's market cap × (start price / today's price), which ignores share-count changes. This affects the base-rate buckets, not any single-name number.",
+            "problem": "False. Single-name chains are anchored on cap buckets: TWI on the $150M-$1B bucket mean of 8.4%; MBUU x1.3 on the cond_obs cap $300M-1B cell; CAL x2.3 on a cap $300M-1B cohort; ERO's 9.5% on a cap $1-5B cell. The memos' 2x evidence is also cap-bucketed. Every other chain starts from the $150M-$5B anchor, whose membership depends on the approximation.",
+            "source_checked": "resolve_A.json / resolve_B.json probability_chain (TWI, MBUU, CAL, ERO); memo_MBUU, memo_TWI",
+            "correct_value": "...which ignores share-count changes. It shifts names between cap buckets, so it affects every base-rate anchor and therefore every single-name probability chain (directly for TWI, MBUU, CAL and ERO).",
+            "severity": "major",
+            "fix_location": "template"
+          },
+          {
+            "section": "7.3 / 7.4 (missing limitation)",
+            "quote": "Rate limits. IBKR allows about 30 requests a minute and SEC EDGAR is throttled, so agents made few calls. A usage limit interrupted 7 skeptic agents mid-run; all were re-run.",
+            "problem": "The binding limit is not stated. The shared web-search budget was exhausted mid-run. CRON, ERO and KLIC red-teams ran no searches and PHAT's was partial (4 of 12). Skeptics AAOI, APPS, GLXY, INOD, MRAM, NNE, QVCG, UPST and URGN had no or truncated search (9 of 16). 7.3 lists web search and transcripts as sources without this caveat.",
+            "source_checked": "03_redteam/{CRON,ERO,KLIC,PHAT}_bear.md; 06_search/skeptic_{AAOI,APPS,GLXY,INOD,MRAM,NNE,QVCG,UPST,URGN}.md budget notes",
+            "correct_value": "Add: Web-search budget exhausted. 4 of 12 red-team files (CRON, ERO, KLIC fully; PHAT partly) and 9 of 16 skeptic screens relied on SEC/IBKR/yfinance only. Post-earnings news, transcripts and some regulatory status were not checked there.",
+            "severity": "major",
+            "fix_location": "template"
+          },
+          {
+            "section": "7.4 (missing limitation); Section 3 Re-verified column",
+            "quote": "The calibration panel never ran ... The final probabilities are the bull, red-team and reconciliation estimates, not a three-lens panel.",
+            "problem": "Missing caveats. Every probability is a single LLM agent's judgemental multiplier chain (x0.35 to x2.3) with no calibration record. Reconciliation used one judge per name. The 'Re-verified: yes' flags are self-declared by that judge (an independently_verified output field). The run measured 102 errors across 24 bull/red-team files (~4 per file), and the reconciliation outputs had no second pass.",
+            "source_checked": "tenx-resolve.js schema and prompt; resolve_*.json; Section 3 error list",
+            "correct_value": "Add: Agent judgement, not measurement. All P5_touch values are single-agent judgemental adjustment chains on an empirical anchor. Reconciliation used one judge per name with self-reported re-verification flags. Bull and red-team files averaged ~4 logged errors each. Treat 1-2 point differences between names as noise.",
+            "severity": "major",
+            "fix_location": "template"
+          },
+          {
+            "section": "Section 1 ranking; Section 2; LEGN memo",
+            "quote": "LEGN ranks #2 of 12 on risk-adjusted asymmetry",
+            "problem": "Survivorship haircuts were applied inconsistently. Seven judges applied one (ANGX 0.80, KLIC 0.75, ERO 0.75, CRON 0.85, TWI 0.70, EVER 0.80, OMDA 0.75); five did not (LEGN, PHAT, MBUU, GCO, CAL). CAL instead applied x2.3 from a survivor-biased cohort. Anchors also vary (5.83-9.5%). Applying x0.775 to the five gives LEGN 2.7%, MBUU 2.6%, PHAT 2.6%, CAL 2.3% and GCO 1.9%. TWI (3.1%) would move to #2, and ranks 3-9 would sit within 2.3-2.7%. The memo set is unchanged, but the order is not robust.",
+            "source_checked": "resolve_A.json / resolve_B.json probability_chain for all 12; recomputation",
+            "correct_value": "Add a ranking note: judges applied the survivorship haircut inconsistently (7 of 12) and used different anchors (5.8-9.5%). Ranks 2-11 lie within ~1.5 points and are not statistically distinguishable. Qualify or drop '#2 of 12'.",
+            "severity": "major",
+            "fix_location": "template"
+          },
+          {
+            "section": "Header; 7.1; TWI memo",
+            "quote": "Every number in a table is read from a file written by a script or a research agent; see Section 7. / `/tmp/claude-0/s/834364320345/scratchpad/TWI/model.py`",
+            "problem": "The reconciliation and memo valuation models that produce the reconciled base cases and memo bridge tables exist only in a session /tmp scratchpad. They are not in the workspace or git. px_monthly.pkl and cond_obs.pkl are git-ignored. None of this is in 7.1. The TWI memo prints a /tmp path that will not exist for a reader.",
+            "source_checked": "resolve_*.md model paths; scratchpad listing; .gitignore; git status",
+            "correct_value": "Copy the judge models and outputs into the workspace (e.g. 07_report/models/{T}/), list them in 7.1, commit or hash the pickles, and replace the /tmp path in memo_TWI.md.",
+            "severity": "major",
+            "fix_location": "other"
+          },
+          {
+            "section": "7.4 (missing limitation)",
+            "quote": "Known Stage-1 gaps were carried into Stage 2 ... The bull and red-team agents resolved these from filings.",
+            "problem": "Section 3 records material Stage-1 data-pack errors, not just gaps, in 4 of 12 finalists. ERO: debt $55.7M vs $467.5M, a $1.5M D&A tag, and an 11.59x ceiling. PHAT: EV omitted the $387.5M RIF. TWI: TTM revenue mixed bases. LEGN: stale debt and cash. The ~3,250 names removed by automated gates (442 archetype, 75 runway, 22 dilution, 155 ceiling) were never reviewed and may include false negatives.",
+            "source_checked": "Section 3 Stage-1 pack error items; funnel_log.json s4/s5 exclusion counts",
+            "correct_value": "Add: Stage-1 data quality. Reconciliation found material XBRL-mapping errors in the Stage-1 packs of 4 of 12 finalists. Names removed by the automated gates were not manually reviewed, so the screen may have false negatives.",
+            "severity": "major",
+            "fix_location": "template"
+          },
+          {
+            "section": "7.1 s1 / 7.5 (undisclosed deviation)",
+            "quote": "US-listed equities (plus SEC-registered TSX/LSE names)",
+            "problem": "The mandate and STAGE1_PLAN include SEC-registered TSX/LSE names. s1 queried only NMS/NYQ/NGM/NCM/ASE, and the international_sec lens restricted itself to companies with a US listing. So TSX/LSE-only registrants were never screened. 7.5 does not disclose this.",
+            "source_checked": "01_screen/common.py LISTED; 06_search/international_sec.md; STAGE1_PLAN.md",
+            "correct_value": "Add to 7.5: 5. Universe: only NYSE/Nasdaq/NYSE American listings were screened. SEC-registered TSX/LSE names without a US exchange listing were not covered.",
+            "severity": "major",
+            "fix_location": "template"
+          },
+          {
+            "section": "7.2",
+            "quote": "Independent fact-check of this assembled report against the source files, by section; corrections applied before publishing (Agents: 0)",
+            "problem": "Internally inconsistent. The row claims corrections were applied while showing 0 agents. The report was built pre-fact-check (commit 327fb3b), and N_FACTCHECK counted 0 files. tenx-factcheck.js runs 4 agents.",
+            "source_checked": "build_final_report.py N_FACTCHECK; git log; tenx-factcheck.js",
+            "correct_value": "Rebuild after the fact-check so the count shows 4, and word the row: findings in 07_report/factcheck_*.md; accepted corrections applied and report rebuilt on <date>. Until then: fact-check pending.",
+            "severity": "major",
+            "fix_location": "template"
+          },
+          {
+            "section": "0",
+            "quote": "Why the high probabilities in the theses fell apart. Every name started with a story that implied large upside.",
+            "problem": "No thesis had a high probability. Bull P5_touch ranged from 2.5% to 8.0% (max 8.0%). The large upside came from Stage-1 screening ceilings of 6.8-13.1x, which screen_report calls a deliberately generous gate, not a price target.",
+            "source_checked": "Section 0 table; Section 1 bull P5 column; screen_report.md ceilings",
+            "correct_value": "Why the screen's upside did not hold up. Every name entered on a Stage-1 ceiling of 6.8-13.1x (a deliberately generous screening gate). Even the bull analysts put P5_touch at only 2.5-8%.",
+            "severity": "major",
+            "fix_location": "template"
+          },
+          {
+            "section": "0",
+            "quote": "In no case did the checks uncover value the market was missing.",
+            "problem": "Contradicted inside the report. The MBUU memo calls its ~1.94x probability-weighted outcome (~14%/yr) a value case. Reconciliation raised the red-team P5_touch for 12 of 12 names and the base case for 10 of 12. The bull won rulings on MBUU, TWI, CRON and EVER.",
+            "source_checked": "memo_MBUU; Section 1 red-team vs reconciled columns; Section 3 rulings",
+            "correct_value": "In no case did the checks uncover a credible path to 5x. The reconciliation found the red-team too harsh in places (it raised every red-team P5_touch and 10 of 12 base cases), and MBUU's ~1.9x is a value case, but none approaches the mandate.",
+            "severity": "major",
+            "fix_location": "template"
+          },
+          {
+            "section": "0",
+            "quote": "Three independent lines of evidence say the bar cannot be met by searching harder with public information.",
+            "problem": "'Cannot' overstates. Two of the lines are model bounds and the third tested only price and size features. The search itself was bounded: Stage-1 automated gates had error-prone tags, TSX/LSE-only registrants were unscreened, lenses were capped at 6 candidates, and 9 of 16 skeptics ran without web search. (Extends factcheck_A #9.)",
+            "source_checked": "structural_bounds.json; conditional_rates.py features; sweep script candidate cap",
+            "correct_value": "Two model bounds and one empirical test all indicate that a >50% estimate would be implausible for any single name found with public information, so further searching of the same kind is very unlikely to change the answer.",
+            "severity": "major",
+            "fix_location": "template"
+          },
+          {
+            "section": "0 vs 7.5",
+            "quote": "I stopped after one extra, bounded search round, as committed at the start of the run. / It then stopped on the evidence in Section 5, as stated at the start of the run.",
+            "problem": "Two different stopping rationales are given. The Section 5 evidence was produced mid-run: committed 23:08-23:11 UTC during the sweep resume, which started at 23:05:54 UTC. So it could not have been stated at the start. No commitment is recorded in the workspace.",
+            "source_checked": "git log cc593ab, 72e2c1b; sweep run record startTime",
+            "correct_value": "Use one statement in both places: I ran one bounded extra round, then stopped because the Section 5 evidence (computed during that round) showed...",
+            "severity": "minor",
+            "fix_location": "template"
+          },
+          {
+            "section": "7.1",
+            "quote": "Funnel: 3,285 names → 1,865 → 811 → 206 → 35 → 12.",
+            "problem": "The funnel omits the 5Y-ceiling gate (206 to 51; 155 failed) and the 51 to 35 triage cut. The s4 description omits strict archetype confirmation, which removed 442 of the 605 names s4 excluded.",
+            "source_checked": "funnel_log.json; screen_report.md §2",
+            "correct_value": "3,285 → 1,865 → 811 → 206 → 51 (5Y ceiling ≥5x) → 35 → 12; add 'strict archetype confirmation on SEC data (442 removed)' to the s4 description.",
+            "severity": "minor",
+            "fix_location": "template"
+          },
+          {
+            "section": "7.1",
+            "quote": "s6_triage.py and s6b_web_notes.py: 8-K Ex-99.1 press-release scan, web triage with sources, and IBKR price cross-checks.",
+            "problem": "s6b performs no triage. It hard-codes the orchestrator's own verdicts and IBKR prices, and 9 drops were 'PRE-DROPPED ON DATA'. The 23 triage removals were single-orchestrator judgements, and some outscored shortlisted names (ZUMZ 86, IMXI 77, SHOE 76 vs ANGX 52, PHAT 53). 00_env/verify_env.py is not listed.",
+            "source_checked": "01_screen/s6b_web_notes.py docstring, NOTES, IBKR_RAW; screen_report.md scores",
+            "correct_value": "s6b_web_notes.py records the orchestrator's own web-search and IBKR triage (hand-entered verdicts with sources). The 23 triage removals were not independently reviewed. List verify_env.py.",
+            "severity": "minor",
+            "fix_location": "template"
+          },
+          {
+            "section": "7.3",
+            "quote": "Interactive Brokers connector: contract search, real-time price snapshots (all P0 values)",
+            "problem": "The FLNC skeptic used the yfinance close of $5.47 (5x $27.35) instead of the IBKR $5.62. The INOD skeptic used a $31.25 mid (5x $156.3) instead of the IBKR last of $30.76.",
+            "source_checked": "06_search/skeptic_FLNC.md, skeptic_INOD.md; Section 4 table",
+            "correct_value": "...real-time price snapshots (every deep-dive P0; two skeptic screens used a yfinance close (FLNC) or bid/ask mid (INOD))",
+            "severity": "minor",
+            "fix_location": "template"
+          },
+          {
+            "section": "7.4",
+            "quote": "Prices are as of 2026-12-09 (IBKR timestamps are in each file). All probabilities are relative to those prices.",
+            "problem": "The basis is mixed. Bull P0s are intraday (18:02-19:02 UTC). Reconciliation P0s are ~20:59 UTC closes, except KLIC: after-hours, 22:58:36 UTC, $60.16 vs a $58.95 prior close. Skeptic P0s include after-hours prints (UCTT $36.15 vs a $35.64 close; RH at 22:46 UTC). Each is a single-day print.",
+            "source_checked": "R1 bull p0_source_ts; resolve_KLIC.md header; skeptic price rows",
+            "correct_value": "Prices are single IBKR prints on 2026-12-09: intraday for bull files, the close (~20:59 UTC) for reconciliation except KLIC (after-hours, 22:58 UTC), and mixed intraday/after-hours for skeptic screens.",
+            "severity": "minor",
+            "fix_location": "template"
+          },
+          {
+            "section": "0 and 3",
+            "quote": "102 numeric or assumption errors were found and corrected during reconciliation.",
+            "problem": "10 of the 102 are P0-timing restatements that Section 1 treats as legitimate (KLIC's is against an after-hours print). 'Corrected' also overstates: the bull and red-team files and Section 1 columns are unchanged.",
+            "source_checked": "Section 3 error list (10 P0 items); Section 1 P0 note",
+            "correct_value": "102 discrepancies were logged at reconciliation (92 substantive errors plus 10 P0-timing restatements). The reconciled figures reflect them; the bull and red-team files and columns are shown as originally written.",
+            "severity": "minor",
+            "fix_location": "template"
+          },
+          {
+            "section": "7.2 / header",
+            "quote": "Agents column: 18, 26 (+7 re-runs), 6, 5, 1",
+            "problem": "These counts are typed into the template, which contradicts the header claim that every table number is read from a file. They match agentCount today, but nothing enforces it. Also undisclosed: memos.json shows 4 of 5 memo agents served from cache (the workflow ran twice).",
+            "source_checked": "narrative_template.md 7.2; agentCount fields in workflow JSONs",
+            "correct_value": "Read agentCount from each workflow JSON in the builder, as is done for N_RESOLVED.",
+            "severity": "minor",
+            "fix_location": "builder_or_data"
+          },
+          {
+            "section": "4 / Appendix B",
+            "quote": "318 further names were examined and rejected inside the lens agents before reaching the candidate stage (Appendix B).",
+            "problem": "318 is a count of rows. 27 tickers appear twice, so there are 291 unique tickers. 4 of them (UCTT, URGN, TROX, QVCG) did reach the candidate stage via another lens. 14 more tickers are bundled in '(also ...)' rows.",
+            "source_checked": "sweep_workflow_output.json lenses[].rejected vs screened",
+            "correct_value": "318 lens-level rejection notes covering 291 tickers (4 of which surfaced as candidates via another lens), plus 14 tickers named in grouped rows.",
+            "severity": "minor",
+            "fix_location": "builder_or_data"
+          },
+          {
+            "section": "6",
+            "quote": "Every name that was killed, or not advanced, at any stage, with a two-line reason",
+            "problem": "The table omits the 24 below-cut-off sweep candidates, the lens-level rejects and the ~3,250 Stage-1 automated exclusions.",
+            "source_checked": "Section 6 table vs Section 4, Appendix B, funnel_log.json",
+            "correct_value": "Every name killed at Stage 3, at Stage-1 triage, or by a search-sweep skeptic. The other exclusions are in Section 4, Appendix B and 01_screen/screen_report.md.",
+            "severity": "minor",
+            "fix_location": "template"
+          },
+          {
+            "section": "7.1 / screen_report.md §2 (Stage-1 cross-check)",
+            "quote": "−1,110 structural industries (banks, insurers, REITs, asset mgmt, shells); −813 ADV < $2M; −6 no SEC CIK",
+            "problem": "These overlapping counts are presented as if sequential. They sum to 1,929, but only 1,420 names were removed. 503 names hit both the industry and ADV rules, and all 6 no-CIK names also hit another rule.",
+            "source_checked": "universe_raw.csv recomputed with s1 rules; funnel_log.json s1 exclusion_counts",
+            "correct_value": "−1,110 structural industries; −310 more on ADV < $2M (813 in total, overlapping); 0 more on no CIK (6 in total, all overlapping). Or label the counts as overlapping (fix in s8_report.py).",
+            "severity": "minor",
+            "fix_location": "other"
+          }
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "part": "A_headline_exec_calibration",
+        "section": "0 Bottom line",
+        "quote": "The highest probability anyone assigned during the run: ... | Best search-sweep candidate (skeptic) | 12% |",
+        "problem": "False as framed. The discovery lenses assigned higher quick P5_touch values than any skeptic: AAOI 15%, UPST 14%. The 12% row is correct for its label, but the lead-in says 'anyone'.",
+        "source_checked": "06_search/sweep_workflow_output.json result.screened[].candidate.p5_touch_quick (AAOI 0.15, UPST 0.14)",
+        "correct_value": "Add a row 'Search-sweep discovery quick estimate: 15% (AAOI)', or reword the lead-in to 'highest probability at each stage of the deep-dive and skeptic process'",
+        "severity": "major",
+        "fix_location": "template"
+      },
+      {
+        "part": "A_headline_exec_calibration",
+        "section": "0 Bottom line (why fell apart)",
+        "quote": "KLIC: revenue above every prior peak, driven by a China capacity build;",
+        "problem": "Misstates the source. FY26 revenue is $1,182.9M, about 22% below the FY21 peak of $1,517.7M. What exceeds every prior peak is FY27 consensus revenue ($1.69B).",
+        "source_checked": "03_redteam/KLIC_bear.md l.307, l.354, l.206; 07_report/resolve_KLIC.md l.244; R1 bull ttm_revenue_musd 1182.9",
+        "correct_value": "KLIC: FY27 consensus revenue ($1.69B) above every prior peak, after a China ball-bonder capacity build",
+        "severity": "major",
+        "fix_location": "template"
+      },
+      {
+        "part": "A_headline_exec_calibration",
+        "section": "0 Bottom line (why fell apart)",
+        "quote": "MBUU: 7-9x EBITDA, against the 4.0-4.6x it was paid at peak margins;",
+        "problem": "Repeats a red-team claim the reconciliation refuted. resolve_MBUU error #7: FY17-19 traded at 7.9-10.8x GAAP EBITDA on 16.4-16.7% margins ('high margins and high multiples did coincide'), and the exit-multiple issue was ruled for the bull. The claim that survives is narrower: >=7x has never been paid on >=$250M of EBITDA.",
+        "source_checked": "07_report/resolve_MBUU.md l.25 (issue 6, winner bull), l.44 (error 7), l.158; 03_redteam/MBUU_bear.md l.276, l.331",
+        "correct_value": "MBUU: 5x ($103.30) is above its $93 all-time high (~$2.13B FD equity vs a ~$1.95B peak cap) and needs >=7x on near-record EBITDA, a multiple never paid on >=$250M of EBITDA",
+        "severity": "major",
+        "fix_location": "template"
+      },
+      {
+        "part": "A_headline_exec_calibration",
+        "section": "0 Bottom line (why fell apart)",
+        "quote": "GCO: 1.3x its highest market cap since it sold Lids in 2021;",
+        "problem": "Uses the red-team's 1.32x, which the reconciliation corrected to 1.36x (peak about $1.08B, not $1.11B); 1.36x rounds to 1.4x. The sources date the post-Lids peak to Nov-2021; they do not say Lids was sold in 2021.",
+        "source_checked": "03_redteam/GCO_bear.md l.18; 07_report/resolve_GCO.md l.57 (error 7), l.143, l.204",
+        "correct_value": "GCO: 1.36x its post-Lids peak market cap (about $1.08B, Nov-2021)",
+        "severity": "major",
+        "fix_location": "template"
+      },
+      {
+        "part": "A_headline_exec_calibration",
+        "section": "1 Executive summary table (MBUU row, Primary risk)",
+        "quote": "Margins are still falling (5.7% in Q1T and in the H2-CY26 guide).",
+        "problem": "Shows a red-team claim that the reconciliation listed as a bear error: a seasonal mis-comparison. The like-for-like H2-CY25 margin was 5.15%, so the 5.7% guide is about +55bp YoY. The row's status column says '(reconciled)', but the risk text is unreconciled and has no caveat.",
+        "source_checked": "07_report/resolve_MBUU.md l.22 (issue 3), l.42 (error 5), l.159; resolve_B numeric_errors_found MBUU",
+        "correct_value": "Flag or replace, e.g. 'Legacy-segment adj. EBITDA -10.4% YoY ex-Saxdor; consolidated H2 margin guide 5.7% is up ~55bp YoY only because of Saxdor'",
+        "severity": "major",
+        "fix_location": "builder_or_data"
+      },
+      {
+        "part": "A_headline_exec_calibration",
+        "section": "0 Bottom line (options)",
+        "quote": "A \">50% chance of 2x\" bar would also fail on this list as it stands.",
+        "problem": "Unsupported. The run never estimated P(touch 2x). For MBUU the reconciler's scenarios are bear 0.96x / base 2.24x / bull 4.85x, with P(bull) 0.07 and a weighted 1.94x. That implies base weight ~0.55, so about 62% of the mass is at Year-5 outcomes >=2.24x, and a 2x touch is more likely still. MBUU plausibly clears a >50% 2x bar.",
+        "source_checked": "07_report/resolve_MBUU.md l.91, l.111; resolve_B MBUU probability_chain (P(Bull) 0.07)",
+        "correct_value": "No P(2x) was estimated. Only MBUU (2.24x) has a reconciled base case >=2x, and it might clear a >50% 2x bar. Alternatively, compute P(2x) first.",
+        "severity": "major",
+        "fix_location": "template"
+      },
+      {
+        "part": "A_headline_exec_calibration",
+        "section": "0 Bottom line (why I stopped, line 3) and 5.3",
+        "quote": "Why it doesn't count: that cell is a survivorship artifact. ... Corrected for this, the cell's real rate is about 20.1% to 25.9%.",
+        "problem": "Overclaims. The zero-skill null with the same filter gives 30.5-33.4%, not the observed 55.3%. Under the script's own test ('If the null reproduces the observed rate...'), the null does not reproduce it; it accounts for only ~55-60% of the observed rate. The script calls the correction 'Crude', and its whole-population check shows the GBM null under-predicts touches (7.03% observed vs 2.49%/4.64%).",
+        "source_checked": "05_calibration/survivorship_check.json (observed 0.5534; null selected 0.3054/0.3342; whole_population_check); survivorship_check.py docstring and comment",
+        "correct_value": "Much of that cell's rate is a survivorship effect: a zero-skill model with the same filter already gives 30.5-33.4%. A crude correction puts the point-in-time rate at about 20-26%, still well below 50%.",
+        "severity": "major",
+        "fix_location": "template"
+      },
+      {
+        "part": "A_headline_exec_calibration",
+        "section": "0 Bottom line (why I stopped, line 3)",
+        "quote": "3. **No group of stocks identifiable in advance has done it.**",
+        "problem": "Generalizes beyond the test. Only cells built from five price/size features (cap, vol, momentum, drawdown, price) were searched, with no fundamental or catalyst features. One tested cell did exceed 50% in-sample (55.3%; 52.8% excluding the 2020 crash starts).",
+        "source_checked": "05_calibration/conditional_rates.py feature set; conditional_rates.json cells_above_50pct; survivorship_check.json observed_excluding_2020_crash_starts",
+        "correct_value": "No group defined by price, size, volatility, momentum or drawdown at the start has done it once survivorship is corrected.",
+        "severity": "major",
+        "fix_location": "template"
+      },
+      {
+        "part": "A_headline_exec_calibration",
+        "section": "0 Bottom line and 5.2",
+        "quote": "across 46,187 stock-start observations (2011-2021, $150M-$5B start caps) / Starts are every 3 months from 2011-12 to 2021-09",
+        "problem": "Wrong sample period. The code skips starts with fewer than 36 months of history (i0 < 36), and the price panel begins 2010-11, so the first usable start is 2013-12. cond_obs.pkl has starts 2013-12 to 2021-09 (32 starts, matching n_starts = 32); survivorship by_start also begins 2013-12.",
+        "source_checked": "05_calibration/conditional_rates.py; cond_obs.pkl (start.min = 2013-12, 32 unique); conditional_rates.json overall.n_starts = 32",
+        "correct_value": "start dates Dec-2013 to Sep-2021 (32 starts; earlier starts lack 36 months of history). Fix the conditional_rates.py docstring too.",
+        "severity": "major",
+        "fix_location": "template"
+      },
+      {
+        "part": "A_headline_exec_calibration",
+        "section": "0 Bottom line (why I stopped)",
+        "quote": "Three independent lines of evidence say the bar cannot be met by searching harder with public information.",
+        "problem": "Lines 1 and 2 are not independent: both come from structural_bounds.py and both are expected-return arguments, with line 2 the GBM version of line 1. 'Cannot' is also stronger than the evidence, which shows an implausibly high required expected return, not impossibility.",
+        "source_checked": "05_calibration/structural_bounds.json method",
+        "correct_value": "Two model bounds and one empirical test all indicate that the bar is very unlikely to be met by searching harder with public information.",
+        "severity": "minor",
+        "fix_location": "template"
+      },
+      {
+        "part": "A_headline_exec_calibration",
+        "section": "0 Bottom line (why I stopped, line 1)",
+        "quote": "The market's own pricing caps it at about 25.4%. ... A >50% estimate is therefore a claim that the market misprices the stock very badly.",
+        "problem": "The heading says the bar's real-world probability is capped, but 25.4% caps only the risk-neutral probability. Applied under the real-world measure with a constant expected return mu, Doob gives P <= e^(muT)/5, which allows 50% at mu >= ln(2.5)/5 = 18.3%/yr. On its own the bound implies only an expected return of at least ~18%/yr; the 'very badly' magnitude comes from the GBM line.",
+        "source_checked": "structural_bounds.json; own derivation",
+        "correct_value": "Risk-neutral touch probability <= 25.4%. A >50% real-world estimate needs an expected return of at least ~18%/yr (model-free) and about 34%/yr or more under GBM.",
+        "severity": "minor",
+        "fix_location": "template"
+      },
+      {
+        "part": "A_headline_exec_calibration",
+        "section": "0 Bottom line (why I stopped, line 2)",
+        "quote": "2. **It needs expected returns of about 34-84% a year.**",
+        "problem": "The range spans only the tabulated vols of 30-150%. Below 30% vol the needed drift falls to 32-33% (limit ln5/5 = 32.2%); above 150% it exceeds 84% (128.5% at 200% vol). The body never says that 84% is the 150%-vol case.",
+        "source_checked": "recomputed GBM first-passage solve",
+        "correct_value": "about 32-34%/yr for low-vol stocks, rising to 54%/yr at 100% vol and 84%/yr at 150% vol",
+        "severity": "minor",
+        "fix_location": "template"
+      },
+      {
+        "part": "A_headline_exec_calibration",
+        "section": "0 Bottom line and 5.2",
+        "quote": "I searched 800 combinations of features known at the start / I tested 800 cells of features known at the start",
+        "problem": "1,025 non-empty cells were searched; 800 is the count with n >= 100, so the data snooping is understated. The vol and momentum quintile breakpoints are pooled across all start dates, a minor look-ahead.",
+        "source_checked": "conditional_rates.py; recount from cond_obs.pkl (1,025 / 800)",
+        "correct_value": "searched 1,025 cells (800 with n >= 100); quintiles use breakpoints pooled across start dates",
+        "severity": "minor",
+        "fix_location": "template"
+      },
+      {
+        "part": "A_headline_exec_calibration",
+        "section": "5.1",
+        "quote": "These are Yahoo monthly adjusted closes for the 3,285 names listed today at $150M-$10B ... They count survivors only, so the rates are biased upward.",
+        "problem": "Omits the offsetting downward bias the script itself names: names that grew past $10B are absent. Also, only 3,282 of the 3,285 names have prices.",
+        "source_checked": "05_calibration/base_rates.py docstring; base_rates.json n_tickers_with_prices 3282",
+        "correct_value": "Survivorship pushes the rates up and the $10B cap pushes them down; survivorship is likely the larger effect. 3,282 names have prices.",
+        "severity": "minor",
+        "fix_location": "template"
+      },
+      {
+        "part": "A_headline_exec_calibration",
+        "section": "5.3",
+        "quote": "Dividing the observed rate by that inflation gives a point-in-time estimate of **20.1% to 25.9%** for the best cell.",
+        "problem": "Omits the script's caveats: the estimate is labelled 'Crude', and the whole-population check shows the GBM null under-predicts touches (7.03% observed vs 2.49%/4.64%), so the inflation factor is uncertain.",
+        "source_checked": "survivorship_check.py comment; survivorship_check.json whole_population_check",
+        "correct_value": "Add the 'crude estimate' caveat and the whole-population under-prediction (7.0% observed vs 2.5-4.6% simulated).",
+        "severity": "minor",
+        "fix_location": "template"
+      },
+      {
+        "part": "A_headline_exec_calibration",
+        "section": "1 Executive summary",
+        "quote": "A score of about 5 corresponds to about a 2% chance of touching 10x.",
+        "problem": "A score of 5 maps to P10 = 0.001 x 500^(4/9) = 1.58%.",
+        "source_checked": "build_final_report.py feas(); recompute",
+        "correct_value": "about a 1.6% chance",
+        "severity": "minor",
+        "fix_location": "template"
+      },
+      {
+        "part": "A_headline_exec_calibration",
+        "section": "1 Executive summary and probability tables",
+        "quote": "GCO ... 0.2% / 0.2% (P10) with Feasibility 2.3; TWI 298; KLIC 3,152; ANGX $4.5",
+        "problem": "Round-half-even formatting: GCO reconciled P10 is 0.25% but is shown as 0.2%, which is inconsistent with its 2.3 score (0.2% would give 2.0). Market caps 298.5 and 3,152.5 are rounded down. ANGX P0 is printed as $4.5 because of the :g format.",
+        "source_checked": "resolve_B GCO final_p10_touch 0.0025; R1 bull market_cap_musd and p0",
+        "correct_value": "GCO P10 0.25%; market caps 299 and 3,153; $4.50",
+        "severity": "minor",
+        "fix_location": "builder_or_data"
+      },
+      {
+        "part": "A_headline_exec_calibration",
+        "section": "1 Probability detail",
+        "quote": "The calibration panel only runs for names that are not Kill and have a red-team P5_touch of 20% or more. No name reached that gate, so the panel never ran.",
+        "problem": "The gate logged for R1 also had '(top 3 always)'. The report leaves this out and does not explain why the override did not fire for ANGX/LEGN/PHAT (presumably because they were Kill).",
+        "source_checked": "05_calibration/runs/R1_workflow_output.json logs[0]; R1 workflowProgress (no calibration agents)",
+        "correct_value": "...not Kill and red-team P5 >= 20% (R1 also always admitted its top 3 non-Kill names); all 12 were Kill, so the panel never ran",
+        "severity": "minor",
+        "fix_location": "template"
+      },
+      {
+        "part": "A_headline_exec_calibration",
+        "section": "0 Bottom line (why fell apart)",
+        "quote": "GCO: a tax refund inside FCF.",
+        "problem": "Listed as a one-off inside profits being capitalised, but the reconciliation ruled that the refund falls outside the bull's TTM window and 'the bull's TTM ex one-offs of ~$38-39M stands'. The error was only the FY26 FCF citation.",
+        "source_checked": "07_report/resolve_GCO.md l.23 (issue 2); 02_dossiers/GCO_bull.md l.44",
+        "correct_value": "GCO: an FY26 FCF figure ($83.7M) that included a $58.7M tax refund (the bull's TTM figure excluded it), or drop GCO from this bucket",
+        "severity": "minor",
+        "fix_location": "template"
+      },
+      {
+        "part": "A_headline_exec_calibration",
+        "section": "0 Bottom line (why fell apart)",
+        "quote": "CAL: the all-time high;",
+        "problem": "Listed under 'a market cap or multiple the company has never had', but 5x ($44.50) equals the all-time high to the cent ($44.51 intraday, 2024-08-23), so CAL has traded there. The reconciliation also found the bear's '8x above every print' false (10-12x in 2014-18).",
+        "source_checked": "03_redteam/CAL_bear.md l.11; 07_report/resolve_CAL.md l.7, l.24",
+        "correct_value": "CAL: 5x equals its all-time high ($44.51, Aug-2024), reached when EBIT was ~3x today's (or move CAL out of this bucket)",
+        "severity": "minor",
+        "fix_location": "template"
+      },
+      {
+        "part": "A_headline_exec_calibration",
+        "section": "0 Bottom line (why fell apart)",
+        "quote": "EVER: one carrier at 34%; ... KLIC: two Chinese OSATs at 29.6%.",
+        "problem": "Stronger than the sources. EVER's 34% customer is undisclosed (UNVERIFIED) and the sources say 'one customer'. The red-team lists Haoseng's identity (OSAT vs distributor) as UNVERIFIED, and the reconciliation says 'Two Chinese customers'.",
+        "source_checked": "03_redteam/EVER_bear.md l.217, l.424; resolve_EVER l.244; 03_redteam/KLIC_bear.md l.28; resolve_KLIC l.251",
+        "correct_value": "EVER: one customer at 34%; KLIC: two Chinese customers at 29.6% of revenue",
+        "severity": "minor",
+        "fix_location": "template"
+      },
+      {
+        "part": "A_headline_exec_calibration",
+        "section": "0 Bottom line (why I stopped)",
+        "quote": "I stopped after one extra, bounded search round, as committed at the start of the run.",
+        "problem": "Cannot be verified from the workspace. No file or commit from before the sweep records a stopping commitment (STAGE1_PLAN.md has none).",
+        "source_checked": "01_screen/STAGE1_PLAN.md; git log",
+        "correct_value": "Cite where the commitment was recorded, or say it was stated to the user and is not recorded in the workspace",
+        "severity": "minor",
+        "fix_location": "template"
+      },
+      {
+        "part": "B_memos",
+        "section": "Section 2 intro (line 143)",
+        "quote": "they have the strongest reconciled base cases and the clearest falsifiable kill criteria",
+        "problem": "The memo names are chosen by the builder's sort (verdict, then best P5, then base), not by base case. PHAT's reconciled base (1.07x) is the lowest of all 12 names and ANGX's (1.13x) is the third-lowest. CAL 1.87x, OMDA 1.78x, GCO 1.72x, EVER 1.65x and KLIC 1.57x all exceed every memo name except MBUU (2.24x).",
+        "source_checked": "Section 1 table; 07_report/build_final_report.py (sort key, MEMOS token); resolve files",
+        "correct_value": "they rank highest on reconciled P5_touch (risk-adjusted asymmetry); their reconciled base cases range from 1.07x (PHAT) to 2.24x (MBUU), and several names without memos have higher bases",
+        "severity": "major",
+        "fix_location": "template"
+      },
+      {
+        "part": "B_memos",
+        "section": "TWI memo, 'At a 2x bar ($9.08)'",
+        "quote": "2x at Y5 needs $145M of FY31 EBITDA at 6.0x (an 8.8% margin, the bull base the reconciliation rejected)",
+        "problem": "The bull base margin was 8.0% ($136M on $1.70B), not 8.8%. resolve_TWI's sensitivity table shows the bull's operating inputs with the resolved net debt and dilution already give 2.13x, above 2x. The $145M holds FY31 net debt at $218M and ignores the extra FCF from higher EBITDA. Re-running the unchanged resolve model on $1.65B, 2x needs ~8.1% ($134M) on a ramped margin path, or ~8.5% ($140M) if only FY31 changes.",
+        "source_checked": "07_report/resolve_TWI.md FY31 bridge and sensitivities ('Bull's full operating inputs ... 2.13x'); 02_dossiers/TWI_bull.md s.5; re-run of scratchpad/TWI/model.py",
+        "correct_value": "2x at Y5 needs a FY31 margin of ~8.1-8.5% on $1.65B (~$134-140M EBITDA) at 6.0x, roughly the bull base (8.0% on $1.70B gives 2.13x) that the reconciliation rejected, or ~8.1x on the base's $107M",
+        "severity": "major",
+        "fix_location": "memo_file"
+      },
+      {
+        "part": "B_memos",
+        "section": "Section 2 intro and memo headers/kill-criteria lines (ANGX, LEGN, PHAT; also MBUU, TWI)",
+        "quote": "Treat them as watchlist research, not as buy recommendations at your bar. / Breaching any one removes ANGX from the watchlist. / Hitting any one removes LEGN from the watchlist.",
+        "problem": "The 'watchlist' framing contradicts the reconciled verdicts. resolve_LEGN says 'Why not Watchlist Only', resolve_PHAT says 'This is not \"Watchlist Only\"', resolve_MBUU calls a watchlist slot 'not warranted', resolve_TWI says 'Not Watchlist', and resolve_ANGX gives a straight KILL. The MBUU and TWI memos disclose this; ANGX, LEGN and PHAT do not. Each memo still states Kill.",
+        "source_checked": "07_report/resolve_{ANGX,LEGN,MBUU,PHAT,TWI}.md verdict sections",
+        "correct_value": "Use 'research memo (Kill; not on the watchlist)' and 'any trip confirms the Kill' instead of 'removes X from the watchlist', or add the resolve's not-watchlist ruling to the ANGX, LEGN and PHAT memos",
+        "severity": "minor",
+        "fix_location": "memo_file"
+      },
+      {
+        "part": "B_memos",
+        "section": "ANGX memo, 'What must be true for 10x'",
+        "quote": "FY31 revenue >= $2.5-2.8B (37-39% CAGR",
+        "problem": "From the $545.6M base, $2.5B is a 35.6% 5-year CAGR and $2.8B is 38.7%. The range is copied from ANGX_bull.md s.5.",
+        "source_checked": "02_dossiers/ANGX_bull.md s.5; recomputed",
+        "correct_value": "(~36-39% CAGR",
+        "severity": "minor",
+        "fix_location": "memo_file"
+      },
+      {
+        "part": "B_memos",
+        "section": "LEGN memo, consistency checks",
+        "quote": "P5_terminal = 0.07 x 0.30 = 2.0%",
+        "problem": "0.07 x 0.30 = 2.1%. Resolve rounds the product to ~0.02, and the stated product is wrong.",
+        "source_checked": "07_report/resolve_LEGN.md probability section; arithmetic",
+        "correct_value": "P5_terminal = 0.07 x 0.30 ≈ 2.1% (resolve: ~2%)",
+        "severity": "minor",
+        "fix_location": "memo_file"
+      },
+      {
+        "part": "B_memos",
+        "section": "TWI memo, 'Weighting and earlier stages'",
+        "quote": "Probability-weighted Y5 is **~1.09x** (resolve), inside the outside-view median terminal multiple of 1.1-1.8x",
+        "problem": "1.09x is just below the 1.1-1.8x band, not inside it. The base_rates.json window medians run 1.145-1.804. The wording is carried over from resolve_TWI.",
+        "source_checked": "05_calibration/base_rates.json; 07_report/resolve_TWI.md",
+        "correct_value": "at the bottom of (just below) the outside-view median terminal multiple of ~1.1-1.8x",
+        "severity": "minor",
+        "fix_location": "memo_file"
+      },
+      {
+        "part": "B_memos",
+        "section": "TWI memo, risk 4 'Refinancing and dilution'",
+        "quote": "Gross leverage is ~5.9x FY26E continuing EBITDA even after the ITM close",
+        "problem": "The memo cites TWI_bear.md s.2, but ~5.9x comes from TWI_bull.md (~$330M gross debt / ~$56M FY26E EBITDA). TWI_bear.md s.2 gives 5.5-8.5x at the trough on $51-61M EBITDA. The citation is wrong and the bear's wider range is omitted.",
+        "source_checked": "02_dossiers/TWI_bull.md line 98; 03_redteam/TWI_bear.md line 198",
+        "correct_value": "Gross leverage is ~5.9x (TWI_bull.md; the bear puts it at 5.5-8.5x, TWI_bear.md s.2)",
+        "severity": "minor",
+        "fix_location": "memo_file"
+      },
+      {
+        "part": "B_memos",
+        "section": "MBUU memo, risk 1",
+        "quote": "Malibu-segment units were 505 vs 538, net price per unit -3.2% ... (resolve ruling 4, verified)",
+        "problem": "Resolve ruling 4 verified segment sales/EBITDA and the MCFT comparison only. The unit counts (505 vs 538) and the -3.2% net price per unit come from MBUU_bear.md and were not re-verified in resolve.",
+        "source_checked": "07_report/resolve_MBUU.md ruling 4 and 'cited, not re-verified' list; 03_redteam/MBUU_bear.md",
+        "correct_value": "Cite units and $/unit to MBUU_bear.md; keep 'resolve ruling 4, verified' for segment EBITDA -46.5% and the MCFT figures",
+        "severity": "minor",
+        "fix_location": "memo_file"
+      },
+      {
+        "part": "B_memos",
+        "section": "MBUU memo, 'The rough odds of 2x are below 50%'",
+        "quote": "the 52 pre-2016-06 starts that did not span the COVID boom managed only 25.0% / 15.4%",
+        "problem": "The statistics reproduce (n=52, 25.0% / 15.4%, zero 5x hits), but the description is wrong. With 60-month windows, the 2015-09, 2015-12 and 2016-03 starts (23 of the 52) run to Sep-2020 through Mar-2021, inside the COVID rally, and they hold 8 of the 13 2x touches. Only the 29 starts through 2015-06 end before the boom.",
+        "source_checked": "05_calibration/cond_obs.pkl (per-start breakdown recomputed)",
+        "correct_value": "the 52 starts before 2016-06, most of whose windows ended before or early in the COVID boom, managed only 25.0% / 15.4% (or restrict to starts <=2015-06)",
+        "severity": "minor",
+        "fix_location": "memo_file"
+      },
+      {
+        "part": "B_memos",
+        "section": "MBUU memo, risk 4",
+        "quote": "MarineMax is now PE-owned (`MBUU_bear.md` s.1f, s.3c; agreed by both sides, not re-verified in resolve)",
+        "problem": "MBUU_bull.md never mentions MarineMax, so 'agreed by both sides' does not cover it. MBUU_bear.md says only that secondary sources report the Safe Harbor/Blackstone take-private has closed, and it lists the closing date as UNVERIFIED.",
+        "source_checked": "02_dossiers/MBUU_bull.md; 03_redteam/MBUU_bear.md lines 194, 408; 07_report/resolve_MBUU.md line 199",
+        "correct_value": "MarineMax agreed (2026-08-10) to be taken private by Blackstone-backed Safe Harbor Marinas; closing reported by secondary sources only (UNVERIFIED; bear only)",
+        "severity": "minor",
+        "fix_location": "memo_file"
+      },
+      {
+        "part": "C_resolutions_search_graveyard",
+        "section": "4 (and Appendix B)",
+        "quote": "318 further names were examined and rejected inside the lens agents before reaching the candidate stage (Appendix B).",
+        "problem": "318 is the number of reject rows, not names. Nine rows group several tickers (e.g. SMCI/VICR/.../VIAV is 18 tickers), and 33 ticker mentions repeat across lenses (IESC x3; MXL, WOLF, PSIX, COUR and others x2). Four tickers (QVCG, TROX, UCTT, URGN) did reach the candidate stage through another lens. About 20 more are named only in the reason text. The builder's N_LENS_REJ = len(lens_rej) counts rows.",
+        "source_checked": "06_search/sweep_workflow_output.json lenses[].rejected (318 rows, 362 ticker mentions, 329 unique tickers); 06_search/candidate_lens_map.json",
+        "correct_value": "318 lens-level reject rows covering 325 further unique tickers (329 including 4 that became candidates through another lens), plus about 20 more named in the reason text",
+        "severity": "major",
+        "fix_location": "builder_or_data"
+      },
+      {
+        "part": "C_resolutions_search_graveyard",
+        "section": "6 Appendix B vs 4",
+        "quote": "These names were examined inside the discovery agents and rejected before candidate stage. ... | ai_infra_semis | UCTT | $1.68B; 5x=$175 is above the 2026 high; GM 16%, debt $635M; P~5% | ... | insider_founder | TROX | Insider buys tiny ($0.32M); creditor groups hired restructuring advisers (WSJ 2026-11-17); 10.5x net leverage. |",
+        "problem": "Contradictory statuses. UCTT is skeptic-screened in Section 4 (quant_leftovers, discovery 9%, 5x $180.75) but Appendix B lists it as rejected before candidate stage, with a different P5 (~5%) and 5x ($175). TROX is a Section-4 candidate (international_sec, 8%, not screened) and also an Appendix B pre-candidate reject (insider_founder, P5 ~6%). QVCG and URGN (both skeptic-screened) are also in Appendix B; their reason text explains this, but the intro statement is still false for them.",
+        "source_checked": "06_search/candidate_lens_map.json; sweep_workflow_output.json; ai_infra_semis.md l.236; insider_founder.md l.178; quant_leftovers.md l.12",
+        "correct_value": "Exclude tickers in candidate_lens_map.json from Appendix B, or annotate them, e.g. 'UCTT: rejected by this lens; advanced as a candidate by quant_leftovers and skeptic-screened (Section 4)'",
+        "severity": "major",
+        "fix_location": "builder_or_data"
+      },
+      {
+        "part": "C_resolutions_search_graveyard",
+        "section": "3 (resolution table header)",
+        "quote": "Re-verified from primary source? ... | LEGN | Year-5 exit multiple | bear | yfinance 2026-12-09 EV/EBITDA: INCY 9.8x ... | yes |",
+        "problem": "The column renders the JSON flag independently_verified (the judge recomputed the figure), not 'primary source'. Rows backed only by yfinance show 'yes' (LEGN exit multiple, ERO copper deck, CRON exit multiple, TWI and KLIC calibration), although the judges themselves call yfinance secondary. EVER and ANGX exit multiples, equally yfinance-only, show 'no'.",
+        "source_checked": "05_calibration/runs/resolve_A.json and resolve_B.json resolutions[].independently_verified; 07_report/resolve_ANGX.md header ('yfinance ... both secondary')",
+        "correct_value": "Header 'Independently re-checked by the judge?', or derive a real primary-source flag per row",
+        "severity": "minor",
+        "fix_location": "builder_or_data"
+      },
+      {
+        "part": "C_resolutions_search_graveyard",
+        "section": "3 (resolution table)",
+        "quote": "| MBUU | Near-term margin trajectory ('still falling' vs trough) | split | Q1T Ex-99.1 guide: ... Like-for-like H2-CY25 margin was 5.15% ($19.75M on $383.4M), so the guide is up ~55bp YoY. | yes |",
+        "problem": "The 2-sentence abridgement keeps only the bull-side evidence for a split ruling. It drops 'But legacy (ex-Saxdor) segment adj. EBITDA fell 10.4% ($15.16M vs $16.92M, 10-Q Note 18). Saxdor masks a still-declining legacy business.' resolve_MBUU.md adds that the bull's 'trough' is not yet evidenced. As abridged, the row reads like a bull win.",
+        "source_checked": "resolve_B.json MBUU resolutions[2].evidence; 07_report/resolve_MBUU.md row 3",
+        "correct_value": "Include the legacy-segment sentence (3 sentences, or a curated short-evidence field)",
+        "severity": "minor",
+        "fix_location": "builder_or_data"
+      },
+      {
+        "part": "C_resolutions_search_graveyard",
+        "section": "3 (resolution table)",
+        "quote": "All bear facts verified: ... 2.75x/$15M distribution test. But ... | ... Bull's $514M needs a 12% margin and a perpetual ... | ... 10.9x at 2020-02-01, all at ... | ... <=5.1% in 8 of the last ...",
+        "problem": "first_sentences(evidence, 2, 300) cuts mid-clause or drops the half of the evidence that explains the ruling. No ruling is flipped, but the deciding fact is lost:\n- MBUU share count: the bull's -7.9% WASO point;\n- ANGX net cash: resolved ~+$220M, closer to the bear;\n- CAL exit multiple: the bull wins on the base and the bear on the bull-case cap;\n- TWI: '8 of the last 12';\n- GCO share count: the bear's 'flat' count is a numeric error;\n- PHAT GTN: 55-59% is FY guidance and the 9M GTN of 55.1% is inside it;\n- OMDA Cigna: 'the 12/31 date is not a cliff'.",
+        "source_checked": "resolve_A.json and resolve_B.json full evidence strings; matching resolve_{T}.md notes",
+        "correct_value": "Raise the cap or use a judge-written short ruling reason, so split rows show both sides and no row ends in '...'",
+        "severity": "minor",
+        "fix_location": "builder_or_data"
+      },
+      {
+        "part": "C_resolutions_search_graveyard",
+        "section": "3 (resolution table)",
+        "quote": "| OMDA | Margin path and earnings quality (material weakness, interest share, allowance, one-offs) | split |",
+        "problem": "The JSON ruling 'split' disagrees with the judge's own table in resolve_OMDA.md row 4, which rules 'bear on the facts ... Margin resolved at 13% FY31 / 9% FY29'. The resolved value lies between bull 15%/10% and bear 12%/8%. All other 84 rulings match their md tables.",
+        "source_checked": "resolve_B.json OMDA resolutions[3].winner; 07_report/resolve_OMDA.md l.39",
+        "correct_value": "Align the two sources, e.g. 'bear (facts); margin split, closer to bear'",
+        "severity": "minor",
+        "fix_location": "builder_or_data"
+      },
+      {
+        "part": "C_resolutions_search_graveyard",
+        "section": "3 (errors list)",
+        "quote": "**Errors found in the bull or red-team work and corrected at reconciliation:** ... - **ERO:** Model difference, not an error: my segment-calibrated rebuild (Furnas capex included) reaches 5x at about $7.6/lb ...",
+        "problem": "The list includes an item that declares itself not an error, and it is counted in the 102 errors (N_ERRORS, also cited in Section 0). Four items are Stage-1 pack errors (LEGN, PHAT, TWI, ERO), not bull or red-team errors.",
+        "source_checked": "resolve_A.json ERO numeric_errors_found[8]; LEGN[6], PHAT[6], TWI[7], ERO[7]",
+        "correct_value": "Heading 'Errors found in the bull, red-team or Stage-1 work'. Drop or relabel the ERO model note, giving 101 errors plus 1 model note.",
+        "severity": "minor",
+        "fix_location": "template"
+      },
+      {
+        "part": "C_resolutions_search_graveyard",
+        "section": "4 (search table) and 6 (graveyard)",
+        "quote": "| PGEN | Precigen, Inc. | healthcare_launch | 9% | 6% | reject | ... and | PGEN | Search-sweep skeptic (reject, P5 6%) |",
+        "problem": "The skeptic's P5 is 5.5%. The 0-decimal pct() shows it as 6%, the same as FUN (6.6%, which the skeptic itself rounded down to 0.06).",
+        "source_checked": "06_search/skeptic_PGEN.md ('P5_touch_skeptic = 5.5%'); sweep_workflow_output.json (0.055); skeptic_oneliners.json (0.055)",
+        "correct_value": "5.5%",
+        "severity": "minor",
+        "fix_location": "builder_or_data"
+      },
+      {
+        "part": "C_resolutions_search_graveyard",
+        "section": "4 (text and table)",
+        "quote": "The 16 candidates with the highest quick estimates each got an independent skeptic agent. ... | ADV | Advantage Solutions Inc. | quant_leftovers | 8% | not screened | below skeptic cut-off | |",
+        "problem": "RH was skeptic-screened at the same 8% quick estimate. The 16th slot was a tie, broken without a stated rule (RH is lens rank 3 vs ADV rank 4). ADV, ELMT, BKSY, SNDX, CTEV, STUB, TROX and HIMS are at the cut-off, not below it.",
+        "source_checked": "sweep_workflow_output.json screened/not_screened p5_touch_quick; quant_leftovers.md l.13-14",
+        "correct_value": "State that the 16th slot was a tie at 8% (RH screened; eight other 8% names not screened: 'tied at cut-off, not selected')",
+        "severity": "minor",
+        "fix_location": "template"
+      },
+      {
+        "part": "C_resolutions_search_graveyard",
+        "section": "6 (graveyard intro)",
+        "quote": "Every name that was killed, or not advanced, at any stage, with a two-line reason from the file that decided it",
+        "problem": "Two groups are missing from the graveyard:\n- The 24 below-cut-off search candidates appear only in Section 4.\n- The five Stage-1 high-risk binary-biotech names set aside and not advanced (BHVN, OABI, OBIO, DTIL, YARW) appear nowhere in the report. They are in seen_r1.json, which the sweep used as its 'already examined in Stage 1' list.",
+        "source_checked": "01_screen/high_risk_biotech.json; 01_screen/screen_report.md l.72; 06_search/seen_r1.json; sweep_workflow_output.json not_screened",
+        "correct_value": "Narrow the claim to names that reached Stage-1 triage or later, and add the 5 high-risk-bucket names plus a pointer to the 24 not-screened candidates",
+        "severity": "minor",
+        "fix_location": "template"
+      },
+      {
+        "part": "C_resolutions_search_graveyard",
+        "section": "6 Appendix B",
+        "quote": "| quant_leftovers | WHR | P5 ~4%. | ... | quant_leftovers | ENVA | Lender metrics: P5 ~5%. | ... | power_grid_nuclear | LTBR | Below $150M floor (cap $125.6M). |",
+        "problem": "The column is 'Reason rejected at discovery', but first_sentences(reason, 1, 200) leaves only a P5 number in 20 quant_leftovers rows (ENVA, EZPW, WHR, COLL, LOVE, MXL, IESC, CLMT, OLN, DNOW, JILL, ASTH, DXC, WU, RES, WGO, SLVM, NX, ABG, LEGH). Full WHR reason: dividend suspended, EPS guide halved; the $115 target needs ~$1.9B EBITDA at 7x vs ~$810M TTM. About 60 more rows lose the P5 or a material qualifier, e.g. LTBR 'Would be ~9% P5 if size were waived' and CNCK 'P5 would be ~9% but the stock is untradeable'. 80 of 318 reasons are truncated in total.",
+        "source_checked": "sweep_workflow_output.json lenses[].rejected[].reason",
+        "correct_value": "Use 2 sentences / about 300 characters, or a curated short reason per row",
+        "severity": "minor",
+        "fix_location": "builder_or_data"
+      },
+      {
+        "part": "D_methodology_and_adversarial_read",
+        "section": "7.4 (also 5.1, Section 0)",
+        "quote": "Survivorship in every base rate. The empirical universe is names listed today, so all historical rates (5.1-5.3) are biased upward. That makes the conclusion that the bar is out of reach conservative.",
+        "problem": "The direction of bias is asserted, not shown. Three biases push the other way. (a) The base_rates.py docstring itself says that excluding names now above $10B biases the rate DOWN. (b) A touch is measured as the maximum of month-end adjusted closes, but the bar is any-time trading at 5x; under GBM at 45-86% vol an any-time touch is 1.15-1.22x the month-end rate. (c) The anchor universe includes the 1,110 banks, insurers, REITs and asset managers that Stage 1 excluded. Re-running base_rates without them raises the 7-window median 5x-touch from 5.83% to 7.84% (mean 5.95% to 8.25%). In cond_obs the rate goes from 6.76% to 9.51% (n=30,677). Judges anchored on 5.8-6%, about 1/3 too low. Also, 5.3 is already survivorship-corrected, so calling it biased upward is incoherent.",
+        "source_checked": "05_calibration/base_rates.py docstring and download call; conditional_rates.py; cond_obs.pkl; px_monthly.pkl; universe_raw.csv industries; scratch base_rates_exfin.py and touch_sampling.py",
+        "correct_value": "Biases run both ways. Survivorship pushes the rates up. Three things push them down: names now above $10B are missing; touch is measured on month-end closes (about 15-20% below an any-time touch); and the anchor universe includes banks, insurers and REITs that the screen excluded (median 7.8% vs 5.8% without them). The net direction is uncertain. Even doubling every reconciled P5_touch leaves the maximum below 10%, so the conclusion does not depend on it.",
+        "severity": "major",
+        "fix_location": "template"
+      },
+      {
+        "part": "D_methodology_and_adversarial_read",
+        "section": "7.4",
+        "quote": "Start market cap is approximated as today's market cap × (start price / today's price), which ignores share-count changes. This affects the base-rate buckets, not any single-name number.",
+        "problem": "False. Single-name chains are anchored on cap buckets: TWI on the $150M-$1B bucket mean of 8.4%; MBUU x1.3 on the cond_obs cap $300M-1B cell; CAL x2.3 on a cap $300M-1B cohort; ERO's 9.5% on a cap $1-5B cell. The memos' 2x evidence is also cap-bucketed. Every other chain starts from the $150M-$5B anchor, whose membership depends on the approximation.",
+        "source_checked": "resolve_A.json / resolve_B.json probability_chain (TWI, MBUU, CAL, ERO); memo_MBUU, memo_TWI",
+        "correct_value": "...which ignores share-count changes. It shifts names between cap buckets, so it affects every base-rate anchor and therefore every single-name probability chain (directly for TWI, MBUU, CAL and ERO).",
+        "severity": "major",
+        "fix_location": "template"
+      },
+      {
+        "part": "D_methodology_and_adversarial_read",
+        "section": "7.3 / 7.4 (missing limitation)",
+        "quote": "Rate limits. IBKR allows about 30 requests a minute and SEC EDGAR is throttled, so agents made few calls. A usage limit interrupted 7 skeptic agents mid-run; all were re-run.",
+        "problem": "The binding limit is not stated. The shared web-search budget was exhausted mid-run. CRON, ERO and KLIC red-teams ran no searches and PHAT's was partial (4 of 12). Skeptics AAOI, APPS, GLXY, INOD, MRAM, NNE, QVCG, UPST and URGN had no or truncated search (9 of 16). 7.3 lists web search and transcripts as sources without this caveat.",
+        "source_checked": "03_redteam/{CRON,ERO,KLIC,PHAT}_bear.md; 06_search/skeptic_{AAOI,APPS,GLXY,INOD,MRAM,NNE,QVCG,UPST,URGN}.md budget notes",
+        "correct_value": "Add: Web-search budget exhausted. 4 of 12 red-team files (CRON, ERO, KLIC fully; PHAT partly) and 9 of 16 skeptic screens relied on SEC/IBKR/yfinance only. Post-earnings news, transcripts and some regulatory status were not checked there.",
+        "severity": "major",
+        "fix_location": "template"
+      },
+      {
+        "part": "D_methodology_and_adversarial_read",
+        "section": "7.4 (missing limitation); Section 3 Re-verified column",
+        "quote": "The calibration panel never ran ... The final probabilities are the bull, red-team and reconciliation estimates, not a three-lens panel.",
+        "problem": "Missing caveats. Every probability is a single LLM agent's judgemental multiplier chain (x0.35 to x2.3) with no calibration record. Reconciliation used one judge per name. The 'Re-verified: yes' flags are self-declared by that judge (an independently_verified output field). The run measured 102 errors across 24 bull/red-team files (~4 per file), and the reconciliation outputs had no second pass.",
+        "source_checked": "tenx-resolve.js schema and prompt; resolve_*.json; Section 3 error list",
+        "correct_value": "Add: Agent judgement, not measurement. All P5_touch values are single-agent judgemental adjustment chains on an empirical anchor. Reconciliation used one judge per name with self-reported re-verification flags. Bull and red-team files averaged ~4 logged errors each. Treat 1-2 point differences between names as noise.",
+        "severity": "major",
+        "fix_location": "template"
+      },
+      {
+        "part": "D_methodology_and_adversarial_read",
+        "section": "Section 1 ranking; Section 2; LEGN memo",
+        "quote": "LEGN ranks #2 of 12 on risk-adjusted asymmetry",
+        "problem": "Survivorship haircuts were applied inconsistently. Seven judges applied one (ANGX 0.80, KLIC 0.75, ERO 0.75, CRON 0.85, TWI 0.70, EVER 0.80, OMDA 0.75); five did not (LEGN, PHAT, MBUU, GCO, CAL). CAL instead applied x2.3 from a survivor-biased cohort. Anchors also vary (5.83-9.5%). Applying x0.775 to the five gives LEGN 2.7%, MBUU 2.6%, PHAT 2.6%, CAL 2.3% and GCO 1.9%. TWI (3.1%) would move to #2, and ranks 3-9 would sit within 2.3-2.7%. The memo set is unchanged, but the order is not robust.",
+        "source_checked": "resolve_A.json / resolve_B.json probability_chain for all 12; recomputation",
+        "correct_value": "Add a ranking note: judges applied the survivorship haircut inconsistently (7 of 12) and used different anchors (5.8-9.5%). Ranks 2-11 lie within ~1.5 points and are not statistically distinguishable. Qualify or drop '#2 of 12'.",
+        "severity": "major",
+        "fix_location": "template"
+      },
+      {
+        "part": "D_methodology_and_adversarial_read",
+        "section": "Header; 7.1; TWI memo",
+        "quote": "Every number in a table is read from a file written by a script or a research agent; see Section 7. / `/tmp/claude-0/s/834364320345/scratchpad/TWI/model.py`",
+        "problem": "The reconciliation and memo valuation models that produce the reconciled base cases and memo bridge tables exist only in a session /tmp scratchpad. They are not in the workspace or git. px_monthly.pkl and cond_obs.pkl are git-ignored. None of this is in 7.1. The TWI memo prints a /tmp path that will not exist for a reader.",
+        "source_checked": "resolve_*.md model paths; scratchpad listing; .gitignore; git status",
+        "correct_value": "Copy the judge models and outputs into the workspace (e.g. 07_report/models/{T}/), list them in 7.1, commit or hash the pickles, and replace the /tmp path in memo_TWI.md.",
+        "severity": "major",
+        "fix_location": "other"
+      },
+      {
+        "part": "D_methodology_and_adversarial_read",
+        "section": "7.4 (missing limitation)",
+        "quote": "Known Stage-1 gaps were carried into Stage 2 ... The bull and red-team agents resolved these from filings.",
+        "problem": "Section 3 records material Stage-1 data-pack errors, not just gaps, in 4 of 12 finalists. ERO: debt $55.7M vs $467.5M, a $1.5M D&A tag, and an 11.59x ceiling. PHAT: EV omitted the $387.5M RIF. TWI: TTM revenue mixed bases. LEGN: stale debt and cash. The ~3,250 names removed by automated gates (442 archetype, 75 runway, 22 dilution, 155 ceiling) were never reviewed and may include false negatives.",
+        "source_checked": "Section 3 Stage-1 pack error items; funnel_log.json s4/s5 exclusion counts",
+        "correct_value": "Add: Stage-1 data quality. Reconciliation found material XBRL-mapping errors in the Stage-1 packs of 4 of 12 finalists. Names removed by the automated gates were not manually reviewed, so the screen may have false negatives.",
+        "severity": "major",
+        "fix_location": "template"
+      },
+      {
+        "part": "D_methodology_and_adversarial_read",
+        "section": "7.1 s1 / 7.5 (undisclosed deviation)",
+        "quote": "US-listed equities (plus SEC-registered TSX/LSE names)",
+        "problem": "The mandate and STAGE1_PLAN include SEC-registered TSX/LSE names. s1 queried only NMS/NYQ/NGM/NCM/ASE, and the international_sec lens restricted itself to companies with a US listing. So TSX/LSE-only registrants were never screened. 7.5 does not disclose this.",
+        "source_checked": "01_screen/common.py LISTED; 06_search/international_sec.md; STAGE1_PLAN.md",
+        "correct_value": "Add to 7.5: 5. Universe: only NYSE/Nasdaq/NYSE American listings were screened. SEC-registered TSX/LSE names without a US exchange listing were not covered.",
+        "severity": "major",
+        "fix_location": "template"
+      },
+      {
+        "part": "D_methodology_and_adversarial_read",
+        "section": "7.2",
+        "quote": "Independent fact-check of this assembled report against the source files, by section; corrections applied before publishing (Agents: 0)",
+        "problem": "Internally inconsistent. The row claims corrections were applied while showing 0 agents. The report was built pre-fact-check (commit 327fb3b), and N_FACTCHECK counted 0 files. tenx-factcheck.js runs 4 agents.",
+        "source_checked": "build_final_report.py N_FACTCHECK; git log; tenx-factcheck.js",
+        "correct_value": "Rebuild after the fact-check so the count shows 4, and word the row: findings in 07_report/factcheck_*.md; accepted corrections applied and report rebuilt on <date>. Until then: fact-check pending.",
+        "severity": "major",
+        "fix_location": "template"
+      },
+      {
+        "part": "D_methodology_and_adversarial_read",
+        "section": "0",
+        "quote": "Why the high probabilities in the theses fell apart. Every name started with a story that implied large upside.",
+        "problem": "No thesis had a high probability. Bull P5_touch ranged from 2.5% to 8.0% (max 8.0%). The large upside came from Stage-1 screening ceilings of 6.8-13.1x, which screen_report calls a deliberately generous gate, not a price target.",
+        "source_checked": "Section 0 table; Section 1 bull P5 column; screen_report.md ceilings",
+        "correct_value": "Why the screen's upside did not hold up. Every name entered on a Stage-1 ceiling of 6.8-13.1x (a deliberately generous screening gate). Even the bull analysts put P5_touch at only 2.5-8%.",
+        "severity": "major",
+        "fix_location": "template"
+      },
+      {
+        "part": "D_methodology_and_adversarial_read",
+        "section": "0",
+        "quote": "In no case did the checks uncover value the market was missing.",
+        "problem": "Contradicted inside the report. The MBUU memo calls its ~1.94x probability-weighted outcome (~14%/yr) a value case. Reconciliation raised the red-team P5_touch for 12 of 12 names and the base case for 10 of 12. The bull won rulings on MBUU, TWI, CRON and EVER.",
+        "source_checked": "memo_MBUU; Section 1 red-team vs reconciled columns; Section 3 rulings",
+        "correct_value": "In no case did the checks uncover a credible path to 5x. The reconciliation found the red-team too harsh in places (it raised every red-team P5_touch and 10 of 12 base cases), and MBUU's ~1.9x is a value case, but none approaches the mandate.",
+        "severity": "major",
+        "fix_location": "template"
+      },
+      {
+        "part": "D_methodology_and_adversarial_read",
+        "section": "0",
+        "quote": "Three independent lines of evidence say the bar cannot be met by searching harder with public information.",
+        "problem": "'Cannot' overstates. Two of the lines are model bounds and the third tested only price and size features. The search itself was bounded: Stage-1 automated gates had error-prone tags, TSX/LSE-only registrants were unscreened, lenses were capped at 6 candidates, and 9 of 16 skeptics ran without web search. (Extends factcheck_A #9.)",
+        "source_checked": "structural_bounds.json; conditional_rates.py features; sweep script candidate cap",
+        "correct_value": "Two model bounds and one empirical test all indicate that a >50% estimate would be implausible for any single name found with public information, so further searching of the same kind is very unlikely to change the answer.",
+        "severity": "major",
+        "fix_location": "template"
+      },
+      {
+        "part": "D_methodology_and_adversarial_read",
+        "section": "0 vs 7.5",
+        "quote": "I stopped after one extra, bounded search round, as committed at the start of the run. / It then stopped on the evidence in Section 5, as stated at the start of the run.",
+        "problem": "Two different stopping rationales are given. The Section 5 evidence was produced mid-run: committed 23:08-23:11 UTC during the sweep resume, which started at 23:05:54 UTC. So it could not have been stated at the start. No commitment is recorded in the workspace.",
+        "source_checked": "git log cc593ab, 72e2c1b; sweep run record startTime",
+        "correct_value": "Use one statement in both places: I ran one bounded extra round, then stopped because the Section 5 evidence (computed during that round) showed...",
+        "severity": "minor",
+        "fix_location": "template"
+      },
+      {
+        "part": "D_methodology_and_adversarial_read",
+        "section": "7.1",
+        "quote": "Funnel: 3,285 names → 1,865 → 811 → 206 → 35 → 12.",
+        "problem": "The funnel omits the 5Y-ceiling gate (206 to 51; 155 failed) and the 51 to 35 triage cut. The s4 description omits strict archetype confirmation, which removed 442 of the 605 names s4 excluded.",
+        "source_checked": "funnel_log.json; screen_report.md §2",
+        "correct_value": "3,285 → 1,865 → 811 → 206 → 51 (5Y ceiling ≥5x) → 35 → 12; add 'strict archetype confirmation on SEC data (442 removed)' to the s4 description.",
+        "severity": "minor",
+        "fix_location": "template"
+      },
+      {
+        "part": "D_methodology_and_adversarial_read",
+        "section": "7.1",
+        "quote": "s6_triage.py and s6b_web_notes.py: 8-K Ex-99.1 press-release scan, web triage with sources, and IBKR price cross-checks.",
+        "problem": "s6b performs no triage. It hard-codes the orchestrator's own verdicts and IBKR prices, and 9 drops were 'PRE-DROPPED ON DATA'. The 23 triage removals were single-orchestrator judgements, and some outscored shortlisted names (ZUMZ 86, IMXI 77, SHOE 76 vs ANGX 52, PHAT 53). 00_env/verify_env.py is not listed.",
+        "source_checked": "01_screen/s6b_web_notes.py docstring, NOTES, IBKR_RAW; screen_report.md scores",
+        "correct_value": "s6b_web_notes.py records the orchestrator's own web-search and IBKR triage (hand-entered verdicts with sources). The 23 triage removals were not independently reviewed. List verify_env.py.",
+        "severity": "minor",
+        "fix_location": "template"
+      },
+      {
+        "part": "D_methodology_and_adversarial_read",
+        "section": "7.3",
+        "quote": "Interactive Brokers connector: contract search, real-time price snapshots (all P0 values)",
+        "problem": "The FLNC skeptic used the yfinance close of $5.47 (5x $27.35) instead of the IBKR $5.62. The INOD skeptic used a $31.25 mid (5x $156.3) instead of the IBKR last of $30.76.",
+        "source_checked": "06_search/skeptic_FLNC.md, skeptic_INOD.md; Section 4 table",
+        "correct_value": "...real-time price snapshots (every deep-dive P0; two skeptic screens used a yfinance close (FLNC) or bid/ask mid (INOD))",
+        "severity": "minor",
+        "fix_location": "template"
+      },
+      {
+        "part": "D_methodology_and_adversarial_read",
+        "section": "7.4",
+        "quote": "Prices are as of 2026-12-09 (IBKR timestamps are in each file). All probabilities are relative to those prices.",
+        "problem": "The basis is mixed. Bull P0s are intraday (18:02-19:02 UTC). Reconciliation P0s are ~20:59 UTC closes, except KLIC: after-hours, 22:58:36 UTC, $60.16 vs a $58.95 prior close. Skeptic P0s include after-hours prints (UCTT $36.15 vs a $35.64 close; RH at 22:46 UTC). Each is a single-day print.",
+        "source_checked": "R1 bull p0_source_ts; resolve_KLIC.md header; skeptic price rows",
+        "correct_value": "Prices are single IBKR prints on 2026-12-09: intraday for bull files, the close (~20:59 UTC) for reconciliation except KLIC (after-hours, 22:58 UTC), and mixed intraday/after-hours for skeptic screens.",
+        "severity": "minor",
+        "fix_location": "template"
+      },
+      {
+        "part": "D_methodology_and_adversarial_read",
+        "section": "0 and 3",
+        "quote": "102 numeric or assumption errors were found and corrected during reconciliation.",
+        "problem": "10 of the 102 are P0-timing restatements that Section 1 treats as legitimate (KLIC's is against an after-hours print). 'Corrected' also overstates: the bull and red-team files and Section 1 columns are unchanged.",
+        "source_checked": "Section 3 error list (10 P0 items); Section 1 P0 note",
+        "correct_value": "102 discrepancies were logged at reconciliation (92 substantive errors plus 10 P0-timing restatements). The reconciled figures reflect them; the bull and red-team files and columns are shown as originally written.",
+        "severity": "minor",
+        "fix_location": "template"
+      },
+      {
+        "part": "D_methodology_and_adversarial_read",
+        "section": "7.2 / header",
+        "quote": "Agents column: 18, 26 (+7 re-runs), 6, 5, 1",
+        "problem": "These counts are typed into the template, which contradicts the header claim that every table number is read from a file. They match agentCount today, but nothing enforces it. Also undisclosed: memos.json shows 4 of 5 memo agents served from cache (the workflow ran twice).",
+        "source_checked": "narrative_template.md 7.2; agentCount fields in workflow JSONs",
+        "correct_value": "Read agentCount from each workflow JSON in the builder, as is done for N_RESOLVED.",
+        "severity": "minor",
+        "fix_location": "builder_or_data"
+      },
+      {
+        "part": "D_methodology_and_adversarial_read",
+        "section": "4 / Appendix B",
+        "quote": "318 further names were examined and rejected inside the lens agents before reaching the candidate stage (Appendix B).",
+        "problem": "318 is a count of rows. 27 tickers appear twice, so there are 291 unique tickers. 4 of them (UCTT, URGN, TROX, QVCG) did reach the candidate stage via another lens. 14 more tickers are bundled in '(also ...)' rows.",
+        "source_checked": "sweep_workflow_output.json lenses[].rejected vs screened",
+        "correct_value": "318 lens-level rejection notes covering 291 tickers (4 of which surfaced as candidates via another lens), plus 14 tickers named in grouped rows.",
+        "severity": "minor",
+        "fix_location": "builder_or_data"
+      },
+      {
+        "part": "D_methodology_and_adversarial_read",
+        "section": "6",
+        "quote": "Every name that was killed, or not advanced, at any stage, with a two-line reason",
+        "problem": "The table omits the 24 below-cut-off sweep candidates, the lens-level rejects and the ~3,250 Stage-1 automated exclusions.",
+        "source_checked": "Section 6 table vs Section 4, Appendix B, funnel_log.json",
+        "correct_value": "Every name killed at Stage 3, at Stage-1 triage, or by a search-sweep skeptic. The other exclusions are in Section 4, Appendix B and 01_screen/screen_report.md.",
+        "severity": "minor",
+        "fix_location": "template"
+      },
+      {
+        "part": "D_methodology_and_adversarial_read",
+        "section": "7.1 / screen_report.md §2 (Stage-1 cross-check)",
+        "quote": "−1,110 structural industries (banks, insurers, REITs, asset mgmt, shells); −813 ADV < $2M; −6 no SEC CIK",
+        "problem": "These overlapping counts are presented as if sequential. They sum to 1,929, but only 1,420 names were removed. 503 names hit both the industry and ADV rules, and all 6 no-CIK names also hit another rule.",
+        "source_checked": "universe_raw.csv recomputed with s1 rules; funnel_log.json s1 exclusion_counts",
+        "correct_value": "−1,110 structural industries; −310 more on ADV < $2M (813 in total, overlapping); 0 more on no CIK (6 in total, all overlapping). Or label the counts as overlapping (fix in s8_report.py).",
+        "severity": "minor",
+        "fix_location": "other"
+      }
+    ]
+  },
+  "workflowProgress": [
+    {
+      "type": "workflow_phase",
+      "index": 1,
+      "title": "Fact-check"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 1,
+      "label": "factcheck:A_headline_exec_calibration",
+      "phaseIndex": 1,
+      "phaseTitle": "Fact-check",
+      "agentId": "a1da26c53341231ca",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796862954726,
+      "queuedAt": 1796862954721,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "A_headline_exec_calibration",
+      "promptPreview": "You are an independent fact-checker for an equity research report. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-10 (data as of 2026-12-09).\nThe report: /home/user/git_day_2/10x_research_run/04_final_report.md. It is GENERATED by /home/user/git_day_2/10x_research_run/07_report/build_final_report.py from the template /home/user/git_day_2/10x_research_run/07_report/narrative_tem…",
+      "promptFramed": true,
+      "lastProgressAt": 1796863586713,
+      "tokens": 271147,
+      "toolCalls": 63,
+      "durationMs": 631986,
+      "resultPreview": "{\"part\":\"A_headline_exec_calibration\",\"file_written\":\"/home/user/git_day_2/10x_research_run/07_report/factcheck_A_headline_exec_calibration.md\",\"items_checked\":480,\"issues\":[{\"section\":\"0 Bottom line\",\"quote\":\"The highest probability anyone assigned during the run: ... | Best search-sweep candidate (skeptic) | 12% |\",\"problem\":\"False as framed. The discovery lenses assigned higher quick P5_touch v…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 2,
+      "label": "factcheck:B_memos",
+      "phaseIndex": 1,
+      "phaseTitle": "Fact-check",
+      "agentId": "ad274104a9b664739",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796862954727,
+      "queuedAt": 1796862954721,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "B_memos",
+      "promptPreview": "You are an independent fact-checker for an equity research report. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-10 (data as of 2026-12-09).\nThe report: /home/user/git_day_2/10x_research_run/04_final_report.md. It is GENERATED by /home/user/git_day_2/10x_research_run/07_report/build_final_report.py from the template /home/user/git_day_2/10x_research_run/07_report/narrative_tem…",
+      "promptFramed": true,
+      "lastProgressAt": 1796863712677,
+      "tokens": 95412,
+      "toolCalls": 62,
+      "durationMs": 757435,
+      "resultPreview": "{\"part\":\"B_memos\",\"file_written\":\"/home/user/git_day_2/10x_research_run/07_report/factcheck_B_memos.md\",\"items_checked\":330,\"issues\":[{\"section\":\"Section 2 intro (line 143)\",\"quote\":\"they have the strongest reconciled base cases and the clearest falsifiable kill criteria\",\"problem\":\"The memo names are chosen by the builder's sort (verdict, then best P5, then base), not by base case. PHAT's reconci…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 3,
+      "label": "factcheck:C_resolutions_search_graveyard",
+      "phaseIndex": 1,
+      "phaseTitle": "Fact-check",
+      "agentId": "aa37015f5a53097c9",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796863586718,
+      "queuedAt": 1796862954721,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "C_resolutions_search_graveyard",
+      "promptPreview": "You are an independent fact-checker for an equity research report. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-10 (data as of 2026-12-09).\nThe report: /home/user/git_day_2/10x_research_run/04_final_report.md. It is GENERATED by /home/user/git_day_2/10x_research_run/07_report/build_final_report.py from the template /home/user/git_day_2/10x_research_run/07_report/narrative_tem…",
+      "promptFramed": true,
+      "lastProgressAt": 1796864169811,
+      "tokens": 344700,
+      "toolCalls": 72,
+      "durationMs": 583093,
+      "resultPreview": "{\"part\":\"C_resolutions_search_graveyard\",\"file_written\":\"/home/user/git_day_2/10x_research_run/07_report/factcheck_C_resolutions_search_graveyard.md\",\"items_checked\":596,\"issues\":[{\"section\":\"4 (and Appendix B)\",\"quote\":\"318 further names were examined and rejected inside the lens agents before reaching the candidate stage (Appendix B).\",\"problem\":\"318 is the number of reject rows, not names. Nine…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 4,
+      "label": "factcheck:D_methodology_and_adversarial_read",
+      "phaseIndex": 1,
+      "phaseTitle": "Fact-check",
+      "agentId": "af2742d0436f24d20",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796863712683,
+      "queuedAt": 1796862954721,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "D_methodology_and_adversarial_read",
+      "promptPreview": "You are an independent fact-checker for an equity research report. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-10 (data as of 2026-12-09).\nThe report: /home/user/git_day_2/10x_research_run/04_final_report.md. It is GENERATED by /home/user/git_day_2/10x_research_run/07_report/build_final_report.py from the template /home/user/git_day_2/10x_research_run/07_report/narrative_tem…",
+      "promptFramed": true,
+      "lastProgressAt": 1796864678431,
+      "tokens": 88056,
+      "toolCalls": 72,
+      "durationMs": 965747,
+      "resultPreview": "{\"part\":\"D_methodology_and_adversarial_read\",\"file_written\":\"/home/user/git_day_2/10x_research_run/07_report/factcheck_D_methodology_and_adversarial_read.md\",\"items_checked\":190,\"issues\":[{\"section\":\"7.4 (also 5.1, Section 0)\",\"quote\":\"Survivorship in every base rate. The empirical universe is names listed today, so all historical rates (5.1-5.3) are biased upward. That makes the conclusion that t…"
+    }
+  ],
+  "totalTokens": 799315,
+  "totalToolCalls": 269
+}

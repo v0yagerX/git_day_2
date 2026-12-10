@@ -1,0 +1,12 @@
+import sys,re,html
+t=open(sys.argv[1]).read()
+t=re.sub(r'(?is)<(script|style).*?</\1>','',t)
+t=re.sub(r'(?is)<ix:header>.*?</ix:header>','',t)
+t=re.sub(r'(?i)<br\s*/?>|</p>|</div>|</tr>','\n',t)
+t=re.sub(r'(?i)</td>|</th>',' | ',t)
+t=re.sub(r'<[^>]+>','',t)
+t=html.unescape(t)
+t=re.sub(r'[ \t\xa0]+',' ',t)
+t=re.sub(r'\n\s*\n+','\n',t)
+open(sys.argv[2],'w').write(t)
+print(len(t))

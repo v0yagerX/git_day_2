@@ -1,6 +1,6 @@
-### 2. LEGN - Legend Biotech Corporation (watchlist research, does not meet the >50% bar)
+### 2. LEGN - Legend Biotech Corporation (research memo: Kill, not on the watchlist; does not meet the >50% bar)
 
-**This is watchlist research, not a buy recommendation.** The final verdict is **Kill** for the 5-10x mandate: reconciled P5_touch is **3.5%** against the >50% CIO bar, and the reconciled base case is **1.21x P0** at Year 5 (`07_report/resolve_LEGN.md`). LEGN ranks #2 of 12 on risk-adjusted asymmetry; that says the other names are weaker, not that LEGN is a 5x candidate.
+**This is a research memo (Kill; not on the watchlist), not a buy recommendation.** The reconciliation explains why it is not Watchlist Only (`resolve_LEGN.md`). The final verdict is **Kill** for the 5-10x mandate: reconciled P5_touch is **3.5%** against the >50% CIO bar, and the reconciled base case is **1.21x P0** at Year 5 (`07_report/resolve_LEGN.md`). LEGN ranks #2 of 12 on reconciled P5_touch, but ranks 2-11 lie within ~1.5 points and judges applied the survivorship haircut inconsistently (LEGN's chain has none; with it LEGN would be ~2.7%), so the rank is not meaningful. It says the other names are weaker, not that LEGN is a 5x candidate.
 
 **Reference price and scale.**
 - **P0 = $17.02 per ADS** (1 ADS = 2 ordinary shares): IBKR `get_price_snapshot`, conid 425569443 (SMART, REALTIME), last-trade ts 1796849996 = 2026-12-09 20:59:56 UTC, bid/ask 17.00/17.08. I re-queried it for this memo and IBKR returned the same print.
@@ -63,7 +63,7 @@
 
 #### Three falsifiable kill criteria
 
-These are the red-team's K1-K3, which the reconciliation keeps as the monitoring criteria. Hitting any one removes LEGN from the watchlist.
+These are the red-team's K1-K3, which the reconciliation keeps as the monitoring criteria. Any trip confirms the Kill.
 
 | # | KPI (from SEC filings) | Kill threshold | Window |
 |---|---|---|---|
@@ -94,4 +94,4 @@ These are the red-team's K1-K3, which the reconciliation keeps as the monitoring
 
 **Reconciled adjustment chain:** 6.0% anchor (`base_rates.json` typical for $150M-$5B starts, survivor-biased upward) → x1.2 for realized volatility of 77% (1y) / 58% (3y) = 7.2% → x0.5 for the value ceiling (5x above the all-time high; base 1.21x) = 3.6% → x0.8 for competition (US flat QoQ; anito-cel PDUFA) = 2.88% → x0.9 for governance and supply (CEO change; June raise at $29.35; GenScript ~45%) = 2.59% → x1.3 for the dated binary (CARTITUDE-5; short interest 15.7% of float) = 3.37% → x1.05 for a take-out of ≥$17.0B = **3.5%**.
 
-**Consistency checks:** bull 0.07 x 0.45 + base 0.55 x 0.005 ≈ 3.4%, matching the chain. P5_terminal = 0.07 x 0.30 = 2.0% ≤ P(bull). P10_touch 0.5% ≤ P5_touch.
+**Consistency checks:** bull 0.07 x 0.45 + base 0.55 x 0.005 ≈ 3.4%, matching the chain. P5_terminal = 0.07 x 0.30 ≈ 2.1% (resolve: ~2%) ≤ P(bull). P10_touch 0.5% ≤ P5_touch.

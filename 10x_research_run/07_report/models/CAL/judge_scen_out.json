@@ -1,0 +1,134 @@
+{
+ "bear": [
+  {
+   "year": 1,
+   "rev": 2800,
+   "margin": 0.02,
+   "ebit": 56.0,
+   "interest": 15.3,
+   "ni": 30.1,
+   "fcf": 21.1,
+   "net_debt": 212.5,
+   "shares": 37.09
+  },
+  {
+   "year": 2,
+   "rev": 2760,
+   "margin": 0.018,
+   "ebit": 49.7,
+   "interest": 14.2,
+   "ni": 26.2,
+   "fcf": 17.2,
+   "net_debt": 199.3,
+   "shares": 38.98
+  },
+  {
+   "year": 3,
+   "rev": 2720,
+   "margin": 0.016,
+   "ebit": 43.5,
+   "interest": 13.5,
+   "ni": 22.2,
+   "fcf": 13.2,
+   "net_debt": 190.4,
+   "shares": 41.18
+  },
+  {
+   "year": 4,
+   "rev": 2690,
+   "margin": 0.015,
+   "ebit": 40.4,
+   "interest": 12.9,
+   "ni": 20.3,
+   "fcf": 11.3,
+   "net_debt": 183.6,
+   "shares": 43.58
+  },
+  {
+   "year": 5,
+   "rev": 2650,
+   "margin": 0.015,
+   "ebit": 39.8,
+   "interest": 12.5,
+   "ni": 20.2,
+   "fcf": 11.2,
+   "net_debt": 177.2,
+   "shares": 46.22
+  }
+ ],
+ "bear_px": {
+  "ev": 258.7,
+  "equity": 81.5,
+  "price": 1.76,
+  "x": 0.2
+ },
+ "bull": [
+  {
+   "year": 1,
+   "rev": 2950,
+   "margin": 0.035,
+   "ebit": 103.3,
+   "interest": 15.3,
+   "ni": 65.1,
+   "fcf": 56.1,
+   "net_debt": 233.5,
+   "shares": 32.37
+  },
+  {
+   "year": 2,
+   "rev": 3050,
+   "margin": 0.045,
+   "ebit": 137.2,
+   "interest": 15.5,
+   "ni": 90.1,
+   "fcf": 81.1,
+   "net_debt": 211.5,
+   "shares": 30.33
+  },
+  {
+   "year": 3,
+   "rev": 3150,
+   "margin": 0.055,
+   "ebit": 173.2,
+   "interest": 14.2,
+   "ni": 117.7,
+   "fcf": 108.7,
+   "net_debt": 161.3,
+   "shares": 28.91
+  },
+  {
+   "year": 4,
+   "rev": 3250,
+   "margin": 0.065,
+   "ebit": 211.2,
+   "interest": 11.2,
+   "ni": 148.1,
+   "fcf": 139.1,
+   "net_debt": 80.3,
+   "shares": 27.83
+  },
+  {
+   "year": 5,
+   "rev": 3350,
+   "margin": 0.07,
+   "ebit": 234.5,
+   "interest": 6.3,
+   "ni": 168.9,
+   "fcf": 159.9,
+   "net_debt": -21.7,
+   "shares": 26.95
+  }
+ ],
+ "bull_px": {
+  "ev": 1758.8,
+  "equity": 1780.5,
+  "price": 66.06,
+  "x": 7.42
+ },
+ "bull_alt": {
+  "ev": 1934.1,
+  "equity": 1880.8,
+  "price": 69.79,
+  "x": 7.84
+ }
+}
