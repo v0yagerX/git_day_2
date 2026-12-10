@@ -1,0 +1,523 @@
+{
+  "summary": "Stage 4 memos for the top-ranked deep-dived names (labelled watchlist research when they fail the bar)",
+  "agentCount": 5,
+  "logs": [
+    "Memos for: #1 ANGX, #2 LEGN, #3 MBUU, #4 PHAT, #5 TWI"
+  ],
+  "result": {
+    "memos": [
+      {
+        "ticker": "ANGX",
+        "file_written": "/home/user/git_day_2/10x_research_run/07_report/memo_ANGX.md",
+        "kill_criteria": [
+          {
+            "kpi": "Paying Angel Guild members (quarterly release / 10-K / 10-Q)",
+            "threshold": "< 3.15M at 12/31/26 (Q4-26 net adds < ~210K vs ~421K in Q4-25), OR < 3.50M at 6/30/27",
+            "window": "Q4-26 release (~Mar-2027) and Q2-27 release (~Aug-2027); 3 quarters"
+          },
+          {
+            "kpi": "GAAP operating income and Guild S&M as % of Guild revenue (Ex-99.1)",
+            "threshold": "No quarter of GAAP operating income > 0 in Q1-Q3 2027 AND Guild S&M >= 50% of Guild revenue in >= 2 of those 3 quarters; early fail if FY26 adjusted EBITDA loss > $25M (worse than guide)",
+            "window": "FY26 release (~Mar-2027) through the Q3-27 10-Q (~Nov-2027); 4 quarters"
+          },
+          {
+            "kpi": "Dilution / liquidity / contingent liabilities (10-Q/10-K cover, equity note, balance sheet, guarantee note)",
+            "threshold": "Any of: basic shares > 212.0M on any cover (excluding Homestead merger shares); any ATM or underwritten common sale priced < $5.00; quarter-end cash < $35M; any accrued minimum-royalty-guarantee shortfall or Angel Backstop cash payment",
+            "window": "Next 4 quarterly filings (Q4-26 10-K through Q3-27 10-Q, ~Nov-2027)"
+          }
+        ],
+        "catalysts": [
+          {
+            "date": "2026-12-31",
+            "event": "Trinity tranche 3 ($20M) availability deadline, conditional on minimum ARR plus new equity proceeds",
+            "what_to_watch": "Drawn or lapsed; any equity issued to qualify (K3)"
+          },
+          {
+            "date": "Dec-2026 to Jan-2027",
+            "event": "Holiday slate: Drummer Boy ($20.9M domestic through 2026-12-08), Hershey and Zero A.D. (release dates UNVERIFIED)",
+            "what_to_watch": "Q4 Guild net adds vs ~421K in Q4-25 (K1)"
+          },
+          {
+            "date": "Feb-2027",
+            "event": "Angel P&A LLC (insider-owned lender) commitment ends",
+            "what_to_watch": "Replacement P&A funding terms"
+          },
+          {
+            "date": "2027-03-11 (yfinance estimate, not company-confirmed; UNVERIFIED)",
+            "event": "Q4/FY26 results and FY26 10-K; first SOX 404(b) auditor attestation",
+            "what_to_watch": "Members >= 3.15M; FY26 adjusted EBITDA loss < $25M; Q4 revenue vs $159.7M consensus; control findings"
+          },
+          {
+            "date": "Apr-2027 (UNVERIFIED)",
+            "event": "CinemaCon 2027 slate announcement (<= 12 releases; FING!, Fablehaven)",
+            "what_to_watch": "Slate size and tentpole quality"
+          },
+          {
+            "date": "2027-05-01",
+            "event": "$6.18M convertible note matures (converts at $6.13; holder controlled by director Sarowitz)",
+            "what_to_watch": "Cash vs share settlement"
+          },
+          {
+            "date": "~May-2027 (UNVERIFIED)",
+            "event": "Q1-27 10-Q",
+            "what_to_watch": "First positive GAAP operating income; Guild S&M % of Guild revenue (K2)"
+          },
+          {
+            "date": "2027-06-30",
+            "event": "Trinity tranche 4 ($20M) deadline; K1 checkpoint",
+            "what_to_watch": "Members >= 3.50M; equity raised"
+          },
+          {
+            "date": "UNVERIFIED",
+            "event": "Homestead / HB LLC related-party stock deals close (~4.6M + ~1.4M shares; Homestead at a $6.13 reference price)",
+            "what_to_watch": "Issue price vs market; share count vs the 212M K3 trigger"
+          },
+          {
+            "date": "Nov-2027",
+            "event": "Trinity term-loan amortization begins (~$1.7M/month); Q3-27 10-Q (~Nov, UNVERIFIED)",
+            "what_to_watch": "Cash vs the $30M covenant and the $35M K3 floor; ATM usage"
+          },
+          {
+            "date": "2028",
+            "event": "$41.7M of minimum royalty guarantees fall due",
+            "what_to_watch": "Shortfall accrual (currently 'reasonably possible', not estimable)"
+          }
+        ],
+        "figures_not_in_source_files": [
+          "IBKR get_price_snapshot conid 812853295, re-fetched 2026-12-10 ~00:20 UTC: last $4.63 (ts 1796849999 = 2026-12-09 20:59:59 UTC), prior close $4.40, REALTIME. Confirms the resolve file's P0; the current bid/ask of $4.39/$4.75 is new but not used in the memo.",
+          "yfinance ANGX calendar (fetched 2026-12-10 ~00:18 UTC): next earnings date estimate 2027-03-11, used in the catalyst calendar as UNVERIFIED (not company-confirmed). The Q4 revenue estimate average of $159.686M matches the resolve file's $159.69M.",
+          "GBM mechanical bounds computed in this task (risk-neutral, r = 4%, 5 years; the method reproduces the red-team's 13.9% / 8.3% 5x-touch figures): P(touch >= 2x) = 46.4% at 70.5% IV and 41.2% at 50% vol; P(terminal >= 2x) = 13.5% / 15.9%.",
+          "Derived (arithmetic on source-file inputs): reconciled base Y3 implied price $2.17 (14x EBIT) to $3.81 (1.0x EV/S) = 0.47-0.82x P0; reconciled bear Y5 implied price $1.35 = (0.6 x $719M - $50M) / 282M; bear Y5 EBIT ~$14M (2% x $719M).",
+          "Derived: bull-dossier prices restated to P0 $4.63: $1.68 = 0.36x, $8.72 = 1.88x, $32.49 = 7.02x, $51.79 = 11.19x; red-team base $4.11 = 0.89x; sell-side mean/median targets $8.2 / $9.0 = 1.77x / 1.94x.",
+          "Derived: 5x-threshold bull row implied net cash ~+$500M ($5.9B equity needed minus $5.4B EV = $1.8B x 15% x 20x); 10x equity needed ~$11.8B ($46.30 x ~254M shares); 2x price $9.26 (1.6x the 52-week high $5.75); revenue CAGRs from FY26E $545.6M: 27% to $1.8B, ~37-39% to $2.5-2.8B."
+        ]
+      },
+      {
+        "ticker": "LEGN",
+        "file_written": "/home/user/git_day_2/10x_research_run/07_report/memo_LEGN.md",
+        "kill_criteria": [
+          {
+            "kpi": "US collaboration revenue (6-K note 3, line 'United States of America', = 50% of US Carvykti NTS). Q4-26 is the FY26 20-F total less 9M-26 of $688.5M.",
+            "threshold": "<= $245.0M in BOTH Q4-26 and Q1-27 (under ~4% growth on Q3-26's $236.1M)",
+            "window": "Q4-26 (FY26 20-F, ~Mar-2027) and Q1-27 (6-K, ~May-2027): 2 quarters"
+          },
+          {
+            "kpi": "Carvykti net trade sales for H1-2027 (Q1-27 + Q2-27, as stated in Legend's earnings PRs filed on 6-K)",
+            "threshold": "< $1.40B (under +11.6% on H1-26's $1,254M)",
+            "window": "By the Q2-27 6-K (~Aug-2027): 2 quarters"
+          },
+          {
+            "kpi": "CARTITUDE-5 frontline topline (J&J/Legend PR or 6-K)",
+            "threshold": "No announcement that the PFS primary endpoint was met by 2027-12-31",
+            "window": "Q1-Q4 2027: 4 quarters"
+          }
+        ],
+        "catalysts": [
+          {
+            "date": "2026-12-12 to 2026-12-15 (investor webcast 2026-12-13)",
+            "event": "ASH 2026: 7 Legend presentations, including LB2501 in-vivo CD19/CD20 first-in-human data",
+            "what_to_watch": "LB2501 response and safety data; whether J&J shares the economics under the collaboration"
+          },
+          {
+            "date": "2026-12-23",
+            "event": "Anito-cel (Gilead/Kite) PDUFA, 4L+ RRMM",
+            "what_to_watch": "Approval and label; whether there is delayed-neurotoxicity or parkinsonism language compared with Carvykti's warnings"
+          },
+          {
+            "date": "~Mar-2027 (UNVERIFIED; FY25 results were filed 2026-03-10)",
+            "event": "FY26 20-F / Q4-26 results",
+            "what_to_watch": "K1 first leg (Q4-26 US collaboration revenue <= $245.0M?); FY27 NTS outlook vs 'double-digit'; year-end RSU count"
+          },
+          {
+            "date": "~Mar-2027 (UNVERIFIED)",
+            "event": "Three-year life of F-3ASR 333-278050 (effective 2024-03-19) ends",
+            "what_to_watch": "A new shelf or any ATM sales agreement, as a dilution signal"
+          },
+          {
+            "date": "~May-2027 (UNVERIFIED)",
+            "event": "Q1-27 6-K",
+            "what_to_watch": "K1 second leg; first full anito-cel launch quarter; collaboration GM vs the 56% watch line"
+          },
+          {
+            "date": "By 2027-09-30",
+            "event": "Janssen advance ($44.1M) fully recouped (Q3-26 6-K note 10)",
+            "what_to_watch": "Operating cash flow positive without the non-cash debt offsets"
+          },
+          {
+            "date": "~Aug-2027 (UNVERIFIED)",
+            "event": "Q2-27 6-K",
+            "what_to_watch": "K2 (H1-27 NTS < $1.40B?); US collaboration revenue vs the ~$260M/quarter re-rating line"
+          },
+          {
+            "date": "2027, event-driven (UNVERIFIED; 'soonest 2027' per a secondary transcript)",
+            "event": "CARTITUDE-5 frontline PFS topline",
+            "what_to_watch": "K3; the only route to the bull scenario"
+          },
+          {
+            "date": "~Nov-2027 and ~Dec-2027 (UNVERIFIED)",
+            "event": "Q3-27 6-K; ASH 2027",
+            "what_to_watch": "US trend after three anito-cel quarters; LB2501/LB2505 in-vivo updates"
+          },
+          {
+            "date": "~2028 (UNVERIFIED)",
+            "event": "BMS arlo-cel phase 3 readout in 1-3 prior lines",
+            "what_to_watch": "A GPRC5D CAR-T moving into earlier lines"
+          }
+        ],
+        "figures_not_in_source_files": [
+          "IBKR get_price_snapshot conid 425569443, re-queried by the memo writer: last $17.02, ts 1796849996 (2026-12-09 20:59:56 UTC), bid/ask 17.00/17.08, prior close 16.88, REALTIME. This is identical to the resolve P0, so the value is not new.",
+          "Bridge detail rows from my re-run of the judge model (/tmp/claude-0/s/834364320345/scratchpad/LEGN/judge/model.py, cited in resolve), not printed in the source files. Bear Y3 (FY29): NTS $3.12B, revenue $1.59B, EBIT $0.12B (7.6%), NI $0.12B, FCF $0.10B, net cash $1.08B. Bear Y5 (FY31): NTS $2.82B, revenue $1.44B, EBIT $0.02B (1.5%), NI/FCF $0.04B.",
+          "Bear Y3 valued at 1.0x EV/Sales (my arithmetic): EV $1.59B, $12.39/ADS = 0.73x P0.",
+          "Corrected bull Y3 (FY29) from the judge-model re-run: revenue $2.53B, EBIT $0.65B (25.8%), NI $0.54B, FCF $0.46B, 212.4M ADS, net cash $1.66B, EV $12.45B (16x + $2B), $66.42/ADS = 3.90x P0.",
+          "Corrected bull Y5 (FY31) from the judge-model re-run: NTS $6.16B, revenue $3.10B, EBIT $0.97B (31.1%), NI $0.82B, FCF $0.69B, 221.0M ADS, net cash $2.94B, EV $17.47B. The $92.34 / 5.43x is in resolve.",
+          "Expected Y5 multiple of 1.30x annualized to ~5.4%/yr (my arithmetic).",
+          "2x terminal hurdle (my arithmetic): $34.04/ADS, ~$7.7B equity on 226.5M ADS, needing ~$0.50-0.60B FY31 EBIT at 12x-10x.",
+          "P(terminal >= 2x) about 7-10%: my reading of the reconciled scenario set, not calibrated.",
+          "GBM 2x-touch probability (sigma 58%, mu 8%, 5 years): 48.5% touch and 19.1% terminal. My calculation, which reproduces the analysts' 13.6% for 5x. It is an upper bound that ignores the value ceiling.",
+          "Ratios to P0 (my arithmetic): $37.50 52-week high = 2.2x P0; bull dossier's bear Y3 $12.52 = 0.74x at P0 $17.02.",
+          "K1 9M-26 US collaboration revenue of $688.5M = 216.4 + 236.0 + 236.1 (my arithmetic on figures in the source files).",
+          "10x equity of about $37B+ on ~220M ADS (my arithmetic at $170.20)."
+        ]
+      },
+      {
+        "ticker": "MBUU",
+        "file_written": "/home/user/git_day_2/10x_research_run/07_report/memo_MBUU.md",
+        "kill_criteria": [
+          {
+            "kpi": "Initial CY2027 outlook (8-K Ex-99.1 issued with the transition-period results)",
+            "threshold": "Adj. EBITDA guide midpoint < $100M (below the $101M low end of the superseded FY27 range), OR net sales guide midpoint < $1.08B. The bull path needs CY27 revenue of $1,080M and adj. EBITDA of $108M.",
+            "window": "March 2027 (company-stated timing in the 2026-11-05 Ex-99.1)"
+          },
+          {
+            "kpi": "Malibu (wake) segment net sales and segment adj. EBITDA margin (segment note; Oct-Dec 2026 = 10-KT six-month figures less the Q1T 10-Q Note 18 figures) vs MCFT Performance & Wake net sales (MCFT 8-K Ex-99.1)",
+            "threshold": "Malibu segment net sales down YoY AND segment adj. EBITDA margin < 12.0% in BOTH the Dec-26 and Mar-27 quarters, while MCFT P&W net sales are up YoY in its comparable quarters",
+            "window": "Dec-2026 and Mar-2027 quarters (reported by ~May 2027)"
+          },
+          {
+            "kpi": "Leverage and dilution (debt note plus adj. EBITDA reconciliation; EDGAR filing index; earnout note)",
+            "threshold": "Any one of: face debt / TTM adj. EBITDA > 2.5x at a quarter-end (2.27x at Sep-26); any 424B5 or ATM sales agreement under Reg. No. 333-298613; >= 1.0M Class A shares issued to settle the Saxdor earnout",
+            "window": "Through the Sep-2027 quarter (reported ~Nov 2027)"
+          }
+        ],
+        "catalysts": [
+          {
+            "date": "2026-12-31",
+            "event": "Transition period (Jul-Dec 2026) ends",
+            "what_to_watch": "Dec-quarter guide: net sales $236-248M, adj. EBITDA $13-15M. Six-month guide: $489-501M / $27.3-29.3M."
+          },
+          {
+            "date": "~Feb 2027 (UNVERIFIED)",
+            "event": "MasterCraft (MCFT) Dec-quarter results",
+            "what_to_watch": "Performance & Wake net sales and units YoY (comparator for K2)"
+          },
+          {
+            "date": "March 2027 (company-stated; day UNVERIFIED)",
+            "event": "Transition-period results (10-KT) and initial CY2027 outlook",
+            "what_to_watch": "K1 thresholds; Oct-Dec Malibu segment sales and margin; Oct-Dec buybacks; any one-off credit from the $6.0M of remaining insurance proceeds"
+          },
+          {
+            "date": "~May 2027 (UNVERIFIED)",
+            "event": "Q1 CY2027 10-Q",
+            "what_to_watch": "Second K2 leg; debt/TTM adj. EBITDA vs 2.5x; Saxdor customer deposits ($40.8M at Sep-26, -17% QoQ)"
+          },
+          {
+            "date": "CY2027 (payment date UNVERIFIED)",
+            "event": "First Saxdor earnout payment (first conditions met; up to $84.2M in total across 2027-29)",
+            "what_to_watch": "Cash vs share settlement (K3 trigger at >= 1.0M shares)"
+          },
+          {
+            "date": "2027-06-30",
+            "event": "The $70M 2027 Repurchase Program expires",
+            "what_to_watch": "Shares actually repurchased (zero in Q1T) and the size of any renewal"
+          },
+          {
+            "date": "~Aug and ~Nov 2027 (UNVERIFIED)",
+            "event": "Q2 and Q3 CY2027 10-Qs",
+            "what_to_watch": "K3 window closes with the Sep-27 quarter; Malibu segment margin vs 12%; 2027 retail season (SSI registrations)"
+          },
+          {
+            "date": "UNVERIFIED",
+            "event": "SEC settlement finalized ($300K plus cease-and-desist); Chubb bad-faith litigation (GA Supreme Court denied cert 2026-09-06)",
+            "what_to_watch": "A Chubb recovery is worth at most ~$3.8 per FD share (~0.19x P0), so it is irrelevant to 5x"
+          },
+          {
+            "date": "UNVERIFIED (2027 legislative sessions)",
+            "event": "Wake-boat bills: WI SB 1024/1025, CT SB 313, NC SB 587",
+            "what_to_watch": "Spread of Vermont-style lake restrictions on wake boats"
+          },
+          {
+            "date": "~Mar 2028 (UNVERIFIED)",
+            "event": "CY2027 results and CY2028 outlook",
+            "what_to_watch": "CY27 actuals vs the bull path ($1,080M / $108M adj. EBITDA); second earnout tranche"
+          }
+        ],
+        "figures_not_in_source_files": [
+          "IBKR get_price_snapshot conid 143541502 re-queried for this memo on 2026-12-09: last $20.66, ts 1796849991 (2026-12-09 20:59:51 UTC), bid/ask 20.22/22.00, REALTIME. Identical to the resolve file's P0; listed because it is my own fetch.",
+          "Year-3 (FY Dec-2029) bridge rows, from re-running the unchanged resolve_model.py on 2026-12-09 and valuing CY2029 at each scenario's exit multiple with $28.8M of TRA remaining. Bear: adj. EBITDA $66.5M, NI $0.3M, FCF $14.9M, 21.35M shares, net debt $78.1M, EV $366M, $12.12 = 0.59x. Base: $122.6M, NI $41.8M, FCF $51.6M, 20.13M shares, net debt $57.5M, EV $797M, $35.29 = 1.71x. Bull: $199.5M, NI $98.2M, FCF $92.0M, 20.05M shares, net debt $64.6M, EV $1,397M, $64.99 = 3.15x.",
+          "Annual share-count change implied by the resolve Y5 counts vs 20.59M start FD: Bear +1.25%/yr, Base -1.15%/yr, Bull -1.8%/yr (arithmetic).",
+          "Multiple needed for the reconciled bull to touch 5x (resolve model run): 8.63x on CY2030 bull adj. EBITDA of $236.0M; 10.85x on CY2029 bull adj. EBITDA of $199.5M.",
+          "Bull equity at 5x: ~$1.94B on 18.79M shares (arithmetic: $103.30 x 18.79M).",
+          "2x bar arithmetic: 2x P0 = $41.32. On base Y5 net cash (+$23.4M), TRA ($22.2M) and 19.43M shares, 2x needs ~$123.3M of adj. EBITDA at 6.5x (10.3% margin on $1,200M) or ~$133.6M at 6.0x (11.1%).",
+          "52-week high / P0 = $34.97 / $20.66 = 1.69x (arithmetic).",
+          "cond_obs.pkl query (2026-12-09), cell cap $300M-1B & dd36 60-80% & price $15-50 (n=209): P(touch >= 2x) 52.6%, P(terminal >= 2x) 32.5%. Pre-2016-06 starts (n=52): 25.0% / 15.4%. Survivor-biased upward.",
+          "My uncalibrated scenario estimate: P(terminal >= 2x) ~ 35-40% (0.07 + 0.55 x ~0.5-0.6).",
+          "Annualized returns: 1.94x over 5 years = ~14.2%/yr; red-team weighted 1.59x = ~9.7%/yr (arithmetic)."
+        ]
+      },
+      {
+        "ticker": "PHAT",
+        "file_written": "/home/user/git_day_2/10x_research_run/07_report/memo_PHAT.md",
+        "kill_criteria": [
+          {
+            "kpi": "VOQUEZNA tablet exclusivity, NDA 215151 (8-K, 10-Q Part II Item 1, FDA Orange Book)",
+            "threshold": "Kill on any one of: FDA tells the D.D.C. it will revise, rescind or narrow its 6/6/2025 citizen-petition decision; FDA adopts an H. pylori carve-out; the Orange Book NCE*GAIN 05/03/2032 entry for the tablets is removed or shortened; or a court rules for BDR/Saba on the merits.",
+            "window": "Through 2027-06-30. FDA's update to the courts is expected Feb-Mar 2027 (UNVERIFIED, secondary source)."
+          },
+          {
+            "kpi": "Net revenue (Ex-99.1 and 10-Q)",
+            "threshold": "Kill if the FY27 revenue guidance midpoint is < $440M (consensus $488M), OR Q1-27 net revenue is < $95M, OR Q2-27 net revenue is < $108M.",
+            "window": "Q4-26 release (est. 2027-02-25) through the Q2-27 10-Q (~Aug-2027); 3 quarters."
+          },
+          {
+            "kpi": "Unit economics (Ex-99.1 Rx counts; 10-Q Note 8 allowance roll-forward; income statement)",
+            "threshold": "Kill if net revenue per prescription is < $205 (Q3-26: $223), OR implied quarterly gross-to-net is > 59% (quarterly accruals / (net revenue + accruals)), OR GAAP gross margin is < 77% in two consecutive quarters.",
+            "window": "Q4-26 through Q2-27 reports; 3 quarters."
+          }
+        ],
+        "catalysts": [
+          {
+            "date": "~Jan-2027 (UNVERIFIED; Sebela guidance, no FDA action found 2026-12-10)",
+            "event": "Tegoprazan (Sebela) FDA decision for EE healing, EE maintenance and NERD",
+            "what_to_watch": "Label claims vs PPIs and launch pricing; PHAT gross-to-net and net revenue per prescription (K3)"
+          },
+          {
+            "date": "Feb-Mar 2027 (UNVERIFIED; secondary Evercore summary)",
+            "event": "FDA status update to the D.D.C. in BDR/Saba v. FDA on the NCE*GAIN exclusivity (docket FDA-2026-N-13038)",
+            "what_to_watch": "K1. A favourable update is a trading event toward ~$7-8, not a 5x path."
+          },
+          {
+            "date": "2027-02-25 (yfinance estimate, UNVERIFIED)",
+            "event": "Q4/FY26 results, FY27 guidance, FY26 10-K",
+            "what_to_watch": "FY27 guidance midpoint vs the $440M kill line; Q4 revenue vs $97.8M consensus; Q4 gross-to-net; any Sec. 382 disclosure"
+          },
+          {
+            "date": "2027-05-03",
+            "event": "Original NCE exclusivity (without GAIN) expires per the Orange Book",
+            "what_to_watch": "Matters only if GAIN is lost: ANDA acceptance and Paragraph IV notices"
+          },
+          {
+            "date": "~May-2027 and ~Aug-2027 (UNVERIFIED)",
+            "event": "Q1-27 and Q2-27 10-Qs",
+            "what_to_watch": "Revenue >= $95M / >= $108M (K2); gross-to-net <= 59% and gross margin >= 77% (K3)"
+          },
+          {
+            "date": "2027-10-01",
+            "event": "RIF minimum-cash covenant steps up from 50% to 75% of (investment - royalties paid); ~$150M per the red-team estimate",
+            "what_to_watch": "Cash headroom; any ATM or equity issuance"
+          },
+          {
+            "date": "Jan-2028",
+            "event": "Term-loan interest-only period ends; $52.5M amortizes during 2028",
+            "what_to_watch": "Cash after amortization; refinancing terms"
+          },
+          {
+            "date": "Q1-2028",
+            "event": "pHalcon-NERD-302 (as-needed dosing) topline",
+            "what_to_watch": "A PRN NERD label is the only identified driver of the win-bull (~$1B FY31 revenue) branch"
+          },
+          {
+            "date": "UNVERIFIED",
+            "event": "EoE: FDA discussions after the positive Phase 2; pediatric written request",
+            "what_to_watch": "Phase 3 design; +6 months of pediatric exclusivity (LOE Nov-2032)"
+          },
+          {
+            "date": "2028-12-31, then 2029-02-01",
+            "event": "RIF $275M cumulative-minimum true-up (~$142M in the resolved base), then the $126M term-loan balloon",
+            "what_to_watch": "End-2028 cash (~$141M in the resolved base); whether the balloon is extended, refinanced or met with dilution"
+          }
+        ],
+        "figures_not_in_source_files": [
+          "IBKR get_price_snapshot conid 389073036, re-fetched 2026-12-10 ~00:25 UTC: last $5.23, ts 1796849994 (2026-12-09 20:59:54 UTC), bid/ask $5.16/$5.27, prior close $5.10, REALTIME. Same values as resolve_PHAT.md; re-verified, not new.",
+          "Bull-dossier and red-team per-share prices restated to P0 $5.23 (derived arithmetic): bear Y3 $1.12 = 0.21x; bear Y5 $0.20 = 0.04x; bull-dossier base Y5 $7.41 = 1.42x; bull-dossier bull Y3 $20.21 = 3.86x; red-team bull Y3 $8.26 = 1.58x; red-team base Y5 $5.22 = 1.00x.",
+          "Win-bull line items from scratchpad judge_model_out.json (the resolve file's model, cited by it but not in the three source files): FY29 revenue $800M, EBITDA $288M (36.0%), FCF to equity $79.6M ($205.6M pre-debt), end-2029 cash $275.4M, shares 98.9M; FY31 EBITDA $385M (38.5%), FCF $298.2M, shares 105.9M, cash $845.6M, RIF remaining $43.8M, residual $462M, equity $1,263.8M, price $11.93.",
+          "Win-bull Y3 value derived in this task with the resolve judge model's Y3 DCF method (12%, May-2032 LOE stub): PV of remaining flows ~$593M, equity ~$869M, $8.78 = 1.68x P0.",
+          "2x-bar arithmetic computed in this task: 2x = $10.46; ~0.49M extra treasury-method option shares at that price; equity ~$938M; EV ~$1.32B = ~2.7x FY27 consensus $488M.",
+          "Driftless lognormal 5-year touch probability computed in this task (same formula as resolve's 12.8% 5x bound): P(touch >= 2x) 43.9% at 75.7% vol (39.8% at 60%); P(terminal >= 2x) ~10.5%.",
+          "Memo-writer judgement: P(touch 2x | exclusivity win) 0.40-0.50, giving P(touch 2x) ~22-28%; P(terminal >= 2x) roughly <= 8% (~P(win-bull) 0.077).",
+          "Derived: $7-8 win-case price = ~1.3-1.5x P0.",
+          "yfinance calendar (fetched 2026-12-10 00:25 UTC): next earnings date 2027-02-25 (estimate, not company-confirmed).",
+          "Web search 2026-12-10: no FDA approval of tegoprazan found; Sebela still guides to a ~January 2027 decision (hcplive.com, prnewswire.com)."
+        ]
+      },
+      {
+        "ticker": "TWI",
+        "file_written": "/home/user/git_day_2/10x_research_run/07_report/memo_TWI.md",
+        "kill_criteria": [
+          {
+            "kpi": "K1 Deleveraging: ITM sale closing (8-K), cash received at close (Q1-27 10-Q cash-flow statement), company-defined continuing net debt (Ex-99.1 net debt table)",
+            "threshold": "ITM sale not closed by 2027-03-31, OR cash received at close < $200M (resolve expects <= $234M), OR continuing net debt > $200M at 2027-09-30. The red-team's 2027-03-31 net-debt date was moved to Sep-27 because Q1 seasonal OCF (-$32.5M Q1-25, -$40.5M Q1-26) would trip it regardless of thesis.",
+            "window": "Jan-2027 close through Q3-27 results (~late Oct 2027, date UNVERIFIED); ~4 quarters"
+          },
+          {
+            "kpi": "K2 Earnings recovery: continuing adj. EBITDA ex-IEEPA tariff refunds (Ex-99.1 reconciliation less 10-Q Note 1 refunds); FY27 outlook; Ag segment gross margin (segment note)",
+            "threshold": "H1-27 continuing adj. EBITDA ex-refunds < $42M (H1-26 comparable $41.5M), OR FY27 continuing adj. EBITDA guide midpoint < $75M (if issued), OR Ag gross margin < 10% in both Q1-27 and Q2-27 (9M-26 10.3%, Q3-26 7.6%)",
+            "window": "FY27 outlook (~late Feb 2027) through the Q2-27 10-Q (~early Aug 2027); 2-3 quarters"
+          },
+          {
+            "kpi": "K3 Refinancing of the $400M 7.00% senior secured notes due 2028-04-30 (8-K, 10-Q debt note, going-concern disclosures)",
+            "threshold": "By the Q2-27 10-Q: notes not refinanced or extended, OR refinanced at a cash coupon >= 9.5%, OR any equity-linked component (convertible, warrants, or equity raise > 5% of shares), OR any substantial-doubt / going-concern language",
+            "window": "By ~Aug 2027 (Q2-27 10-Q); 3 quarters"
+          }
+        ],
+        "catalysts": [
+          {
+            "date": "Early Jan 2027 (company target, subject to regulatory approvals; exact day UNVERIFIED)",
+            "event": "ITM sale closes (8-K)",
+            "what_to_watch": "Cash received vs <= $234M; pro-forma net debt vs resolved $185M (K1)"
+          },
+          {
+            "date": "~Late Feb 2027 (UNVERIFIED; FY25 10-K was filed 2026-02-26)",
+            "event": "Q4-26 results and 10-K; first continuing-ops FY27 outlook; updated mid-cycle EBITDA framework (old $250M included ITM)",
+            "what_to_watch": "Q4-26 continuing adj. EBITDA vs derived -$10M to -$3M; FY27 guide vs $75M (K2); new mid-cycle target vs the $217-269M 5x requires"
+          },
+          {
+            "date": "~Late Apr 2027 (UNVERIFIED)",
+            "event": "Q1-27 10-Q",
+            "what_to_watch": "First post-close balance sheet and ITM proceeds (K1); Ag gross margin (K2)"
+          },
+          {
+            "date": "During 2027, before ~2028-01-30 (UNVERIFIED)",
+            "event": "Refinancing of the $400M 7.00% 2028 notes",
+            "what_to_watch": "Coupon vs 9.5%; any equity-linked component (K3)"
+          },
+          {
+            "date": "~Early Aug 2027 (UNVERIFIED)",
+            "event": "Q2-27 10-Q",
+            "what_to_watch": "H1-27 ex-refund continuing adj. EBITDA vs $42M; Ag gross margin (K2); K3 deadline"
+          },
+          {
+            "date": "~Late Oct 2027 (UNVERIFIED)",
+            "event": "Q3-27 10-Q",
+            "what_to_watch": "Continuing net debt vs $200M at 2027-09-30 (K1)"
+          },
+          {
+            "date": "Quarterly (dates UNVERIFIED)",
+            "event": "Deere, CNH and AGCO results",
+            "what_to_watch": "NA large-ag builds vs Deere FY27 +5-15% guide (secondary, UNVERIFIED); Brazil and Europe"
+          },
+          {
+            "date": "~2028-01-30 / 2028-04-30",
+            "event": "Revolver springing maturity / 7.00% notes maturity (10-Q Note 9)",
+            "what_to_watch": "Matters only if refinancing (K3) is unresolved"
+          },
+          {
+            "date": "2028-11-16",
+            "event": "USW contract expiry at Bryan, Freeport and Des Moines plants (10-K via bull dossier)",
+            "what_to_watch": "Labour cost and strike risk"
+          }
+        ],
+        "figures_not_in_source_files": [
+          "IBKR get_price_snapshot conid 13073 re-fetched for this memo: last $4.54, ts 1796849996 = 2026-12-09 20:59:56 UTC, REALTIME, bid/ask $4.09/$4.70, 13w high $7.92, 52w high $11.68, 52w low $4.10, open 52w ago $8.27. Identical to resolve_TWI.md, so P0 is unchanged.",
+          "Year-3 (FY2029) bridge cells, my re-run of the unchanged resolve model (scratchpad/TWI/model.py) on 2026-12-09. Bear: rev $1,450M, 5.0% / $72.5M EBITDA, NI -$23.5M, FCF -$33.7M, 70.01M shares, EV $435M, net debt $274M, $2.19 (0.48x). Base: $1,580M, 6.0% / $94.8M, NI $0.8M, FCF -$16.6M, 68.98M, EV $569M, net debt $238M, $4.69 (1.03x). Bull: $1,950M, 10.5% / $204.8M, NI $98.8M, FCF $54.2M, 66.96M, EV $1,229M, net debt $109M, $16.62 (3.66x).",
+          "Year-5 bear and bull rows not tabulated in resolve (NI, FCF, shares, EV), from the same model run. Bear FY31: NI -$23.0M, FCF -$14.9M, 72.84M shares, EV $438M. Bull FY31: NI $99.0M, FCF $98.0M, 67.64M shares, EV $1,260M, FY30 peak revenue $2,050M.",
+          "Resolved base FY27-end net debt $210.3M and FY27 EBITDA $65.2M (model run; resolve gives only FY27 FCF -$25M).",
+          "EV/EBITDA needed for a 5x touch on the resolved bull's FY30 peak: 6.54x. For 10x: 13.0x. 10x needs ~$439-495M of EBITDA at 7.0-6.2x on the bull FY30 capital structure (my computation from model outputs).",
+          "2x analysis (derived from source figures). 2x price $9.08. The resolved base needs $145M of FY31 EBITDA at 6.0x (8.8% margin), or 8.12x on $107.2M. The 52w high of $11.68 = 2.57x P0. The $9.25 consensus target = 2.04x P0.",
+          "Empirical 2x rates from 05_calibration/cond_obs.pkl (my query, 2026-12-09; survivor-biased). $150M-$1B starts in a 60-80% drawdown: touch >= 2x within 60 months 70.2%, terminal 43.7% (n=1,862). Starts up to 2015-06: 38.0% touch / 19.0% terminal (n=221).",
+          "My uncalibrated scenario estimates: P(touch 2x) ~34% and P(terminal >= 2x) ~17%."
+        ]
+      }
+    ]
+  },
+  "workflowProgress": [
+    {
+      "type": "workflow_phase",
+      "index": 1,
+      "title": "Memos"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 1,
+      "label": "memo:ANGX",
+      "phaseIndex": 1,
+      "phaseTitle": "Memos",
+      "agentId": "af3b56c9f5c89cfb9",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796862586712,
+      "lastProgressAt": 1796862586712,
+      "cached": true,
+      "resultPreview": "{\"ticker\":\"ANGX\",\"file_written\":\"/home/user/git_day_2/10x_research_run/07_report/memo_ANGX.md\",\"kill_criteria\":[{\"kpi\":\"Paying Angel Guild members (quarterly release / 10-K / 10-Q)\",\"threshold\":\"< 3.15M at 12/31/26 (Q4-26 net adds < ~210K vs ~421K in Q4-25), OR < 3.50M at 6/30/27\",\"window\":\"Q4-26 release (~Mar-2027) and Q2-27 release (~Aug-2027); 3 quarters\"},{\"kpi\":\"GAAP operating income and Guil…",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. Every figure must come from a tool call you make in this task (SEC EDGAR, Python/yfin…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 2,
+      "label": "memo:LEGN",
+      "phaseIndex": 1,
+      "phaseTitle": "Memos",
+      "agentId": "a43b11da61ff64381",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796862586712,
+      "lastProgressAt": 1796862586712,
+      "cached": true,
+      "resultPreview": "{\"ticker\":\"LEGN\",\"file_written\":\"/home/user/git_day_2/10x_research_run/07_report/memo_LEGN.md\",\"kill_criteria\":[{\"kpi\":\"US collaboration revenue (6-K note 3, line 'United States of America', = 50% of US Carvykti NTS). Q4-26 is the FY26 20-F total less 9M-26 of $688.5M.\",\"threshold\":\"<= $245.0M in BOTH Q4-26 and Q1-27 (under ~4% growth on Q3-26's $236.1M)\",\"window\":\"Q4-26 (FY26 20-F, ~Mar-2027) and…",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. Every figure must come from a tool call you make in this task (SEC EDGAR, Python/yfin…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 3,
+      "label": "memo:MBUU",
+      "phaseIndex": 1,
+      "phaseTitle": "Memos",
+      "agentId": "a3f3f036da9d94913",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796862586712,
+      "lastProgressAt": 1796862586712,
+      "cached": true,
+      "resultPreview": "{\"ticker\":\"MBUU\",\"file_written\":\"/home/user/git_day_2/10x_research_run/07_report/memo_MBUU.md\",\"kill_criteria\":[{\"kpi\":\"Initial CY2027 outlook (8-K Ex-99.1 issued with the transition-period results)\",\"threshold\":\"Adj. EBITDA guide midpoint < $100M (below the $101M low end of the superseded FY27 range), OR net sales guide midpoint < $1.08B. The bull path needs CY27 revenue of $1,080M and adj. EBITD…",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. Every figure must come from a tool call you make in this task (SEC EDGAR, Python/yfin…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 4,
+      "label": "memo:PHAT",
+      "phaseIndex": 1,
+      "phaseTitle": "Memos",
+      "agentId": "a3bb3f05ced3d84bd",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796862586712,
+      "lastProgressAt": 1796862586712,
+      "cached": true,
+      "resultPreview": "{\"ticker\":\"PHAT\",\"file_written\":\"/home/user/git_day_2/10x_research_run/07_report/memo_PHAT.md\",\"kill_criteria\":[{\"kpi\":\"VOQUEZNA tablet exclusivity, NDA 215151 (8-K, 10-Q Part II Item 1, FDA Orange Book)\",\"threshold\":\"Kill on any one of: FDA tells the D.D.C. it will revise, rescind or narrow its 6/6/2025 citizen-petition decision; FDA adopts an H. pylori carve-out; the Orange Book NCE*GAIN 05/03/2…",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. Every figure must come from a tool call you make in this task (SEC EDGAR, Python/yfin…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 5,
+      "label": "memo:TWI",
+      "phaseIndex": 1,
+      "phaseTitle": "Memos",
+      "agentId": "af3ce9641be276084",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1796862586716,
+      "queuedAt": 1796862586713,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "TWI",
+      "promptPreview": "You are a sub-agent in an institutional equity research pipeline. Workspace: /home/user/git_day_2/10x_research_run. Today is 2026-12-09.\nSTRICT RULES:\n1. Zero memory hallucination: NEVER use pretrained knowledge for prices, market caps, share counts, revenue, margins, cash, debt, guidance, dates or recent events. Every figure must come from a tool call you make in this task (SEC EDGAR, Python/yfin…",
+      "promptFramed": true,
+      "lastProgressAt": 1796862944834,
+      "tokens": 184314,
+      "toolCalls": 20,
+      "durationMs": 358118,
+      "resultPreview": "{\"ticker\":\"TWI\",\"file_written\":\"/home/user/git_day_2/10x_research_run/07_report/memo_TWI.md\",\"kill_criteria\":[{\"kpi\":\"K1 Deleveraging: ITM sale closing (8-K), cash received at close (Q1-27 10-Q cash-flow statement), company-defined continuing net debt (Ex-99.1 net debt table)\",\"threshold\":\"ITM sale not closed by 2027-03-31, OR cash received at close < $200M (resolve expects <= $234M), OR continuin…"
+    }
+  ],
+  "totalTokens": 184314,
+  "totalToolCalls": 20
+}
